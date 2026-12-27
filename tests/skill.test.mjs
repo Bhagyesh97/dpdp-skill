@@ -8,6 +8,8 @@ import { join } from 'node:path';
 import { law, exists, normalise, check } from '../skills/dpdp/scripts/law.mjs';
 import { status, breach } from '../skills/dpdp/scripts/clock.mjs';
 import { scan, verhoeff } from '../skills/dpdp/scripts/scan.mjs';
+import { execFileSync } from 'node:child_process';
+import { compare } from '../skills/dpdp/scripts/diff.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const skill = join(root, 'skills/dpdp');
@@ -97,4 +99,69 @@ test('data map template is a well-formed CSV', () => {
 });
 test('official PDFs match their recorded hashes', () => {
   for (const d of JSON.parse(read('references/sources.json')).documents) assert.equal(createHash('sha256').update(readFileSync(join(root, d.file))).digest('hex'), d.sha256, d.file);
+});
+
+const diffScript = join(skill, 'scripts/diff.mjs');
+const fixture = n => scan(join(root, 'tests/fixtures', n));
+const node = (...args) => execFileSync(process.execPath, args, { encoding: 'utf8' });
+const temp = () => mkdtempSync(join(tmpdir(), 'dpdp-'));
+const LEAK = 'log.info(`signup ${user.email}`)\n';
+const jsonFiles = (dir, base, head) => ['--from', base, '--to', head].map((x, i) => { if (i % 2 === 0) return x; const p = join(dir, `${i}.json`); writeFileSync(p, JSON.stringify(x)); return p; });
+
+test('compare reports what a change adds, and nothing against itself', () => {
+  const leaky = fixture('leaky-app'), d = compare(fixture('clean-app'), leaky);
+  assert.ok(d.newData.length && d.newVendors.length && d.newLeads.length); assert.equal(d.empty, false);
+  const same = compare(leaky, leaky);
+  assert.equal(same.empty, true); assert.equal(same.fixed, 0);
+});
+test('a moved or renamed line is not new, a copied one is', () => {
+  const a = temp(), b = temp();
+  try {
+    writeFileSync(join(a, 'a.ts'), LEAK);
+    writeFileSync(join(b, 'renamed.ts'), '\n\n\n  ' + LEAK);
+    assert.deepEqual(compare(scan(a), scan(b)).newLeads, []);
+    writeFileSync(join(b, 'copy.ts'), LEAK);
+    const d = compare(scan(a), scan(b));
+    assert.deepEqual(d.newLeads.map(f => f.id), ['DPDP003']);
+    assert.equal(compare(scan(b), scan(a)).fixed, 1);
+  } finally { for (const d of [a, b]) rmSync(d, { recursive: true, force: true }); }
+});
+test('--base compares the work tree with a commit and removes its worktree', () => {
+  const repo = temp();
+  const git = (...args) => execFileSync('git', ['-C', repo, ...args], { encoding: 'utf8', stdio: 'pipe' });
+  try {
+    git('init'); git('config', 'user.name', 'test'); git('config', 'user.email', 'test@example.invalid');
+    writeFileSync(join(repo, 'ok.ts'), 'export const a = 1;\n');
+    git('add', '.'); git('-c', 'commit.gpgsign=false', 'commit', '-m', 'clean');
+    mkdirSync(join(repo, 'app'));
+    writeFileSync(join(repo, 'app/leak.ts'), LEAK);
+    for (const [dir, file] of [[repo, 'app/leak.ts'], [join(repo, 'app'), 'leak.ts']]) {   // the second path is not in the base
+      const d = JSON.parse(node(diffScript, dir, '--base', 'HEAD', '--format', 'json'));
+      assert.deepEqual(d.newLeads.map(f => f.file), [file]);
+    }
+    assert.throws(() => execFileSync(process.execPath, [diffScript, repo, '--base', 'no-such-ref'], { stdio: 'pipe' }), e => e.status === 2);
+    assert.equal(git('worktree', 'list').trim().split(/\r?\n/).length, 1);
+  } finally { rmSync(repo, { recursive: true, force: true }); }
+});
+test('--format github escapes file names and --fail-on sets the exit code', () => {
+  const dir = temp(), none = { inventory: {}, vendors: {}, findings: [] };
+  try {
+    const lead = (severity, n) => ({ id: 'DPDP003', severity, cite: 's.8(5)', title: 'T', fix: 'F', file: 'a,b:c%\n.ts', line: n, fp: severity + n });
+    const head = { ...none, findings: [...Array.from({ length: 12 }, (_, i) => lead('high', i + 1)), lead('low', 20)] };
+    const args = jsonFiles(dir, none, head);
+    const out = node(diffScript, ...args, '--format', 'github').trim().split(/\r?\n/);
+    assert.equal(out.length, 11);
+    for (const l of out) assert.match(l, /^::(warning|notice) file=a%2Cb%3Ac%25%0A\.ts,line=\d+,title=DPDP003 T::F \(s\.8\(5\)\)$/);
+    assert.ok(node(diffScript, ...args).includes('| `a,b:c% .ts` line 1 |'));   // a code span, so nothing in a file name renders
+    assert.throws(() => execFileSync(process.execPath, [diffScript, ...args, '--fail-on', 'high'], { stdio: 'pipe' }), e => e.status === 1);
+    assert.throws(() => execFileSync(process.execPath, [diffScript, '--from', 'x'], { stdio: 'pipe' }), e => e.status === 2);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
+test('citations in the compare report are real', () => {
+  const dir = temp();
+  try {
+    const md = join(dir, 'report.md');
+    writeFileSync(md, node(diffScript, ...jsonFiles(dir, fixture('clean-app'), fixture('leaky-app'))));
+    assert.match(node(join(skill, 'scripts/law.mjs'), 'check', md), /: [1-9]\d* citations, \d+ statutory quotes, 0 problem\(s\)/);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
 });

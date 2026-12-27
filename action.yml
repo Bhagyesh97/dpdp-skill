@@ -1,0 +1,72 @@
+name: DPDP Act check
+description: Shows what a pull request adds under India's DPDP Act - new personal data, new vendors and new leads to confirm
+author: Bhagyesh97
+branding:
+  icon: shield
+  color: blue
+inputs:
+  fail-on:
+    description: Fail the job when the change adds a lead at this level or above (high, medium or low). Leave empty to never fail.
+    default: ''
+  comment:
+    description: 'Post one summary comment on the pull request and keep it up to date. Needs the "pull-requests: write" permission.'
+    default: 'true'
+  token:
+    description: Token used to post the comment.
+    default: ${{ github.token }}
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        PR_NUMBER: ${{ github.event.pull_request.number }}
+        REPO: ${{ github.repository }}
+        FAIL_ON: ${{ inputs.fail-on }}
+        COMMENT: ${{ inputs.comment }}
+        GH_TOKEN: ${{ inputs.token }}
+      run: |
+        set -euo pipefail
+        scripts="$GITHUB_ACTION_PATH/skills/dpdp/scripts"
+        work="$RUNNER_TEMP/dpdp-check"
+        rm -rf "$work" && mkdir -p "$work"
+        marker='<!-- dpdp-check -->'
+
+        if [ -z "$BASE_SHA" ]; then
+          # Not a pull request: there is nothing to compare with, so show the full scan.
+          node "$scripts/scan.mjs" . >> "$GITHUB_STEP_SUMMARY"
+          echo "::notice title=DPDP check::Not a pull request, so the whole repository was scanned. See the run summary."
+          exit 0
+        fi
+
+        # The scanner only reads files as text. It never runs code from the pull request.
+        git cat-file -e "$BASE_SHA^{commit}" 2> /dev/null || git fetch --quiet --no-tags --depth=1 origin "$BASE_SHA" || {
+          echo "::error title=DPDP check::Could not fetch the base commit. Run actions/checkout before this action and leave persist-credentials on."
+          exit 1
+        }
+        git -c core.hooksPath=/dev/null worktree add --quiet --detach "$work/base" "$BASE_SHA"
+        node "$scripts/scan.mjs" "$work/base" --format json > "$work/base.json"
+        git worktree remove --force "$work/base"
+        node "$scripts/scan.mjs" . --format json > "$work/head.json"
+
+        diff() { node "$scripts/diff.mjs" --from "$work/base.json" --to "$work/head.json" "$@"; }
+        diff --format json > "$work/diff.json"
+        diff --format md > "$work/summary.md"
+        diff --format github
+        cat "$work/summary.md" >> "$GITHUB_STEP_SUMMARY"
+        empty=$(node -p 'JSON.parse(require("fs").readFileSync(process.argv[1], "utf8")).empty' "$work/diff.json")
+
+        if [ "$COMMENT" = "true" ] && [ -n "$PR_NUMBER" ]; then
+          { echo "$marker"; cat "$work/summary.md"; } > "$work/comment.md"
+          post() {
+            old=$(gh api "repos/$REPO/issues/$PR_NUMBER/comments" --paginate --jq ".[] | select(.body | startswith(\"$marker\")) | .id" | head -n 1)
+            if [ -n "$old" ]; then
+              gh api -X PATCH "repos/$REPO/issues/comments/$old" -F body=@"$work/comment.md" > /dev/null
+            elif [ "$empty" != "true" ]; then
+              gh api -X POST "repos/$REPO/issues/$PR_NUMBER/comments" -F body=@"$work/comment.md" > /dev/null
+            fi
+          }
+          post || echo "::notice title=DPDP check::Could not post the comment. The token is read-only, which is normal for pull requests from forks. The result is in the run summary."
+        fi
+
+        if [ -n "$FAIL_ON" ]; then diff --format json --fail-on "$FAIL_ON" > /dev/null; fi

@@ -4,6 +4,7 @@
 //   node scan.mjs [dir] [--format md|json|sarif] [--fail-on high|medium|low]
 // Suppress one line with a comment containing:  dpdp-ignore: <reason>
 import { readdirSync, readFileSync, lstatSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { join, relative, extname, basename } from 'node:path';
 
 const SKIP_DIR = new Set(['node_modules', '.git', 'dist', 'build', 'out', '.next', '.nuxt', 'vendor', 'venv', '.venv', '__pycache__', 'target', 'coverage', '.terraform', 'Pods', '.gradle', '.idea', 'bower_components']);
@@ -12,7 +13,7 @@ const DOC = new Set(['.md', '.txt']);
 const MAX = 1_000_000;
 
 // name -> [regex over snake_case text, high-risk?]
-const DATA = {
+export const DATA = {
   'Aadhaar': [/\b(aadhaar|aadhar|adhaar|uidai)(_|\b)/, true],
   'PAN': [/\bpan_(no|num|number|card)\b|\b(user|customer|kyc)_pan\b|^\s*["'`]?pan["'`]?\s*[:?]|^\s*["'`]?pan["'`]?\s+(varchar|text|char|string)/, true],
   'Passport / voter ID / driving licence': [/\b(passport|voter_id|epic_no|driving_licen[cs]e|dl_number)(_|\b)/, true],
@@ -87,6 +88,9 @@ const CAPS = [
   ['DPDP108', 'medium', 's.5(3), s.6(3)', 'notice in Eighth Schedule languages', /["'`\/_.{,\s](hi|bn|ta|te|mr|gu|kn|ml|pa|ur)([-_]IN)?["'`]?\s*[:\]]\s*["'`{\[]|["'\/](hi|ta|te|bn|mr)([-_]IN)?(\.json|["'])|hindi/i],
 ];
 
+// Identifies a lead by rule and line text only, so it survives a moved line or a renamed file.
+const fingerprint = (id, l) => createHash('sha1').update(`${id}|${l.trim().replace(/\s+/g, ' ')}`).digest('hex').slice(0, 12);
+
 export function scan(root) {
   const files = [], inventory = {}, vendors = {}, findings = [], skipped = [];
   (function walk(d) {
@@ -120,7 +124,7 @@ export function scan(root) {
       const ctx = { storage: (fileStorage || ddl) && !doc, get near() { return lines.slice(Math.max(0, i - 3), i + 4).join(' '); } };
       for (const [id, sev, cite, title, fix, test] of RULES) {
         if (doc && id !== 'DPDP001') continue;
-        if (test(l, s, ctx)) findings.push({ id, severity: isTest && sev === 'high' ? 'low' : sev, cite, title, fix, file: rel, line: i + 1, test: isTest || undefined });
+        if (test(l, s, ctx)) findings.push({ id, severity: isTest && sev === 'high' ? 'low' : sev, cite, title, fix, file: rel, line: i + 1, test: isTest || undefined, fp: fingerprint(id, l) });
       }
     });
   }
@@ -144,7 +148,7 @@ function toMd(r) {
 function toSarif(r) {
   const defs = [...RULES.map(([id, , cite, title]) => ({ id, title, cite })), ...CAPS.map(([id, , cite, what]) => ({ id, cite, title: `No trace of ${what}` }))];
   return { $schema: 'https://json.schemastore.org/sarif-2.1.0.json', version: '2.1.0', runs: [{ tool: { driver: { name: 'dpdp-skill', rules: defs.map(d => ({ id: d.id, shortDescription: { text: d.title }, help: { text: `DPDP ${d.cite}` } })) } },
-    results: r.findings.filter(f => f.file).map(f => ({ ruleId: f.id, level: { high: 'error', medium: 'warning', low: 'note' }[f.severity], message: { text: `${f.title}. ${f.fix}. (${f.cite})` }, locations: [{ physicalLocation: { artifactLocation: { uri: encodeURI(f.file) }, region: { startLine: f.line } } }] })) }] };
+    results: r.findings.filter(f => f.file).map(f => ({ ruleId: f.id, level: { high: 'error', medium: 'warning', low: 'note' }[f.severity], message: { text: `${f.title}. ${f.fix}. (${f.cite})` }, locations: [{ physicalLocation: { artifactLocation: { uri: encodeURI(f.file) }, region: { startLine: f.line } } }], partialFingerprints: { 'dpdp/v1': f.fp } })) }] };
 }
 
 if (process.argv[1] && basename(process.argv[1]) === 'scan.mjs') {

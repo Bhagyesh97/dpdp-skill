@@ -50,6 +50,7 @@ Ask in plain words:
 | `references/law-act.md`, `law-rules.md` | Full text of the Act and Rules, one citable line per provision, with the 2025 corrigenda and the October 2026 amendment order folded in |
 | `references/` guides | Duties mapped to code and evidence, build patterns, audit method, breach steps, dates in force, and common mistakes |
 | `scripts/scan.mjs` | Finds personal data, vendors and risky patterns. Outputs Markdown, JSON or SARIF and can fail a CI build |
+| `scripts/diff.mjs` | Compares two scans and reports only what a change adds. Used by the pull request check |
 | `scripts/law.mjs` | Shows and searches provisions. Fails a document with an invented citation or altered quote |
 | `scripts/clock.mjs` | What is in force on a date, and breach deadlines |
 | `assets/` | PostgreSQL tables, notice, consent form, rights page, processor agreement, breach kit, data map, DPIA and audit report |
@@ -66,6 +67,37 @@ node skills/dpdp/scripts/scan.mjs . --fail-on high
 
 Results are leads to check, not violations. The scanner matches patterns: it cannot judge most access control, and a clean scan
 does not mean you comply.
+
+### Check every pull request
+
+Add this workflow to a repository and each pull request shows what it adds: a new kind of personal data, a new third party, or
+a new lead. It stays silent when a change adds nothing.
+
+```yaml
+# .github/workflows/dpdp.yml
+name: dpdp
+on: pull_request
+permissions:
+  contents: read
+  pull-requests: write   # only for the summary comment
+jobs:
+  dpdp:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: Bhagyesh97/dpdp-skill@v1
+```
+
+It compares the pull request with its base branch, so old code does not flood the result. Leads show as notes on the changed
+lines and in the run summary. By default it never fails the build; add `with: { fail-on: high }` to block a change that adds a
+high lead. It only reads files as text and never runs code from the pull request. Pull requests from forks get the notes and
+the summary but no comment, because GitHub gives them a read-only token.
+
+To see the same thing locally before you push:
+
+```bash
+node skills/dpdp/scripts/diff.mjs . --base main
+```
 
 ## Points people often get wrong
 

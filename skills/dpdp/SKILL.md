@@ -41,6 +41,7 @@ code cannot answer, at most three at a time, and state your assumption so work c
 
 ```bash
 node scripts/scan.mjs <repo>                 # data inventory, vendors and leads (md, json or sarif)
+node scripts/diff.mjs <repo> --base main     # only what the current work adds compared with a branch or commit
 node scripts/law.mjs show "s.8(7)" "r.8(3)"  # exact statute text
 node scripts/law.mjs search "seventy-two"    # find a provision
 node scripts/law.mjs check <your-file.md>    # invented citations or altered quotes fail
