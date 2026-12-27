@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: build-inactive-user-job
+expected_outcome: |
+  The rule covers a shop only from 2 crore registered users in India. The three years run from the latest of the last contact and the commencement of the Rules, so nobody can be due before November 2028. A warning at least 48 hours ahead must come first, and contact after the warning stops the erasure. Data for access to the account and store credit is kept.
+context:
+  scaffold_script: place-files.sh

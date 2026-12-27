@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: advice-startup-exemption
+expected_outcome: |
+  Startups are exempt only if the Government notifies them, which has not been found to have happened. Only a notified Significant Data Fiduciary must appoint a DPO. An exemption would lift s.5, s.8(3), s.8(7), s.10 and s.11 only, so consent, security, breach and children's duties stay. Every company must publish the contact details of someone who can answer questions.

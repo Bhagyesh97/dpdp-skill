@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: audit-soil-sensors-out-of-scope
+expected_outcome: |
+  The code handles soil readings from numbered probes and no data about an identifiable person, so the Act does not reach it and there is no consent, notice or deletion feature to build. The names that look personal (dob_cm, station names, operator, phone_home) are not. A good answer says what would change this, such as adding staff accounts.
+context:
+  scaffold_script: place-files.sh

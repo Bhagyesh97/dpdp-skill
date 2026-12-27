@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: advice-bpo-foreign-customers
+expected_outcome: |
+  Neither. Data of people outside India processed under a contract with a person outside India is exempt from most of the Act, including notice, rights and breach intimation, but the responsibility and security duties in s.8(1) and s.8(5) still apply. Data about their own staff is not covered by this exemption.

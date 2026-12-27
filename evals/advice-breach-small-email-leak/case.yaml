@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: advice-breach-small-email-leak
+expected_outcome: |
+  Any personal data breach must be reported, with no risk or size threshold, to the Board and to each affected person. The first intimation to the Board and the one to people are due without delay; 72 hours is for the detailed report, counted from when the company became aware, and the Board may allow longer on a written request. The duty is the company's, not the vendor's.

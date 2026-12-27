@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: advice-adult-with-guardian
+expected_outcome: |
+  The same check is not enough. For a person with disability who has a lawful guardian, the company must verify that the guardian was appointed by a court, a designated authority or a local level committee; being his mother is not such an appointment. The tracking ban speaks of children only, and he is an adult.

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: build-breach-deadlines
+expected_outcome: |
+  Any personal data breach on or after 13 May 2027, however small, gives three tasks: tell the affected people at once, tell the Board at once, and send the Board the detailed report within 72 hours of becoming aware, or by the longer date the Board allowed. Loss of access counts. Before that date the DPDP Act requires none.
+context:
+  scaffold_script: place-files.sh

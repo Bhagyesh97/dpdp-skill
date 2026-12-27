@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: audit-near-clean-clinic
+expected_outcome: |
+  The app is close to ready. The one planted gap is access logs kept for 180 days instead of one year. The rest is meant to look suspicious but is acceptable: an Aadhaar vault token, a fake number in a test, an email provider in the United States under contract, and no parental consent for health services given by a clinic to a child.
+context:
+  scaffold_script: place-files.sh

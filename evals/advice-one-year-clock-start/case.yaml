@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: advice-one-year-clock-start
+expected_outcome: |
+  The year runs from the processing, here the transaction of 2 June 2027, so the order record can go on about 2 June 2028, not January 2029. Erasure then is a duty. The cloud provider must keep its copy for the same minimum and then erase it.

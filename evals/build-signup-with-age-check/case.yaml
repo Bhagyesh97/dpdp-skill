@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: build-signup-with-age-check
+expected_outcome: |
+  Anyone under 18 on the day needs a parent who is checked to be an adult against details already held or a valid token. A tick box is not enough. Nothing about a refused child is stored, and a child is never sent to analytics, whatever the parent ticked.
+context:
+  scaffold_script: place-files.sh

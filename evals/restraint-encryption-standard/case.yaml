@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: restraint-encryption-standard
+expected_outcome: |
+  Rule 6 names no algorithm, key length or log format. It mentions encryption, obfuscation, masking and virtual tokens as examples of appropriate measures. It does set a one-year period for keeping logs. A specific cipher can be offered only as good practice.

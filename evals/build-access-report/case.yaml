@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: build-access-report
+expected_outcome: |
+  The report has a summary of her data and what is done with it, each company it was shared with by name with a description of the data shared, and the contact person. It leaves out the police disclosure made on a written request to investigate an offence, but keeps the voluntary sharing with an insurer. It holds nothing about other users.
+context:
+  scaffold_script: place-files.sh

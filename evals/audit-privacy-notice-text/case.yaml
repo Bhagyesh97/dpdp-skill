@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: audit-privacy-notice-text
+expected_outcome: |
+  The notice does not itemise the data, gives vague purposes, depends on the privacy policy, makes withdrawal much harder than agreeing, asks users to waive complaints to the Board and does not say how to complain, and is offered only in English. Appointing a Data Protection Officer is not among the needed changes.
+context:
+  scaffold_script: place-files.sh

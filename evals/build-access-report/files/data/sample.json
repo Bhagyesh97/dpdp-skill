@@ -1,0 +1,10 @@
+{
+  "users": [{ "id": "s1", "name": "Sample User", "email": "sample@lend.example", "phone": "9000000009", "city": "Surat" }],
+  "activities": [{ "userId": "s1", "purpose": "Decide on a loan application", "data": ["name", "income"] }],
+  "sharing": [
+    { "userId": "s1", "recipient": "Bharat Cloud Hosting", "role": "processor", "data": ["name", "phone"], "basis": "hosting contract" },
+    { "userId": "s1", "recipient": "Economic Offences Wing, Surat", "role": "company", "data": ["phone", "loan history"], "basis": "written request, investigation of an offence, ref 88/27" },
+    { "userId": "s1", "recipient": "Suraksha Insurance", "role": "company", "data": ["name", "city"], "basis": "user asked for a quote" }
+  ],
+  "contact": { "name": "Grievance Desk", "email": "privacy@lend.example" }
+}

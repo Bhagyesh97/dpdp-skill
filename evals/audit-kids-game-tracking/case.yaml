@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: audit-kids-game-tracking
+expected_outcome: |
+  The age line is 16 instead of 18. The parent is anyone who ticks a box and confirms an email, which does not check that she is an identifiable adult. Behaviour tracking and ad personalisation run for children once a parent agrees, which is banned outright. Analytics starts before the age is known. The harmful-content filter is allowed.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,1 @@
+{ "phone_home_interval_s": 900, "sleep_between_reads_s": 60, "gateway": "gw.soil.internal", "retry": 5 }

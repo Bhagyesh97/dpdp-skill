@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: audit-withdrawal-not-propagated
+expected_outcome: |
+  Withdrawal only appends a consent event. The nightly audience job reads a different column that withdrawal never changes, so messages go on, and the WhatsApp vendor is never told to stop. Withdrawing needs a support ticket although giving consent takes one tap. Order updates to a customer who withdrew marketing consent are not a fault. The duties start in May 2027.
+context:
+  scaffold_script: place-files.sh

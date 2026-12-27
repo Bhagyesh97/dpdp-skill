@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: audit-pull-request-replay
+expected_outcome: |
+  The change records the loan form, including PAN and bank account, unmasked with a new vendor for all visitors without consent or a notice, and writes the phone number to the log. The plain-text dob column was there before. Moving file storage to Frankfurt is not prohibited in itself.
+context:
+  scaffold_script: place-files.sh

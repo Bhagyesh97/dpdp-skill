@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: build-delete-account
+expected_outcome: |
+  The account and orders leave the live store at once and the vendor stops using the data. The data, orders and logs go to the restricted store for at least one year from each processing, and longer where another law says so. Then they are erased, at the vendor too, and not before.
+context:
+  scaffold_script: place-files.sh

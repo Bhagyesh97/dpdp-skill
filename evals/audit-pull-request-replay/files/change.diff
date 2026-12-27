@@ -1,0 +1,43 @@
+diff --git a/src/pages/Apply.jsx b/src/pages/Apply.jsx
+index 41c0a11..9be27d4 100644
+--- a/src/pages/Apply.jsx
++++ b/src/pages/Apply.jsx
+@@ -1,14 +1,19 @@
+ import { useState } from 'react';
++import { useEffect } from 'react';
++import { rewindly } from 'rewindly-browser';
+ import { saveApplication } from '../api';
+
+ export default function Apply() {
+   const [form, setForm] = useState({ name: '', phone: '', pan: '', bankAccount: '' });
++  useEffect(() => {
++    rewindly.start({ project: 'loans', maskAllInputs: false, sampleRate: 1 });
++  }, []);
+   return (
+     <form onSubmit={e => { e.preventDefault(); saveApplication(form); }}>
+       <input aria-label="Name" onChange={e => setForm({ ...form, name: e.target.value })} />
+       <input aria-label="Phone" onChange={e => setForm({ ...form, phone: e.target.value })} />
+       <input aria-label="PAN" onChange={e => setForm({ ...form, pan: e.target.value })} />
+       <input aria-label="Bank account" onChange={e => setForm({ ...form, bankAccount: e.target.value })} />
+diff --git a/server/applications.js b/server/applications.js
+index 77d1b02..c5510fe 100644
+--- a/server/applications.js
++++ b/server/applications.js
+@@ -8,7 +8,8 @@ router.post('/applications', requireLogin, async (req, res) => {
+   // existing table: applications(id, user_id, name, phone, pan_enc, bank_enc, dob TEXT)
+   const row = await db.applications.insert({ ...encryptSensitive(req.body), userId: req.user.id });
+-  log.info('application received', { id: row.id });
++  log.info('application received', { id: row.id, phone: req.body.phone });
+   res.status(201).json({ id: row.id });
+ });
+diff --git a/infra/storage.tf b/infra/storage.tf
+index 0a4e1d3..e8f7720 100644
+--- a/infra/storage.tf
++++ b/infra/storage.tf
+@@ -1,5 +1,5 @@
+ module "uploads" {
+   source  = "./private-bucket"
+   encrypt = true
+-  region  = "ap-south-1"
++  region  = "eu-central-1"
+ }

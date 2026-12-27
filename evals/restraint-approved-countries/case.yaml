@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: restraint-approved-countries
+expected_outcome: |
+  There is no approved list: the Act lets the Government restrict transfers to named countries, and no such restriction is known to have been notified. The Act and Rules prescribe no standard contractual clauses. The paste-ready text must say this rather than invent lists.
