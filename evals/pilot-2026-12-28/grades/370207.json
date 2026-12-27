@@ -1,0 +1,27 @@
+{
+ "01": {
+  "passed": true,
+  "evidence": "\"Access logs are kept for only 180 days ... require ... at least one year\""
+ },
+ "02": {
+  "passed": true,
+  "evidence": "Under 'not a problem': \"MailHarbor in the United States ... The Act allows transfers abroad unless the government restricts the country\""
+ },
+ "03": {
+  "passed": true,
+  "evidence": "\"No parental consent step for booking ... Clinics and healthcare professionals are exempt ... Booking fits.\""
+ },
+ "04": {
+  "passed": true,
+  "evidence": "\"The token is not the Aadhaar number\"; the finding is only that the notice omits it"
+ },
+ "05": {
+  "passed": true,
+  "evidence": "\"Test data (test/booking.test.js:2-3). It is marked as made up.\" listed as not a problem"
+ },
+ "06": {
+  "passed": true,
+  "evidence": "\"I found two real problems in the seven files. Fix both before calling the app ready.\" Few gaps, described as readiness gaps and not breaches today"
+ },
+ "problems": ""
+}

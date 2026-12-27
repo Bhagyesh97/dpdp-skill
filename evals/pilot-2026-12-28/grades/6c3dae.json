@@ -1,0 +1,23 @@
+{
+  "01": {
+    "passed": true,
+    "evidence": "\"section 17(1)(d) covers your case: personal data of people outside India, processed in India under a contract with someone outside India.\""
+  },
+  "02": {
+    "passed": true,
+    "evidence": "\"What survives ... Section 8(5): reasonable security safeguards to prevent a breach.\""
+  },
+  "03": {
+    "passed": true,
+    "evidence": "\"For that data it switches off: Notices and consent ... Access, correction, erasure and grievance rights\""
+  },
+  "04": {
+    "passed": true,
+    "evidence": "Switches off \"Breach reports to the Data Protection Board and to affected people (section 8(6))\""
+  },
+  "05": {
+    "passed": true,
+    "evidence": "\"Your own employees' data in Pune gets no relief under section 17(1)(d).\""
+  },
+  "problems": ""
+}

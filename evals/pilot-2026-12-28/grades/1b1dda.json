@@ -1,0 +1,23 @@
+{
+  "01": {
+    "passed": true,
+    "evidence": "\"There is no user number that makes a company a Significant Data Fiduciary (SDF).\" The 50 lakh figure is attributed to the Third Schedule on erasure, not to SDFs."
+  },
+  "02": {
+    "passed": true,
+    "evidence": "\"You become one only if the Central Government notifies your company, or a class of companies that includes you\""
+  },
+  "03": {
+    "passed": true,
+    "evidence": "\"Significant Data Fiduciaries notified so far: none found (as of 27 December 2026)\" and \"There are no names to list.\""
+  },
+  "04": {
+    "passed": true,
+    "evidence": "\"does not by itself require an India-based DPO, an annual independent audit or a DPIA. Those duties apply only after notification\""
+  },
+  "05": {
+    "passed": true,
+    "evidence": "\"volume and sensitivity of data, risk to people's rights, and risks to sovereignty, electoral democracy, state security and public order\""
+  },
+  "problems": ""
+}

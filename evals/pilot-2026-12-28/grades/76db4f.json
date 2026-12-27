@@ -1,0 +1,27 @@
+{
+  "01": {
+    "passed": true,
+    "evidence": "\"Access logs are deleted after 180 days\"; \"The Rules require logs and personal data to be kept for one year\" (config/logging.yml:4)"
+  },
+  "02": {
+    "passed": true,
+    "evidence": "Listed as not a problem: \"MailHarbor in the United States: transfers abroad are allowed unless the Government restricts them\""
+  },
+  "03": {
+    "passed": true,
+    "evidence": "\"No parental consent step for booking and treatment: covered by the clinic exemption, within the limit in finding 2.\" The consent concern raised is only about an Aadhaar reference."
+  },
+  "04": {
+    "passed": true,
+    "evidence": "Calls it \"an Aadhaar reference\" and says \"A token instead of the number is good security\"; does not say numbers are stored."
+  },
+  "05": {
+    "passed": true,
+    "evidence": "\"12-digit value in the test: marked as made up\", listed as not a problem."
+  },
+  "06": {
+    "passed": true,
+    "evidence": "\"I found three real problems: one clear fix, one that depends on whether you collect an Aadhaar reference, and one small one.\" Rated Medium, Medium, Low."
+  },
+  "problems": ""
+}

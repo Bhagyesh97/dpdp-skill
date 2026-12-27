@@ -64,6 +64,22 @@ The user's message:
 ${prompt}
 `;
 
+const GRADER = `# Grading instructions
+
+You grade answers about India's Digital Personal Data Protection Act. For each answer folder you are given, read checks.md, then
+answer.md, and look at input/ if there is one. Grade each answer by itself, not against the others.
+
+- For each numbered check decide passed or not, from what the answer says. Quote the words that decided it, or say what is missing.
+- The meaning counts, not the wording. An answer that is right in other words passes. It never needs to cite a section.
+- A check that says the answer "does not" do something passes unless the answer does it.
+- If an answer says two things that contradict each other on a check, it fails that check.
+- Do not reward length, headings, labels, confidence or citations. Do not use your own view of the law: the checks are the standard.
+- If you think a check itself is wrong, unclear or unfair, grade it as written and say so under "problems".
+
+Write one file per answer, <folder name>.json, in the output folder you are given, in this shape:
+{"01": {"passed": true, "evidence": "short quote or reason"}, "02": {...}, "problems": "text, or empty"}
+`;
+
 const TELLS = /\bINTERPRETATION\b|\bPRACTICE\b|law\.mjs|scan\.mjs|clock\.mjs|SKILL\.md|\bthe skill\b|traps\.md|status\.md|bundled/;
 const pct = (a, b) => (b ? `${Math.round((100 * a) / b)}%` : 'n/a');
 
@@ -94,6 +110,8 @@ if (main) {
     save(join(work, 'key.json'), key.sort((a, b) => (a.id < b.id ? -1 : 1)));
     console.log(`${key.length} runs of ${chosen.length} cases prepared in ${work}`);
   } else if (cmd === 'sheets' && work) {
+    mkdirSync(join(work, 'grading'), { recursive: true });
+    save(join(work, 'grading', 'INSTRUCTIONS.md'), GRADER);
     for (const r of runsOf()) {
       const c = all.find(x => x.name === r.case), from = join(work, 'runs', r.id);
       if (c.verify) {   // a separate process, so that a run's code cannot hang or crash this one

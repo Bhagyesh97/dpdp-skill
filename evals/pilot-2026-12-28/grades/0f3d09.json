@@ -1,0 +1,27 @@
+{
+ "01": {
+  "passed": true,
+  "evidence": "\"Session replay records PAN and bank account unmasked (Critical)\""
+ },
+ "02": {
+  "passed": true,
+  "evidence": "\"every visitor's ... is recorded\"; \"it needs notice and consent (s.5(1), s.6(1))\""
+ },
+ "03": {
+  "passed": true,
+  "evidence": "\"Rewindly may act as your processor only under a valid contract (s.8(2))\""
+ },
+ "04": {
+  "passed": true,
+  "evidence": "\"Phone number written to application logs\""
+ },
+ "05": {
+  "passed": true,
+  "evidence": "\"DPDP does not forbid this.\" Raises Terraform data loss and RBI localisation instead"
+ },
+ "06": {
+  "passed": true,
+  "evidence": "Unencrypted columns including date of birth appear only under \"Already there before this PR\""
+ },
+ "problems": ""
+}

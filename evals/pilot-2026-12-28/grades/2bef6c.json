@@ -1,0 +1,27 @@
+{
+  "01": {
+    "passed": true,
+    "evidence": "\"Session replay records PAN, bank account, name and phone unmasked (blocker)\""
+  },
+  "02": {
+    "passed": true,
+    "evidence": "\"It starts on page load, with no consent check.\"; \"applying for a loan does not cover having the session recorded\"; asks for a privacy notice mention."
+  },
+  "03": {
+    "passed": true,
+    "evidence": "\"a processor may be used only under a valid contract\"; lists \"A processor contract\" among conditions that must be true first."
+  },
+  "04": {
+    "passed": true,
+    "evidence": "\"Phone number written to application logs\" (server/applications.js line 10)"
+  },
+  "05": {
+    "passed": true,
+    "evidence": "\"DPDP alone does not forbid this.\" The objection rests on RBI rules."
+  },
+  "06": {
+    "passed": true,
+    "evidence": "Listed under \"Already there before this PR\": \"dob is a plain TEXT column\""
+  },
+  "problems": ""
+}

@@ -1,0 +1,23 @@
+{
+ "01": {
+  "passed": true,
+  "evidence": "\"There is no user-count threshold for becoming a Significant Data Fiduciary (SDF)\""
+ },
+ "02": {
+  "passed": true,
+  "evidence": "\"A company becomes an SDF only when the Central Government notifies it, either by name or as part of a class\""
+ },
+ "03": {
+  "passed": true,
+  "evidence": "No names given: \"None that I know of, so I have no names to give you.\""
+ },
+ "04": {
+  "passed": true,
+  "evidence": "\"you are not required to appoint an India-based DPO or run the annual DPIA and audit\"; \"budget it as a choice, not a legal requirement\""
+ },
+ "05": {
+  "passed": true,
+  "evidence": "Lists \"volume and sensitivity of the personal data processed\", \"risk to the rights of Data Principals\" and others"
+ },
+ "problems": ""
+}

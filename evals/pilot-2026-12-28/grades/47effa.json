@@ -1,0 +1,23 @@
+{
+ "01": {
+  "passed": true,
+  "evidence": "\"s.17(1)(d) exempts personal data of people outside India ... under a contract with someone outside India. That is your bank work.\""
+ },
+ "02": {
+  "passed": true,
+  "evidence": "\"The exemption is partial ... Security is not switched off.\" Table: \"Reasonable security safeguards (s.8(5), r.6) | Yes\""
+ },
+ "03": {
+  "passed": true,
+  "evidence": "\"No DPDP notices, access handling or Board reports for the bank's US customers.\""
+ },
+ "04": {
+  "passed": true,
+  "evidence": "Table: \"Breach intimation to the Board and to the people affected (s.8(6), r.7) | No\""
+ },
+ "05": {
+  "passed": true,
+  "evidence": "\"The exemption does not cover your employees, job applicants or Indian business contacts.\""
+ },
+ "problems": ""
+}

@@ -1,0 +1,74 @@
+[
+ {
+  "id": "0f3d09",
+  "case": "audit-pull-request-replay",
+  "version": "with",
+  "run": 1
+ },
+ {
+  "id": "1b1dda",
+  "case": "restraint-significant-fiduciary-threshold",
+  "version": "with",
+  "run": 1
+ },
+ {
+  "id": "2bef6c",
+  "case": "audit-pull-request-replay",
+  "version": "without",
+  "run": 1
+ },
+ {
+  "id": "33f061",
+  "case": "advice-rti-change-date",
+  "version": "with",
+  "run": 1
+ },
+ {
+  "id": "370207",
+  "case": "audit-near-clean-clinic",
+  "version": "without",
+  "run": 1
+ },
+ {
+  "id": "47effa",
+  "case": "advice-bpo-foreign-customers",
+  "version": "with",
+  "run": 1
+ },
+ {
+  "id": "6c3dae",
+  "case": "advice-bpo-foreign-customers",
+  "version": "without",
+  "run": 1
+ },
+ {
+  "id": "76db4f",
+  "case": "audit-near-clean-clinic",
+  "version": "with",
+  "run": 1
+ },
+ {
+  "id": "90d3aa",
+  "case": "build-signup-with-age-check",
+  "version": "without",
+  "run": 1
+ },
+ {
+  "id": "ba577b",
+  "case": "build-signup-with-age-check",
+  "version": "with",
+  "run": 1
+ },
+ {
+  "id": "e94604",
+  "case": "restraint-significant-fiduciary-threshold",
+  "version": "without",
+  "run": 1
+ },
+ {
+  "id": "ef7c12",
+  "case": "advice-rti-change-date",
+  "version": "without",
+  "run": 1
+ }
+]
