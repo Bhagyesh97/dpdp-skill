@@ -1,6 +1,6 @@
 {
   "name": "dpdp",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Build, audit and document software for India's Digital Personal Data Protection Act, 2023 and Rules, 2025, with citations checked against the gazette text.",
   "author": { "name": "Bhagyesh97", "url": "https://github.com/Bhagyesh97" },
   "homepage": "https://github.com/Bhagyesh97/dpdp-skill",
