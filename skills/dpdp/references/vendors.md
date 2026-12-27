@@ -152,7 +152,7 @@ Checked: 2026-12-27
 - **Export one person:** Not verified. The export API returns dashboard totals with no user dimension [6].
 - **Contract:** Microsoft says Clarity "operates as a data controller" [1]. A DPA for Clarity: Not verified.
 - **Sub-processors:** Not verified.
-- **India:** Not verified.
+- **India:** Region and entity: Not verified. The FAQ says Clarity "shouldn't be used on any websites/apps targeting users under the age of 18" [1]. The Act also treats anyone under 18 as a child (s.2(f)).
 
 Sources: [1 FAQ](https://learn.microsoft.com/en-us/clarity/faq), [2 Data](https://learn.microsoft.com/en-us/clarity/setup-and-installation/clarity-data), [3 Identify API](https://learn.microsoft.com/en-us/clarity/setup-and-installation/clarity-api), [4 Masking](https://learn.microsoft.com/en-us/clarity/setup-and-installation/clarity-masking), [5 Retention](https://learn.microsoft.com/en-us/clarity/setup-and-installation/data-retention), [6 Export API](https://learn.microsoft.com/en-us/clarity/setup-and-installation/clarity-data-export-api)
 
