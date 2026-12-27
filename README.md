@@ -1,0 +1,102 @@
+# DPDP skill
+
+A free, open-source skill that helps AI coding agents build, audit and document software for India's
+**Digital Personal Data Protection Act, 2023** and **DPDP Rules, 2025**. It works in Claude Code and other agents that read
+`SKILL.md` files.
+
+It carries the full gazette text of the Act and Rules, so the agent reads the law instead of recalling it, and a script checks
+its citations.
+
+> Most DPDP duties start on **13 May 2027**. This is an engineering tool, not legal advice or a compliance certificate.
+
+## Install
+
+**Claude Code**
+
+```text
+/plugin marketplace add Bhagyesh97/dpdp-skill
+/plugin install dpdp@dpdp-skill
+```
+
+**Other agents**, using the [skills](https://github.com/vercel-labs/skills) installer:
+
+```bash
+npx skills add Bhagyesh97/dpdp-skill
+```
+
+**By hand:** copy `skills/dpdp` into your agent's skills folder, such as `~/.claude/skills/` or `.claude/skills/` in a project.
+For the Claude app, zip the `skills/dpdp` folder and upload it where you manage skills.
+
+The scripts need Node 18 or later. They have no dependencies and make no network calls.
+
+## Use
+
+Ask in plain words:
+
+- "Are we ready for DPDP? Audit this repo."
+- "Add a delete-my-account feature that follows DPDP."
+- "Fix our signup consent. We also have users under 18."
+- "Write our privacy notice from what the code collects."
+- "A storage bucket was public for two days. What do we do?"
+- "A vendor says we must buy a Consent Manager. True?"
+
+## What is inside
+
+| Part | What it does |
+|---|---|
+| `references/law-act.md`, `law-rules.md` | Full text of the Act and Rules, one citable line per provision, with the 2025 corrigenda and the October 2026 amendment order folded in |
+| `references/` guides | Duties mapped to code and evidence, build patterns, audit method, breach steps, dates in force, and common mistakes |
+| `scripts/scan.mjs` | Finds personal data, vendors and risky patterns. Outputs Markdown, JSON or SARIF and can fail a CI build |
+| `scripts/law.mjs` | Shows and searches provisions. Fails a document with an invented citation or altered quote |
+| `scripts/clock.mjs` | What is in force on a date, and breach deadlines |
+| `assets/` | PostgreSQL tables, notice, consent form, rights page, processor agreement, breach kit, data map, DPIA and audit report |
+| `sources/` | The official PDFs, with URLs and SHA-256 hashes in `skills/dpdp/references/sources.json` |
+
+Every point is labelled `LAW`, `INTERPRETATION` or `PRACTICE`, so you can see what is required and what is only advice.
+
+### Scan a repo without an agent
+
+```bash
+node skills/dpdp/scripts/scan.mjs path/to/repo
+node skills/dpdp/scripts/scan.mjs . --fail-on high
+```
+
+Results are leads to check, not violations. The scanner matches patterns: it cannot judge most access control, and a clean scan
+does not mean you comply.
+
+## Points people often get wrong
+
+- There is no "legitimate interests" ground. You need consent or a listed use (s.4(1), s.7).
+- A child is anyone under 18 (s.2(f)). Tracking and targeted ads directed at children are banned, even if a parent agrees (s.9(3)).
+- Every personal data breach is reportable, with no risk threshold (s.8(6)).
+- Deleting everything at once on request conflicts with a one-year retention rule (r.8(3)).
+- Startups are not automatically exempt (s.17(3)), and ordinary companies need not appoint a DPO (s.10).
+
+## Does it replace paid DPDP tools?
+
+Partly. It does the work of finding gaps, writing documents and building features in your own code. It does **not** host a consent
+platform, connect to your SaaS tools, supply reviewed translations or give legal sign-off. If you need those, pay for them.
+See [docs/landscape.md](docs/landscape.md) for prices and other free projects.
+
+## How it was tested
+
+- Automated tests cover the legal text, citations, dates, templates and scanner.
+- The bundled law was compared with the gazette PDFs by script.
+- The scanner was tuned on two large open-source projects.
+- Agents did three tasks with and without the skill. The plain model was already strong, and both got the main legal points right.
+  The skill's gains were checked citations, clear labels and a consistent report. Details, including where the plain model did
+  better, are in [evals/README.md](evals/README.md).
+
+No lawyer has reviewed this project. If you are one, corrections are very welcome.
+
+## Limits
+
+- Checked on 27 December 2026. New notifications can change the answer, so check the
+  [MeitY](https://www.meity.gov.in) site and [e-Gazette](https://egazette.gov.in).
+- Sector rules (RBI, SEBI, IRDAI, telecom, health) and other countries' laws are not covered.
+- Get a lawyer for exemptions, Significant Data Fiduciary status, retention conflicts and live breaches.
+
+## Contribute
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Code and guides are under the [MIT licence](LICENSE). The PDFs in `sources/` are Government of
+India gazette publications and are not covered by it. This project is not affiliated with the Government of India.

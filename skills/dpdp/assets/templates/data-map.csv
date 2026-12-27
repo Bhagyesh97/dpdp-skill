@@ -1,0 +1,2 @@
+activity,purpose,ground,data_items,people,children_possible,source,systems,shared_with,recipient_role,region,contract,notice_version,retention_trigger,hold_until,other_law_requiring_retention,erasure_method,security,owner,evidence
+Account signup,Create and secure the account,consent s.6,"email; mobile",customers,no,signup form,users table (Postgres),Example SMS vendor,processor,India,DPA 2027-01,2027-05-01.1,account closed,1 year from last processing (r.8(3)),,erasure job + vendor API,TLS; encrypted at rest; role-based access,Platform team,src/signup.ts:42

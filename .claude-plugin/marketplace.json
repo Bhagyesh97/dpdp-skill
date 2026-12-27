@@ -1,0 +1,12 @@
+{
+  "name": "dpdp-skill",
+  "owner": { "name": "Bhagyesh97" },
+  "description": "Free, open-source DPDP Act skill for developers",
+  "plugins": [
+    {
+      "name": "dpdp",
+      "source": "./",
+      "description": "Build, audit and document software for India's DPDP Act, with citations checked against the gazette text."
+    }
+  ]
+}

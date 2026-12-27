@@ -1,0 +1,100 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync, readdirSync, existsSync, mkdtempSync, mkdirSync, writeFileSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { createHash } from 'node:crypto';
+import { fileURLToPath } from 'node:url';
+import { join } from 'node:path';
+import { law, exists, normalise, check } from '../skills/dpdp/scripts/law.mjs';
+import { status, breach } from '../skills/dpdp/scripts/clock.mjs';
+import { scan, verhoeff } from '../skills/dpdp/scripts/scan.mjs';
+
+const root = fileURLToPath(new URL('..', import.meta.url));
+const skill = join(root, 'skills/dpdp');
+const read = p => readFileSync(join(skill, p), 'utf8');
+
+test('statute text is complete', () => {
+  for (let i = 1; i <= 44; i++) assert.ok(exists(`s.${i}`), `s.${i}`);
+  for (let i = 1; i <= 23; i++) assert.ok(exists(`r.${i}`), `r.${i}`);
+  for (const c of ['s.2(zb)', 's.7(i)', 's.8(11)', 's.17(5)', 's.40(2)(z)', 'r.6(1)(g)', 'r.7(2)(b)(vi)', 'r.14(5)']) assert.ok(law.has(c), c);
+  assert.ok(!exists('s.45')); assert.ok(!exists('s.8(12)')); assert.ok(!exists('r.24'));
+});
+test('later amendments and corrigenda are folded in', () => {
+  assert.match(law.get('s.9(1)'), /a child or of a person with disability/);
+  assert.match(law.get('s.10(2)(c)(ii)'), /^periodic data audit/);
+  assert.match(law.get('r.23(1)'), /given in such order\./);
+  assert.match(law.get('r.1(4)'), /in the Official Gazette/);
+});
+test('key provisions carry the expected words', () => {
+  assert.match(law.get('s.2(f)'), /eighteen years/);
+  assert.match(law.get('r.7(2)(b)'), /seventy-two hours/);
+  assert.match(law.get('r.8(3)'), /minimum period of one year/);
+  assert.match(law.get('r.14(3)'), /not exceeding ninety days/);
+  assert.match(law.get('Schedule item 1'), /two hundred and fifty crore/);
+});
+test('citation checker', () => {
+  assert.equal(normalise('Section 8 (5)'), 's.8(5)');
+  assert.equal(check('Under s.8(5) and Rule 7(2) do this').bad.length, 0);
+  assert.equal(check('Under Section 47 you must').bad.length, 1);
+  assert.equal(check('IT Act section 43A and GDPR s.99 differ').bad.length, 0);
+  assert.equal(check('s.2(f): "an individual who has not completed the age of eighteen years"').bad.length, 0);
+  assert.equal(check('s.2(f): "an individual who has not completed the age of thirteen years"').bad.length, 1);
+  assert.equal(check('"an individual who has not completed the age of eighteen years" (s.8(5))').bad.length, 1, 'right words, wrong provision');
+});
+test('every document in the skill cites real provisions', () => {
+  const files = ['SKILL.md', 'assets/schema.sql', ...readdirSync(join(skill, 'references')).filter(f => f.endsWith('.md') && !f.startsWith('law-')).map(f => 'references/' + f), ...readdirSync(join(skill, 'assets/templates')).map(f => 'assets/templates/' + f)];
+  for (const f of files) assert.deepEqual(check(read(f)).bad, [], f);
+});
+test('citations inside the scanner are real', () => {
+  for (const m of read('scripts/scan.mjs').matchAll(/'((?:[sr]\.\d+[^' ]*(?:, )?)+)'/g)) for (const c of m[1].split(', ')) assert.ok(exists(c), c);
+});
+test('files mentioned in SKILL.md exist', () => {
+  for (const m of read('SKILL.md').matchAll(/`((?:references|assets|scripts)\/[\w./-]*)`/g)) assert.ok(existsSync(join(skill, m[1])), m[1]);
+});
+test('frontmatter fits the Agent Skills limits', () => {
+  const [, name, desc] = read('SKILL.md').match(/^---\r?\nname: (.+)\r?\ndescription: (.+)\r?\n/);
+  assert.equal(name, 'dpdp'); assert.ok(desc.length <= 1024, `description is ${desc.length}`); assert.ok(!/: /.test(desc), 'unquoted YAML must not contain ": "');
+});
+test('legal clock', () => {
+  assert.deepEqual(status('2027-05-12').map(p => p.inForce), [true, true, false]);
+  assert.deepEqual(status('2027-05-13').map(p => p.inForce), [true, true, true]);
+  const b = breach('2027-06-01T09:30+05:30');
+  assert.equal(b.certIn, '2027-06-01 15:30 IST'); assert.equal(b.board, '2027-06-04 09:30 IST'); assert.ok(b.dpdpInForce);
+  assert.equal(breach('2026-12-27T00:00Z').dpdpInForce, false);
+  assert.throws(() => breach('2027-06-01T09:30'));
+});
+test('scanner finds the planted problems', () => {
+  const r = scan(join(root, 'tests/fixtures/leaky-app')), ids = new Set(r.findings.map(f => f.id));
+  for (const id of ['DPDP002', 'DPDP003', 'DPDP004', 'DPDP005', 'DPDP006', 'DPDP007', 'DPDP008', 'DPDP009', 'DPDP011', 'DPDP101', 'DPDP102', 'DPDP103', 'DPDP105']) assert.ok(ids.has(id), id);
+  assert.deepEqual(Object.keys(r.vendors).sort(), ['Mixpanel', 'OpenAI']);
+});
+test('scanner stays quiet on a clean app', () => {
+  assert.deepEqual(scan(join(root, 'tests/fixtures/clean-app')).findings, []);
+});
+test('scanner ignores patterns that were false alarms in real projects', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'dpdp-'));
+  const ids = (name, body) => { rmSync(dir, { recursive: true, force: true }); mkdirSync(join(dir, 'migrations'), { recursive: true }); writeFileSync(join(dir, name), body); return scan(dir).findings.filter(f => f.file).map(f => f.id); };
+  assert.deepEqual(ids('a.ts', 'z-index:999999999999;'), []);
+  assert.deepEqual(ids('migrations/a.sql', 'ALTER TABLE "Team" ADD COLUMN "parentId" INTEGER;'), []);
+  assert.deepEqual(ids('a.ts', 'log.debug(`Cancelled awaiting payment email for ${bookingId}`);'), []);
+  assert.deepEqual(ids('a.ts', 'const allUsers = users'), []);
+  assert.deepEqual(ids('a.ts', 'sessionStorage.setItem(`nav-expansion-${n}`, x)'), []);
+  assert.deepEqual(ids('a.ts', "app.get('/users/:id', requireAuth, (req, res) => {"), []);
+  // and still catches the real thing
+  assert.deepEqual(ids('a.ts', 'log.info(`signup ${user.email}`)'), ['DPDP003']);
+  assert.deepEqual(ids('a.tf', 'member = "allUsers"'), ['DPDP008']);
+  assert.deepEqual(ids('a.ts', "localStorage.setItem('user', JSON.stringify(u))"), ['DPDP007']);
+  assert.deepEqual(ids('a.ts', "app.get('/api/users/:id', async (req, res) => {"), ['DPDP011']);
+  assert.deepEqual(ids('migrations/a.sql', 'guardian_phone VARCHAR(20)'), ['DPDP002']);
+  rmSync(dir, { recursive: true, force: true });
+});
+test('Aadhaar check digit', () => {
+  assert.ok(verhoeff('2363')); assert.ok(!verhoeff('2364'));   // published Verhoeff example: 236 has check digit 3
+});
+test('data map template is a well-formed CSV', () => {
+  const cols = l => l.replace(/"[^"]*"/g, 'x').split(',').length, lines = read('assets/templates/data-map.csv').trim().split(/\r?\n/);
+  assert.equal(new Set(lines.map(cols)).size, 1);
+});
+test('official PDFs match their recorded hashes', () => {
+  for (const d of JSON.parse(read('references/sources.json')).documents) assert.equal(createHash('sha256').update(readFileSync(join(root, d.file))).digest('hex'), d.sha256, d.file);
+});

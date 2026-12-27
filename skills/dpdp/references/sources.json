@@ -1,0 +1,74 @@
+{
+  "verified_on": "2026-12-27",
+  "note": "sha256 is of the copy downloaded from url. egazette is a second official location, not hashed.",
+  "documents": [
+    {
+      "title": "Digital Personal Data Protection Act, 2023 (Act 22 of 2023)",
+      "dated": "2023-08-11",
+      "file": "sources/dpdp-act-2023.pdf",
+      "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf",
+      "sha256": "4deb23981d3010c8225a2ff6149e7243dc2268455b299e283afebdd7b72a7d15"
+    },
+    {
+      "title": "G.S.R. 843(E): commencement dates",
+      "dated": "2025-11-13",
+      "file": "sources/commencement-gsr843.pdf",
+      "url": "https://www.meity.gov.in/static/uploads/2025/11/c56ceae6c383460ca69577428d36828b.pdf",
+      "egazette": "https://egazette.gov.in/WriteReadData/2025/267647.pdf",
+      "sha256": "6df25cd8c76ac8eb18cae81835d51d51128ffbf2ed13262843395efddf0998e5"
+    },
+    {
+      "title": "G.S.R. 844(E): Data Protection Board established",
+      "dated": "2025-11-13",
+      "file": "sources/board-gsr844.pdf",
+      "url": "https://www.meity.gov.in/static/uploads/2025/11/cc217843dc3bcb37b2b05bcc3b4e031f.pdf",
+      "egazette": "https://egazette.gov.in/WriteReadData/2025/267648.pdf",
+      "sha256": "5cc76d1fedf9f93655ef92a297dd7e590a78a145ba0d25a40fe2190faecae65b"
+    },
+    {
+      "title": "G.S.R. 845(E): number of Board members",
+      "dated": "2025-11-13",
+      "file": "sources/board-members-gsr845.pdf",
+      "url": "https://www.meity.gov.in/static/uploads/2025/11/f6c0837972422cf79d890bfe84cc04d6.pdf",
+      "egazette": "https://egazette.gov.in/WriteReadData/2025/267649.pdf",
+      "sha256": "812fe0ce802fe78f0bcbb0c032f74a5110ce23417e9b78889d21a6b7b77ba6a7"
+    },
+    {
+      "title": "G.S.R. 846(E): Digital Personal Data Protection Rules, 2025",
+      "dated": "2025-11-13",
+      "file": "sources/dpdp-rules-2025-gsr846.pdf",
+      "url": "https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf",
+      "egazette": "https://egazette.gov.in/WriteReadData/2025/267650.pdf",
+      "sha256": "eabc7d05e013144615d78ddc0e8b9c9aac1920e814f4fad38ce6560951f5aa08"
+    },
+    {
+      "title": "G.S.R. 892(E): corrigenda to the Rules",
+      "dated": "2025-12-10",
+      "file": "sources/rules-corrigenda-gsr892.pdf",
+      "url": "https://www.meity.gov.in/static/uploads/2025/12/3c7ebbae0e5456f493f486e6845df86b.pdf",
+      "egazette": "https://egazette.gov.in/WriteReadData/2025/268455.pdf",
+      "sha256": "8f8d9526b511801889f8ae022b6d7c5db449283e90fe32792e5896314b32f994"
+    },
+    {
+      "title": "S.O. 5458(E): Removal of Difficulties Order, 2026",
+      "dated": "2026-10-05",
+      "file": "sources/removal-of-difficulties-so5458.pdf",
+      "url": "https://www.meity.gov.in/static/uploads/2026/10/daf495a7b5798a3dfa72a944b51fc176.pdf",
+      "sha256": "943820975e9f35b2395c5bbb363e0db33cbc501311529abedc811a180793de86"
+    }
+  ],
+  "related": [
+    {
+      "title": "CERT-In Directions, 28 April 2022",
+      "url": "https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf"
+    },
+    {
+      "title": "PIB explainer on the DPDP Rules, 17 November 2025",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf"
+    },
+    {
+      "title": "Data Protection Board of India",
+      "url": "https://dpbi.gov.in/"
+    }
+  ]
+}

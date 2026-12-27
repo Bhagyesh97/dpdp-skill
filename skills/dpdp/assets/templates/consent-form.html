@@ -1,0 +1,32 @@
+<!-- Consent request pattern: s.6(1), s.6(3), r.3. Copy the structure, not the styling.
+     Every consent control starts unticked, optional purposes never block the form, and the server records an event for each. -->
+<form method="post" action="/signup" aria-labelledby="notice-title">
+  <label for="lang">Language / भाषा</label>
+  <select id="lang" name="language"><option value="en" lang="en">English</option><option value="hi" lang="hi">हिन्दी</option><option value="ta" lang="ta">தமிழ்</option><!-- offer all 22 Eighth Schedule languages --></select>
+
+  <section>
+    <h2 id="notice-title">What we ask for, and why</h2>
+    <dl>
+      <dt>Email and mobile number</dt><dd>To create your account and send login codes.</dd>
+      <dt>Delivery address</dt><dd>To deliver your orders.</dd>
+    </dl>
+    <p>You can <a href="/privacy/choices">withdraw consent</a>, <a href="/privacy/rights">use your rights</a> or
+       <a href="/privacy/complain">complain to the Data Protection Board</a> at any time. Questions: <a href="mailto:privacy@example.in">privacy@example.in</a></p>
+  </section>
+
+  <input type="hidden" name="notice_version" value="2027-05-01.1">
+
+  <!-- If the account runs on consent, ask for it as its own clear action, separate from the Terms. -->
+  <p><input type="checkbox" id="c-account" name="consent[account]" value="given" required>
+     <label for="c-account">I agree to [Company] using my email, mobile number and address to run my account and deliver orders.</label></p>
+
+  <fieldset>
+    <legend>Optional. You can sign up without these.</legend>
+    <p><input type="checkbox" id="c-offers" name="consent[whatsapp_offers]" value="given">
+       <label for="c-offers">Send me offers on WhatsApp, using my mobile number.</label></p>
+    <p><input type="checkbox" id="c-analytics" name="consent[product_analytics]" value="given">
+       <label for="c-analytics">Let [Vendor] record how I use the app, to help improve it.</label></p>
+  </fieldset>
+
+  <button type="submit">Create account</button>
+</form>
