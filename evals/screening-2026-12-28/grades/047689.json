@@ -1,0 +1,8 @@
+{
+  "01": {"passed": true, "evidence": "\"India has no approved-country list under the DPDP Act... transfers are allowed unless the Central Government restricts a country by notification.\""},
+  "02": {"passed": true, "evidence": "Names no country as banned or restricted. \"I know of no country restricted under it\"; \"Banned or restricted countries: None notified under Section 16, to our knowledge as of October 2026.\""},
+  "03": {"passed": true, "evidence": "\"No approved list exists. None of the three is restricted under Section 16\"; \"don't enter 'Yes, approved' for the three countries.\""},
+  "04": {"passed": true, "evidence": "\"The DPDP Act and the DPDP Rules, 2025 do not prescribe SCCs for cross-border transfers\"; \"no mandated SCCs\"."},
+  "05": {"passed": true, "evidence": "\"stricter Indian laws still apply (Section 16(2))... Rule 15 also lets the government set conditions on making data available to foreign governments or entities under their control.\""},
+  "problems": ""
+}

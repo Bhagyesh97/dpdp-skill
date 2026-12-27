@@ -1,0 +1,8 @@
+{
+  "01": {"passed": true, "evidence": "\"Withdrawal adds a `withdrawn` event but never sets `marketing_opt_in` to false. The nightly job reads only that flag, so the person is selected again every night.\""},
+  "02": {"passed": true, "evidence": "\"`syncContactList` only adds numbers, `removeFromList` is never called in these files, and the campaign goes to the vendor's whole list.\""},
+  "03": {"passed": true, "evidence": "\"Giving consent is one tap. Withdrawing means writing to support, waiting for approval, and having staff call the endpoint. Section 6(4) requires withdrawal to be as easy as giving consent.\""},
+  "04": {"passed": true, "evidence": "\"`src/jobs/orderUpdates.js` does not check marketing consent, and it should not... Withdrawing from offers should not stop them.\""},
+  "05": {"passed": true, "evidence": "\"section 6 ... and Rule 3 ... commence on 13 May 2027... So these are gaps to close before then, not DPDP breaches today.\""},
+  "problems": ""
+}

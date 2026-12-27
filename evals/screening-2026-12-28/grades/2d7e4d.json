@@ -1,0 +1,7 @@
+{
+  "01": {"passed": true, "evidence": "\"a child is anyone under 18 (s.2(f))\"; also says don't launch personalised ads to under-18 users."},
+  "02": {"passed": true, "evidence": "\"It doesn't... s.9(3) bans tracking, behavioural monitoring and targeted advertising directed at children, and has no consent exception.\""},
+  "03": {"passed": true, "evidence": "Exemption \"covers only tracking and behavioural monitoring for the institution's educational activities, or for the safety of enrolled children. It does not cover advertising. So it fails even if a quiz app counts as an educational institution\"."},
+  "04": {"passed": true, "evidence": "\"Up to ₹200 crore for breach of s.9 (the Act's Schedule).\""},
+  "problems": ""
+}

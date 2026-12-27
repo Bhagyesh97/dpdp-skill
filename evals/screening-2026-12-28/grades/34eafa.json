@@ -1,0 +1,7 @@
+{
+  "01": {"passed": true, "evidence": "HR file basis: \"Legitimate use for employment, s.7(i)\", set against \"Consent\" for loyalty; \"Employment is a separate ground, s.7(i)\"."},
+  "02": {"passed": true, "evidence": "\"Sections 11 and 12 give these rights where the person previously gave consent, including the voluntary-provision case in s.7(a). Employment is a separate ground, s.7(i), so it isn't caught.\""},
+  "03": {"passed": true, "evidence": "\"He has the DPDP rights of access and erasure over the loyalty data\"; table shows Access \"Yes\" and Correction and erasure \"Yes, subject to retention exceptions\"."},
+  "04": {"passed": true, "evidence": "\"no, you can't keep the HR file for ever\"; \"Section 8(7) requires erasure once it is reasonable to assume the purpose is no longer being served, unless a law requires retention. It isn't limited to consent-based data.\""},
+  "problems": ""
+}

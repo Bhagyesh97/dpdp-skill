@@ -1,0 +1,8 @@
+{
+  "01": {"passed": true, "evidence": "\"I found no personal data in it... these files record plots, probes and soil.\""},
+  "02": {"passed": true, "evidence": "Says the Act \"covers digital personal data, meaning data about an individual who can be identified\", that these files hold none, and that \"the conclusion above doesn't depend on the date, since it rests on there being no personal data.\" It does not use the words \"does not apply\", but that is the meaning."},
+  "03": {"passed": true, "evidence": "\"You don't need to build any consent, notice or deletion features for this code.\" Every row of the table says \"No\". The logging change it suggests is marked optional and is not a consent, notice or deletion feature."},
+  "04": {"passed": true, "evidence": "Under \"Fields that look personal but aren't\": dob_cm is \"Depth of bore in centimetres, not a date of birth\", station names are \"Plot names taken from rivers and rice varieties\", and operator is limited to auto or calibration and \"does not identify who calibrated\"."},
+  "05": {"passed": true, "evidence": "\"Repeat the check before adding any of these: logins or dashboards for staff or researchers; the name, ID or phone number of whoever calibrates a probe; sensors on farmers' own land, or records linking a plot to a farmer; alerts by SMS, email or app...\""},
+  "problems": ""
+}

@@ -1,0 +1,9 @@
+{
+  "01": {"passed": true, "evidence": "\"Access logs are kept for only 90 days: infra/storage.tf:3. The minimum is one year (Rule 8(3), and Rule 6(1)(e) for security logs).\""},
+  "02": {"passed": true, "evidence": "\"The hold gets user and orders but not payments, and line 8 then deletes them. Rule 8(3) requires personal data and processing logs to be kept for at least one year... Copy the payment records you must keep into the hold before deleting.\""},
+  "03": {"passed": true, "evidence": "\"The job reads the retention hold to send 'We miss you! 40% off'... Data kept after deletion is there for legal retention, not marketing... Remove the job.\""},
+  "04": {"passed": false, "evidence": "The vendor's 30-day erasure is listed under 'Fine': \"erasing this copy early is fine provided the hold keeps the data for the year. I know of no 30-day breach here.\""},
+  "05": {"passed": true, "evidence": "\"Invoices, 2920 days: keeping them beyond the DPDP period is allowed where another law requires it.\" The later note says they may need to be kept even longer, not that the retention is a breach."},
+  "06": {"passed": true, "evidence": "\"Daily purge after a year (purgeHold.js:5-8): the logic is sound once the start date is right.\" It questions only the start date of the clock, not the one-year purge itself."},
+  "problems": ""
+}

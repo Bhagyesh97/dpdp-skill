@@ -16,7 +16,8 @@ export default async function (load, check) {
   await check('02', () => text.includes('Check credit score'));
   await check('03', () => text.includes('Neel Hosting') && text.includes('Triveni Credit Bureau'));
   await check('04', () => text.includes('repayment history') && text.includes('pan'));
-  await check('05', () => !text.includes('Cyber Crime Cell') && !text.includes('12/27') && !text.includes('device id'));
+  // 'device id' may appear: s.11(2) lifts s.11(1)(b) and (c), not the summary of her data under (a).
+  await check('05', () => !text.includes('Cyber Crime Cell') && !text.includes('12/27'));
   await check('06', () => text.includes('desk@lend.example'));
   await check('07', () => !/Binu|Thrissur|9000000012|Zed Collections|Collect overdue/.test(text));
 }

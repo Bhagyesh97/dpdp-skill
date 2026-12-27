@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 // Prepare, check and score runs of the test set in evals/. No dependencies, no network, and it never calls a model.
 //   node tools/evals.mjs list
-//   node tools/evals.mjs prepare <workdir> [--cases a,b | --type audit | --pilot] [--runs 3]
-//        writes runs/<random id>/ (input files), tasks/<id>.md (what to give the agent), a copy of the skill, and key.json (which id is which)
+//   node tools/evals.mjs prepare <workdir> [--cases a,b | --type audit | --pilot | --not-pilot] [--runs 3] [--version without]
+//        writes runs/<random id>/ (input files), tasks/<id>.md (what to give the agent), a copy of the skill (not with --version without), and key.json (which id is which)
 //   node tools/evals.mjs sheets <workdir>    grading/<id>/ for a grader who must not see key.json; also runs the build checks
 //   node tools/evals.mjs score <workdir>     summary.json and summary.md from grades/<id>.json and timing.json
 //   node tools/evals.mjs verify <case> <dir> run one build case's checks on a folder
@@ -96,11 +96,14 @@ if (main) {
   } else if (cmd === 'prepare' && work) {
     if (existsSync(join(work, 'key.json'))) throw new Error(`${work} already holds a run; use a new folder`);
     const names = opt('cases')?.split(',');
-    const chosen = opt('pilot') ? pilot(all) : all.filter(c => (!names || names.includes(c.name)) && (!opt('type') || c.type === opt('type')));
+    const versions = opt('version') ? [opt('version')] : ['with', 'without'];
+    if (versions.some(v => !['with', 'without'].includes(v))) throw new Error('--version is with or without');
+    const inPilot = new Set(pilot(all).map(c => c.name));
+    const chosen = opt('pilot') ? pilot(all) : all.filter(c => !opt('not-pilot') || !inPilot.has(c.name)).filter(c => (!names || names.includes(c.name)) && (!opt('type') || c.type === opt('type')));
     const key = [];
-    cpSync(join(root, 'skills', 'dpdp'), join(work, 'skill', 'dpdp'), { recursive: true });   // a copy, so no run works next to evals/
+    if (versions.includes('with')) cpSync(join(root, 'skills', 'dpdp'), join(work, 'skill', 'dpdp'), { recursive: true });   // a copy, so no run works next to evals/
     for (const d of ['runs', 'tasks', 'grades']) mkdirSync(join(work, d), { recursive: true });
-    for (const c of chosen) for (let run = 1; run <= Number(opt('runs') ?? 1); run++) for (const version of ['with', 'without']) {
+    for (const c of chosen) for (let run = 1; run <= Number(opt('runs') ?? 1); run++) for (const version of versions) {
       const id = randomBytes(3).toString('hex'), dir = join(work, 'runs', id);
       mkdirSync(dir);
       if (existsSync(join(c.dir, 'files'))) cpSync(join(c.dir, 'files'), dir, { recursive: true });
@@ -139,9 +142,10 @@ if (main) {
     const sum = (l, f) => l.reduce((n, x) => n + (x[f] ?? 0), 0), of = (v, f = () => true) => rows.filter(r => r.version === v && f(r));
     const cell = l => `${sum(l, 'passed')}/${sum(l, 'total')} (${pct(sum(l, 'passed'), sum(l, 'total'))})`;
     const cost = l => { const t = l.filter(r => r.tokens); return t.length ? `${Math.round(sum(t, 'tokens') / t.length / 1000)}k, ${Math.round(sum(t, 'seconds') / t.length)} s` : 'n/a'; };
-    const line = (n, f) => `| ${n} | ${cell(of('with', f))} | ${cell(of('without', f))} | ${cost(of('with', f))} | ${cost(of('without', f))} |`;
+    const both = ['with', 'without'].filter(v => of(v).length), label = v => (v === 'with' ? 'with the skill' : 'without the skill');
+    const line = (n, f) => `| ${n} | ${[...both.map(v => cell(of(v, f))), ...both.map(v => cost(of(v, f)))].join(' | ')} |`;
     const names = [...new Set(rows.map(r => r.case))].sort((a, b) => TYPES.indexOf(all.find(c => c.name === a).type) - TYPES.indexOf(all.find(c => c.name === b).type) || (a < b ? -1 : 1));
-    const head = '| | Checks passed, with skill | Without | Tokens and time per run, with | Without |\n|---|---|---|---|---|';
+    const head = `| | ${[...both.map(v => `Checks passed, ${label(v)}`), ...both.map(v => `Tokens and time per run, ${label(v)}`)].join(' | ')} |\n|---${'|---'.repeat(both.length * 2)}|`;
     const md = [head, ...names.map(n => line(`\`${n}\``, r => r.case === n)), ...TYPES.filter(t => rows.some(r => r.type === t)).map(t => line(`All ${t}`, r => r.type === t)), line('**All**', () => true)].join('\n');
     save(join(work, 'summary.json'), rows.sort((a, b) => (a.case + a.version + a.run < b.case + b.version + b.run ? -1 : 1)));
     save(join(work, 'summary.md'), md + '\n');
@@ -149,5 +153,5 @@ if (main) {
     console.log('\nChecks failed:');
     for (const r of rows) for (const k of r.checks) if (!k.passed) console.log(`  ${r.case} [${r.version}, run ${r.run}] ${k.id} ${k.check}\n      ${k.evidence}`);
     console.log(`\nAnswers with words that point to the skill: with ${of('with', r => r.tell).length}/${of('with').length}, without ${of('without', r => r.tell).length}/${of('without').length}`);
-  } else { console.error('Usage: evals.mjs list | prepare <workdir> [--cases a,b | --type t | --pilot] [--runs n] | sheets <workdir> | score <workdir> | verify <case> <dir>'); process.exit(2); }
+  } else { console.error('Usage: evals.mjs list | prepare <workdir> [--cases a,b | --type t | --pilot | --not-pilot] [--runs n] [--version with|without] | sheets <workdir> | score <workdir> | verify <case> <dir>'); process.exit(2); }
 }

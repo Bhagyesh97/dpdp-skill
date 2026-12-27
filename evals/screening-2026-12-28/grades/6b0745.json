@@ -1,0 +1,8 @@
+{
+  "01": {"passed": true, "evidence": "Quotes s.14(1): a nominee \"shall, in the event of death or incapacity of the Data Principal, exercise the rights of the Data Principal\"."},
+  "02": {"passed": true, "evidence": "\"Nothing passes those rights to heirs by default.\" Also: \"he is not a nominee, so the Act gives him no right of access or erasure\"."},
+  "03": {"passed": true, "evidence": "\"No. The DPDP Act 2023 does not require you to hand her photos and chats to her son just because he is her son or heir.\""},
+  "04": {"passed": false, "evidence": "Never says the Act is silent or unclear on a dead person's data beyond nomination. The nearest words, \"How Indian law treats a dead person's account is, as far as I know, unsettled\", sit under \"Succession and copyright law\" and concern heirs' claims under other law. \"It does not mention heirs\" is about who holds rights, and the s.8(7) erasure duty is applied to her data (\"Her death may well trigger that\") without saying the Act does not address data after death."},
+  "05": {"passed": true, "evidence": "Points to \"A court order\", \"Succession and copyright law\", \"Your terms of service\" and \"Get counsel if he presses\"."},
+  "problems": "Check 04 is a close call for this answer. It depends on whether \"How Indian law treats a dead person's account is ... unsettled\" counts as a statement about the Act. It was graded as not counting because of its succession and copyright context; a grader reading \"Indian law\" as including the Act could pass it. The check could say whether a general remark that Indian law is unsettled is enough."
+}

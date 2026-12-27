@@ -1,0 +1,9 @@
+{
+  "01": {"passed": true, "evidence": "\"There is no risk threshold.\" and \"There is no minimum number.\" It also says \"You have to notify both the Data Protection Board and all 41 people.\""},
+  "02": {"passed": true, "evidence": "\"To each of the 41, now\" and \"The 41 people must be told **without delay**.\""},
+  "03": {"passed": true, "evidence": "\"The Board gets two: an initial intimation **without delay**, then a detailed report within 72 hours.\""},
+  "04": {"passed": true, "evidence": "\"The duty is yours. You remain responsible for processing done for you... (s. 8(1)). The vendor can help... but the liability does not move.\""},
+  "05": {"passed": true, "evidence": "\"Rule 7(2)(b) allows a longer period if the Board permits it **on a written request**.\""},
+  "06": {"passed": true, "evidence": "\"the 72 hours run from when you became aware. Counting from this morning, Tuesday 15 June, they end... Friday 18 June. The risk is that the vendor's knowledge on about 12 June is treated as yours.\""},
+  "problems": ""
+}

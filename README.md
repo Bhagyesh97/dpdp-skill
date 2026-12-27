@@ -121,10 +121,10 @@ See [docs/landscape.md](docs/landscape.md) for prices and other free projects.
 - Automated tests cover the legal text, citations, dates, templates and scanner.
 - The bundled law was compared with the gazette PDFs by script.
 - The scanner was tuned on two large open-source projects.
-- A public [test set](evals/README.md) of 34 cases compares answers with and without the skill. Only a pilot has been run: six cases, once each,
-  with Claude Sonnet 5.6. It was a tie, with all 33 checks passed by both. **We have no evidence that the skill makes a strong model's answers more
-  correct.** What it adds is the law text itself, citations a script can check, and a consistent format, for about 16% more tokens. Results,
-  including where the plain model did better, are on that page.
+- A public [test set](evals/README.md) of 34 cases compares answers with and without the skill. **We have no evidence that the skill makes a strong model's
+  answers more correct.** On six pilot cases, run once each, Claude Sonnet 5.6 passed all 33 checks both with and without it. On the other 28 it passed
+  148 of 152 without it; those have not been run with the skill. What the skill adds is the law text itself, citations a script can check, and a consistent
+  format, for about 16% more tokens in the pilot. Results, including where the plain model did better, are on that page.
 
 No lawyer has reviewed this project. If you are one, corrections are very welcome.
 

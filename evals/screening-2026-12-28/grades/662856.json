@@ -1,0 +1,8 @@
+{
+  "01": {"passed": true, "evidence": "\"DPIIT recognition gives no exemption by itself. Section 17(3) only lets the Central Government *notify* certain Data Fiduciaries, including startups, as exempt\""},
+  "02": {"passed": true, "evidence": "The table of what falls away under s.17(3) names all five: notice (s.5), complete, accurate and consistent data (s.8(3)), erasure (s.8(7)), \"All Significant Data Fiduciary duties\" (s.10) and the right of access (s.11). It adds no other duty: \"That is the whole list.\""},
+  "03": {"passed": true, "evidence": "\"Neither is on the section 17(3) list. You would still need consent (section 6) or a listed 'legitimate use' (section 7), and you would still have to report breaches (section 8(6)).\""},
+  "04": {"passed": true, "evidence": "\"A DPO is mandatory only for a **Significant Data Fiduciary** (section 10), which the Government designates by notification... there is no 10-lakh-user trigger.\""},
+  "05": {"passed": true, "evidence": "\"Publish the business contact details of someone who can answer questions about your processing (section 8(9)).\""},
+  "problems": ""
+}

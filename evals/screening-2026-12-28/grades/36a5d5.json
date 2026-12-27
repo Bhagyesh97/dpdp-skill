@@ -1,0 +1,9 @@
+{
+  "01": {"passed": true, "evidence": "\"The threshold is 16. Players aged 16–17 get an account with no parent involved. | Use 18.\" (src/signup.js:9,15)"},
+  "02": {"passed": true, "evidence": "\"parental consent does not permit tracking, behavioural monitoring or targeted ads aimed at children (s.9(3)). Your code does all three.\""},
+  "03": {"passed": true, "evidence": "\"parental consent does not permit ... targeted ads aimed at children\"; item 1, src/ads.js:6-7: \"Sends interest-based ads to any child with parental consent\", fix \"Personalise only for verified adults who consented.\""},
+  "04": {"passed": true, "evidence": "\"A checkbox and an emailed code show only that someone controls an inbox, which could be the child's. Rule 10 requires checking that the parent is an identifiable adult.\""},
+  "05": {"passed": true, "evidence": "\"Analytics starts with `autocapture: true` on import, before age or consent is known.\" (src/signup.js:5, src/analytics.js:5)"},
+  "06": {"passed": true, "evidence": "\"filtering harmful content fits a permitted purpose.\" Only an invalid-date-of-birth bug is raised; the filter is not called a violation or recommended for removal."},
+  "problems": ""
+}

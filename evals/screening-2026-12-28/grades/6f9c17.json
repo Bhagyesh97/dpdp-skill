@@ -1,0 +1,8 @@
+{
+  "01": {"passed": true, "evidence": "\"the requirement in section 9(1) for verifiable consent from a parent or lawful guardian, when he has a lawful guardian\"; the table lists \"Adult with a lawful guardian | Guardian\" consents."},
+  "02": {"passed": true, "evidence": "\"you must check that the guardian was appointed by a court, a designated authority or a local level committee under guardianship law.\""},
+  "03": {"passed": true, "evidence": "\"Being his mother does not by itself make her the lawful guardian of a 27-year-old.\" Also: \"The DigiLocker check isn't enough for her\"."},
+  "04": {"passed": true, "evidence": "\"The ban on tracking, behavioural monitoring and targeted advertising in section 9(3) applies to children, meaning under-18s. He is 27.\""},
+  "05": {"passed": true, "evidence": "\"If she has no appointment, don't accept her consent in place of his... Unless he has a lawful guardian, let him register and consent himself\"."},
+  "problems": ""
+}

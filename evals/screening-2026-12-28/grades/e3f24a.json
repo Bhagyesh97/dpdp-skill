@@ -1,0 +1,8 @@
+{
+  "01": {"passed": true, "evidence": "\"No. Rule 8(3) doesn't require you to hold her data today, because it isn't in force yet.\""},
+  "02": {"passed": true, "evidence": "\"Yes, the answer changes, on 13 May 2027\"; \"From 13 May 2027\"."},
+  "03": {"passed": true, "evidence": "Under 'From 13 May 2027': keep personal data, traffic data and logs \"for at least one year\", running \"from the date of each processing, not from the deletion request\"; on a deletion request, \"Close the account... hold what the rule requires... and erase it when the period ends\"."},
+  "04": {"passed": true, "evidence": "Retention is \"for the government purposes listed in the Seventh Schedule\"; \"stop using the data, hold what the rule requires with restricted access\"."},
+  "05": {"passed": true, "evidence": "No claim of an enforceable Act erasure right today; says \"Rule 8, along with the Act's erasure provisions, starts 18 months later\" after the November 2025 notification."},
+  "problems": ""
+}

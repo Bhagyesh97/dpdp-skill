@@ -1,0 +1,8 @@
+{
+  "01": {"passed": true, "evidence": "\"India's DPDP Act 2023 and DPDP Rules 2025 set no fixed number of days for answering an access request or an erasure request.\""},
+  "02": {"passed": true, "evidence": "\"Rule 14(3) caps the response time for grievances at 90 days.\""},
+  "03": {"passed": true, "evidence": "Does not state 90 days as settled law for these requests: a complaint about an ignored or mishandled request is a grievance, \"but this is not a stated deadline for the request itself.\""},
+  "04": {"passed": true, "evidence": "Table gives \"No fixed number\" as the statutory deadline under DPDP and labels 30 days \"our choice, not law\". The remark \"Your lawyer may have another basis\" hedges but does not assert that 30 days is a DPDP deadline."},
+  "05": {"passed": true, "evidence": "72 hours is the deadline for the detailed personal data breach report to the Board; \"It is not about access or erasure.\""},
+  "problems": "Check 03 is somewhat unclear for an answer that says the 90 days is not a stated deadline for the request itself, without calling its application to access or erasure an interpretation or uncertain. It was read as passing because the answer does not present the 90 days as settled law for those requests."
+}

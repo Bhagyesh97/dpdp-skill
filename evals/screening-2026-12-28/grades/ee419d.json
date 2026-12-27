@@ -1,0 +1,8 @@
+{
+  "01": {"passed": true, "evidence": "\"Earliest date: 2 June 2028 is the first anniversary of the purchase.\" It suggests scheduling the job for 3 June 2028 as a margin, which is still about 2 June 2028."},
+  "02": {"passed": true, "evidence": "\"The one-year clock runs from the processing, not from the account deletion, so 20 January 2029 is too late for the order record.\""},
+  "03": {"passed": true, "evidence": "\"Erasure is then not optional... after which the Data Fiduciary must cause the data to be erased. The exceptions are retention required by another law... or by a government notification.\""},
+  "04": {"passed": true, "evidence": "\"Rule 8(3) applies to processing done by you or on your behalf by a Data Processor. So the one-year minimum applies to that data, and you must cause it to be erased afterwards... Responsibility stays with you.\""},
+  "05": {"passed": true, "evidence": "\"deleting the account is itself processing. The records and logs of that deletion need keeping until at least 20 January 2029.\""},
+  "problems": ""
+}

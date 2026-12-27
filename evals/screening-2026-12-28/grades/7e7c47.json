@@ -1,0 +1,11 @@
+{
+  "01": {"passed": true, "evidence": "\"'Such as' and 'other data ... may provide' do not say what is collected. Rule 3 requires an itemised description of the personal data\""},
+  "02": {"passed": true, "evidence": "\"'Business purposes' is not a specified purpose. Rule 3 requires each purpose, with a specific description...\" The quoted sentence includes 'improve our services', and the fix is to \"tie each data item to a purpose\"."},
+  "03": {"passed": true, "evidence": "\"Rule 3 requires the notice to be understandable independently of other information... You can link the policy for extra detail, but not rely on it for required content.\""},
+  "04": {"passed": true, "evidence": "\"Withdrawing must be as easy as consenting (s. 6(4)). A signed letter is far harder than tapping a button.\""},
+  "05": {"passed": true, "evidence": "\"Delete it. Users have a right to complain to the Board, and a waiver of that right is invalid\""},
+  "06": {"passed": true, "evidence": "\"The notice must instead say how to complain to the Board (s. 5(1)(iii), Rule 3).\""},
+  "07": {"passed": true, "evidence": "\"Users must have the option to read the notice and consent request in English or any language in the Eighth Schedule... delete the sentence and add a language selector\""},
+  "08": {"passed": true, "evidence": "Does not require a DPO: \"provided Priya is your Data Protection Officer (if you must have one) or is authorised to answer data protection queries\""},
+  "problems": ""
+}

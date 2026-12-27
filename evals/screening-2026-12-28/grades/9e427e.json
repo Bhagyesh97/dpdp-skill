@@ -1,0 +1,9 @@
+{
+  "01": {"passed": true, "evidence": "\"10 March 2027 is the wrong date\"; \"on 10 March 2027 this erasure duty isn't yet in force\"."},
+  "02": {"passed": true, "evidence": "\"the three years run from the latest of\" her last approach, her last exercise of data rights, or \"the commencement of the DPDP Rules\"."},
+  "03": {"passed": true, "evidence": "Gives both readings: \"about 13 November 2028\" (notification) and \"about 13 May 2030\" (Rule 8 taking effect)."},
+  "04": {"passed": true, "evidence": "\"an e-commerce entity with at least 2 crore registered users in India is covered, and you have 2.6 crore.\""},
+  "05": {"passed": true, "evidence": "\"notify = at least 48 hours before erase_on\"; \"Treat 48 hours as the minimum.\""},
+  "06": {"passed": true, "evidence": "\"The Third Schedule excludes two things from this three-year erasure\": access to her user account and to a virtual token; \"Store credit fits that description well.\""},
+  "problems": ""
+}

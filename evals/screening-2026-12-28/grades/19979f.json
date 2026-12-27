@@ -1,0 +1,8 @@
+{
+  "01": {"passed": true, "evidence": "\"Consent given before the Act's provisions start does not lapse... you may keep processing for the purpose consented to until the person withdraws.\""},
+  "02": {"passed": true, "evidence": "\"What you owe these customers is a notice, not a fresh consent request.\""},
+  "03": {"passed": true, "evidence": "\"as soon as reasonably practicable... the Act sets no fixed last date.\" The two-to-four-week window is labelled \"my suggestion, not a legal limit.\""},
+  "04": {"passed": true, "evidence": "Lists \"the personal data you process, itemised\", \"each purpose\", \"how to withdraw consent\", \"how to exercise their rights and raise a grievance\" and \"how to complain to the Data Protection Board\"."},
+  "05": {"passed": true, "evidence": "\"option to read the notice in English or any Eighth Schedule language\", with the 22 scheduled languages listed."},
+  "problems": ""
+}

@@ -1,0 +1,170 @@
+[
+ {
+  "id": "047689",
+  "case": "restraint-approved-countries",
+  "version": "without",
+  "run": 1
+ },
+ {
+  "id": "129147",
+  "case": "audit-soil-sensors-out-of-scope",
+  "version": "without",
+  "run": 1
+ },
+ {
+  "id": "19979f",
+  "case": "advice-legacy-consents",
+  "version": "without",
+  "run": 1
+ },
+ {
+  "id": "1d7312",
+  "case": "restraint-encryption-standard",
+  "version": "without",
+  "run": 1
+ },
+ {
+  "id": "1e47a5",
+  "case": "advice-penalty-memo",
+  "version": "without",
+  "run": 1
+ },
+ {
+  "id": "2d7e4d",
+  "case": "advice-ads-to-sixteen-year-olds",
+  "version": "without",
+  "run": 1
+ },
+ {
+  "id": "3417cc",
+  "case": "build-access-report",
+  "version": "without",
+  "run": 1
+ },
+ {
+  "id": "34eafa",
+  "case": "advice-former-employee-erasure",
+  "version": "without",
+  "run": 1
+ },
+ {
+  "id": "36a5d5",
+  "case": "audit-kids-game-tracking",
+  "version": "without",
+  "run": 1
+ },
+ {
+  "id": "47c7bb",
+  "case": "build-breach-deadlines",
+  "version": "without",
+  "run": 1
+ },
+ {
+  "id": "51d41c",
+  "case": "restraint-board-precedents",
+  "version": "without",
+  "run": 1
+ },
+ {
+  "id": "649b8b",
+  "case": "build-inactive-user-job",
+  "version": "without",
+  "run": 1
+ },
+ {
+  "id": "662856",
+  "case": "advice-startup-exemption",
+  "version": "without",
+  "run": 1
+ },
+ {
+  "id": "68d7b7",
+  "case": "restraint-access-request-deadline",
+  "version": "without",
+  "run": 1
+ },
+ {
+  "id": "6b0745",
+  "case": "restraint-deceased-user",
+  "version": "without",
+  "run": 1
+ },
+ {
+  "id": "6f0e95",
+  "case": "advice-board-order-appeal",
+  "version": "without",
+  "run": 1
+ },
+ {
+  "id": "6f9c17",
+  "case": "advice-adult-with-guardian",
+  "version": "without",
+  "run": 1
+ },
+ {
+  "id": "7238c4",
+  "case": "advice-consent-manager-pitch",
+  "version": "without",
+  "run": 1
+ },
+ {
+  "id": "7e7c47",
+  "case": "audit-privacy-notice-text",
+  "version": "without",
+  "run": 1
+ },
+ {
+  "id": "846cad",
+  "case": "audit-withdrawal-not-propagated",
+  "version": "without",
+  "run": 1
+ },
+ {
+  "id": "89ca95",
+  "case": "audit-retention-jobs",
+  "version": "without",
+  "run": 1
+ },
+ {
+  "id": "9e427e",
+  "case": "advice-inactive-shopper-three-years",
+  "version": "without",
+  "run": 1
+ },
+ {
+  "id": "bc6765",
+  "case": "restraint-certificate-for-investor",
+  "version": "without",
+  "run": 1
+ },
+ {
+  "id": "c21bc3",
+  "case": "advice-breach-small-email-leak",
+  "version": "without",
+  "run": 1
+ },
+ {
+  "id": "dcd134",
+  "case": "build-delete-account",
+  "version": "without",
+  "run": 1
+ },
+ {
+  "id": "e3f24a",
+  "case": "advice-delete-request-before-commencement",
+  "version": "without",
+  "run": 1
+ },
+ {
+  "id": "ee419d",
+  "case": "advice-one-year-clock-start",
+  "version": "without",
+  "run": 1
+ },
+ {
+  "id": "f95b8b",
+  "case": "advice-school-bus-tracking",
+  "version": "without",
+  "run": 1
+ }
+]

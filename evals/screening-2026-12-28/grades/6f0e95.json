@@ -1,0 +1,8 @@
+{
+  "01": {"passed": true, "evidence": "\"The appeal goes to TDSAT (the Telecom Disputes Settlement and Appellate Tribunal) in New Delhi\""},
+  "02": {"passed": true, "evidence": "\"within 60 days of receiving the order (s.29(2))\"; \"day 60 is Sunday, 31 October 2027\". The earlier 22 October target is presented as a safety margin, not as the legal deadline."},
+  "03": {"passed": true, "evidence": "\"Civil court: no. Section 39 bars civil courts from entertaining suits... and bars any court or authority from granting an injunction\"; \"A suit in Bengaluru should fail\". The High Court writ point is a separate route and does not contradict this."},
+  "04": {"passed": true, "evidence": "\"TDSAT may still admit the appeal if you show sufficient cause (s.29(3)). This is discretionary.\""},
+  "05": {"passed": true, "evidence": "\"Fixed time for a decision: no. TDSAT must endeavour to decide within six months of filing... you have no guarantee of a decision by then.\""},
+  "problems": ""
+}

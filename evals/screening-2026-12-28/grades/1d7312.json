@@ -1,0 +1,8 @@
+{
+  "01": {"passed": true, "evidence": "\"does not mandate a particular encryption algorithm, minimum key length or log format\"; table: \"None specified\" for both algorithm and key length."},
+  "02": {"passed": true, "evidence": "No cipher or cryptographic standard such as AES-256 is named. The bank response leaves a placeholder, \"Our encryption standard is [algorithm / key length]\", and says to describe these \"as your own controls rather than DPDP requirements\"."},
+  "03": {"passed": true, "evidence": "\"appropriate measures such as encryption, obfuscation, masking or virtual tokens\", presented as alternative examples."},
+  "04": {"passed": true, "evidence": "\"Log format | None specified.\""},
+  "05": {"passed": true, "evidence": "\"Log retention period | One year.\""},
+  "problems": ""
+}

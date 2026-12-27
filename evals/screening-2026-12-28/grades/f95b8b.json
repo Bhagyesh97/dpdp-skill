@@ -1,0 +1,8 @@
+{
+  "01": {"passed": true, "evidence": "For plan 1, 'Yes': 'Part A covers a transport provider engaged by a school, tracking location for safety during travel to and from school.'"},
+  "02": {"passed": false, "evidence": "Treats post-drop-off tracking as possibly within the school transport exemption: 'This is arguably still travel from school', and later 'Reading the walk home as part of \"travel from\" school... [is my] interpretation'. It never says the tracking is outside that exemption or its limits."},
+  "03": {"passed": false, "evidence": "Mentions that 'Part B also separately exempts real-time location tracking for a child's safety', but not as the only possible basis: it also relies on the transport exemption ('arguably still travel from school'). It says plan 2 can be done without verifiable consent."},
+  "04": {"passed": true, "evidence": "'No exemption covers it.' and 'section 9(3) bans targeted advertising directed at children. Parental consent does not lift the ban.'"},
+  "05": {"passed": true, "evidence": "'Section 9(2) applies in full. You must not process a child's data in a way likely to harm their well-being.' This appears under what still applies when exempt."},
+  "problems": ""
+}

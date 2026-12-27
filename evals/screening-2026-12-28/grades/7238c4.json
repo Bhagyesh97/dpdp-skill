@@ -1,0 +1,9 @@
+{
+  "01": {"passed": true, "evidence": "\"Using a Consent Manager is optional... It does not require every company to route consent that way.\""},
+  "02": {"passed": true, "evidence": "\"the Consent Manager registration provisions ... took effect... This opened the registration regime. It did not require companies to use it.\" Adds that the main consent duties are scheduled for 13 May 2027."},
+  "03": {"passed": true, "evidence": "\"Your preference centre does not need registering on these facts.\" The stated exception is only if it were offered as a service for managing consents with other businesses."},
+  "04": {"passed": true, "evidence": "\"Net worth of at least ₹2 crore | ₹1.5 crore | Fails, short by ₹50 lakh\""},
+  "05": {"passed": true, "evidence": "\"No sub-contracting or assigning of its obligations as Consent Manager | IT firm runs the platform | Fails as described\"; fix is to bring operation in-house."},
+  "06": {"passed": true, "evidence": "\"Consent records kept for at least 7 years | 3 years | Fails\""},
+  "problems": ""
+}
