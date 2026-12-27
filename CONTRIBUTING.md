@@ -9,6 +9,8 @@ Legal corrections, scanner false alarms and new notifications are the most usefu
 3. **Keep it short.** Agents load these files into limited context.
 4. **Keep scripts free of dependencies and network calls.**
 5. A scanner change needs a test that shows what it catches and what it leaves alone.
+6. A vendor added to `VENDORS` in `scan.mjs` needs a section in `references/vendors.md`. Use only the vendor's own pages, link them, write
+   `Not verified` where they do not say, and update `Checked:` only for a section you re-read in full.
 
 Before a pull request:
 

@@ -30,7 +30,8 @@ export const DATA = {
   'Location': [/\b(latitude|longitude|geo_?location|gps_coordinates|live_location)\b/, false],
   'Device / IP': [/\b(ip_address|device_id|advertising_id|gaid|idfa|android_id|imei)\b/, false],
 };
-const VENDORS = {
+// Every name here needs a section in references/vendors.md; a test checks it.
+export const VENDORS = {
   'Google Analytics / Tag Manager': /googletagmanager|google-analytics|\bgtag\(|react-ga/, 'Firebase': /firebase\/analytics|firebase_analytics|firebase-analytics|FirebaseAnalytics/,
   'Meta Pixel / SDK': /\bfbq\(|connect\.facebook\.net|facebook-android-sdk|FBSDK/, 'Mixpanel': /mixpanel/i, 'Amplitude': /@amplitude\/|amplitude\.(init|track|getInstance)/, 'Segment': /@segment\/|analytics\.identify\(/,
   'Hotjar': /hotjar/i, 'Microsoft Clarity': /clarity\.ms|react-microsoft-clarity/, 'PostHog': /posthog/i, 'CleverTap': /clevertap/i, 'MoEngage': /moengage/i, 'WebEngage': /webengage/i, 'AppsFlyer': /appsflyer/i, 'Branch': /react-native-branch|branch-sdk/,

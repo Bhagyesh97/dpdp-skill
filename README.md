@@ -51,6 +51,7 @@ Ask in plain words:
 |---|---|
 | `references/law-act.md`, `law-rules.md` | Full text of the Act and Rules, one citable line per provision, with the 2025 corrigenda and the October 2026 amendment order folded in |
 | `references/` guides | Duties mapped to code and evidence, build patterns, audit method, breach steps, dates in force, and common mistakes |
+| `references/vendors.md` | Fact sheets for the third-party tools the scanner detects: data regions, how to delete or export one person, contract and sub-processor links. Taken only from each vendor's own pages, linked and dated |
 | `scripts/scan.mjs` | Finds personal data, vendors and risky patterns. Outputs Markdown, JSON or SARIF and can fail a CI build |
 | `scripts/diff.mjs` | Compares two scans and reports only what a change adds. Used by the pull request check |
 | `scripts/law.mjs` | Shows and searches provisions. Fails a document with an invented citation or altered quote |
@@ -134,6 +135,8 @@ No lawyer has reviewed this project. If you are one, corrections are very welcom
   something changed, not what it means, and it cannot read the Data Protection Board's site or search the e-Gazette. A new
   notification can still change the answer before the skill is updated, so check [MeitY](https://www.meity.gov.in) and the
   [e-Gazette](https://egazette.gov.in) for anything that matters.
+- Vendor fact sheets are true only on their `Checked:` date, and no job watches the vendors' pages. Where a vendor's public pages
+  did not confirm something, the sheet says `Not verified`. Open the linked page before writing code.
 - Sector rules (RBI, SEBI, IRDAI, telecom, health) and other countries' laws are not covered.
 - Get a lawyer for exemptions, Significant Data Fiduciary status, retention conflicts and live breaches.
 

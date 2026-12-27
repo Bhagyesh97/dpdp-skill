@@ -42,7 +42,8 @@ function toMd(d) {
     'For each of these:', '',
     '- [ ] Is there a valid contract with it as your processor? (s.8(2), r.6(1)(f))',
     '- [ ] You remain responsible for what it does with the data (s.8(1))',
-    '- [ ] Where does the data go? Check any transfer outside India (s.16, r.15)');
+    '- [ ] Where does the data go? Check any transfer outside India (s.16, r.15)', '',
+    'Each has a [fact sheet](https://github.com/Bhagyesh97/dpdp-skill/blob/main/skills/dpdp/references/vendors.md): regions, how to delete or export one person, and where its contract is.');
   if (d.newLeads.length) o.push('', '### New leads', '', '| Severity | ID | Where | What | Law | Fix |', '|---|---|---|---|---|---|',
     ...d.newLeads.map(f => `| ${f.severity} | ${f.id} | ${cell(f.file)} line ${f.line} | ${f.title}${f.test ? ' (test file)' : ''} | ${f.cite} | ${f.fix} |`));
   if (d.newGaps.length) o.push('', '### Not found in this code', '', 'It may live in another repository or with a vendor.', '', ...d.newGaps.map(f => `- ${f.title} (${f.cite})`));

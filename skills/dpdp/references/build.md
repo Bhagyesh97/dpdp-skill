@@ -81,7 +81,8 @@ Some tools, analytics above all, cannot restrict one person's record, so holding
 who can open the project, and put the choice to the user and their lawyer: accept that for a year, or copy what must be kept into your
 own hold and erase at the vendor now. `INTERPRETATION`
 
-Look up the vendor's current deletion API before coding it: endpoints, ID types and delays change, and memory is unreliable. If you cannot
+Look up the vendor's current deletion API before coding it: endpoints, ID types and delays change, and memory is unreliable. Start from
+its section in `vendors.md`, which links the official pages and says when they were checked, then open the linked page. If you cannot
 look it up, isolate the call in one function and mark it unverified. If the vendor offers no deletion, that is a finding.
 
 **The same person signs up again.** Give them a new internal ID, and never key vendors on email or phone. Otherwise a late purge deletes

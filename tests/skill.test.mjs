@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 import { join } from 'node:path';
 import { law, exists, normalise, check } from '../skills/dpdp/scripts/law.mjs';
 import { status, breach } from '../skills/dpdp/scripts/clock.mjs';
-import { scan, verhoeff } from '../skills/dpdp/scripts/scan.mjs';
+import { scan, verhoeff, VENDORS } from '../skills/dpdp/scripts/scan.mjs';
 import { execFileSync } from 'node:child_process';
 import { compare } from '../skills/dpdp/scripts/diff.mjs';
 
@@ -56,6 +56,20 @@ test('files mentioned in SKILL.md exist', () => {
 test('frontmatter fits the Agent Skills limits', () => {
   const [, name, desc] = read('SKILL.md').match(/^---\r?\nname: (.+)\r?\ndescription: (.+)\r?\n/);
   assert.equal(name, 'dpdp'); assert.ok(desc.length <= 1024, `description is ${desc.length}`); assert.ok(!/: /.test(desc), 'unquoted YAML must not contain ": "');
+});
+test('every vendor the scanner knows has a complete fact sheet', () => {
+  const text = read('references/vendors.md').replace(/\r\n/g, '\n');
+  const sections = new Map(text.split(/^## /m).slice(1).map(s => [s.slice(0, s.indexOf('\n')).trim(), s]));
+  const sheets = [...sections].filter(([, s]) => /^- \*\*Receives/m.test(s));
+  assert.deepEqual(sheets.map(([n]) => n).sort(), Object.keys(VENDORS).sort());
+  const fields = ['Receives', 'Region', 'Delete one person', 'Not covered by that delete', 'Export one person', 'Contract', 'Sub-processors', 'India'];
+  for (const [name, s] of sheets) {
+    assert.deepEqual([...s.matchAll(/^- \*\*([^:*]+):\*\*/gm)].map(m => m[1]), fields, `${name}: fields and their order`);
+    assert.match(s, /^Checked: 20\d\d-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/m, `${name}: Checked date`);
+    assert.match(s, /^Sources:.*https:\/\//m, `${name}: Sources link`);
+    const slug = name.toLowerCase().replace(/[^a-z0-9 -]/g, '').replace(/ /g, '-');
+    assert.ok(text.includes(`(#${slug})`), `${name}: missing from the table of contents`);
+  }
 });
 test('legal clock', () => {
   assert.deepEqual(status('2027-05-12').map(p => p.inForce), [true, true, false]);

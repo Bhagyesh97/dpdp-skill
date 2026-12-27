@@ -68,6 +68,7 @@ node scripts/clock.mjs breach --aware <ISO time with zone>
 |---|---|
 | `references/obligations.md` | Scoping, or mapping a duty to code, evidence and penalty |
 | `references/build.md` | Writing code: consent ledger, withdrawal, erasure with the one-year hold, rights, children, logs, AI |
+| `references/vendors.md` | Before writing deletion or export code for a third-party tool, or filling in its region, contract or sub-processors. Read only that vendor's section, then open its linked source |
 | `references/audit.md` | Running an audit and writing the report |
 | `references/breach.md` | Any suspected leak or loss of access |
 | `references/traps.md` | Before answering a legal question or reviewing someone else's DPDP claims |
