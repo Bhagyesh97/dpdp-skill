@@ -18,6 +18,10 @@ its citations.
 /plugin install dpdp@dpdp-skill
 ```
 
+**Claude chat (web or desktop app):** download [dpdp.zip](https://github.com/Bhagyesh97/dpdp-skill/releases/latest/download/dpdp.zip) and
+upload it where you manage skills. Chat cannot see your project folders, so attach the code you want checked, without real personal
+data or passwords.
+
 **Other agents**, using the [skills](https://github.com/vercel-labs/skills) installer:
 
 ```bash
@@ -25,7 +29,6 @@ npx skills add Bhagyesh97/dpdp-skill
 ```
 
 **By hand:** copy `skills/dpdp` into your agent's skills folder, such as `~/.claude/skills/` or `.claude/skills/` in a project.
-For the Claude app, zip the `skills/dpdp` folder and upload it where you manage skills.
 
 The scripts need Node 18 or later. They have no dependencies and make no network calls.
 
