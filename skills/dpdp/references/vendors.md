@@ -86,7 +86,7 @@ Checked: 2026-12-27
 ## Mixpanel
 
 - **Receives:** Events and user profiles keyed by `distinct_id` [1]; an auto-generated device ID, and the IP address from client-side SDKs by default [2].
-- **Region:** US unless you choose EU or India when creating the project. It cannot be moved: a wrong choice means a new project and your own migration [3].
+- **Region:** US unless you choose EU or India when creating the project. If you chose the wrong one, you need to create a new project with the right option and migrate the data yourself; Mixpanel says it cannot assist with migrating a project in the wrong location [3].
 - **Delete one person:** `POST https://mixpanel.com/api/app/data-deletions/v3.0/?token=<project token>` with `distinct_ids` and `compliance_type`, and a GDPR OAuth token as Bearer. Use `in.mixpanel.com` or `eu.mixpanel.com` for those projects. Up to 30 days; status by `GET .../<tracking_id>`. The API page says 1,999 IDs per request, the console page 2,000 [1][4]. Console: Organization Settings, Data & Privacy, Request Deletion [4].
 - **Not covered by that delete:** Future events: opt the user out as well, and stop server-side events yourself, because the client opt-out does not affect them [5]. Backups: Not verified. Events expire after 2 years (5 for some projects created before September 2025); profiles stay while the subscription is active [6].
 - **Export one person:** `POST https://mixpanel.com/api/app/data-retrievals/v3.0/?token=<project token>`; a ZIP of JSON files, link valid for 30 days [1][4].
@@ -137,9 +137,9 @@ Checked: 2026-12-27
 - **Export one person:** The User Lookup report [3].
 - **Contract:** Contentsquare DPA, part of the main agreement [2]. Contentsquare is also a controller for benchmarking and internal development.
 - **Sub-processors:** Contentsquare list [6].
-- **India:** The list includes a support sub-processor in Gurgaon [6]. Storage in India: Not verified. Hotjar is being retired: no new accounts, and Contentsquare anticipates ending it on 30 November 2027. Accounts bought online before 15 November 2025 become read-only after a transition date, and all visitor data is deleted 90 days later [7]. Export what you must keep first.
+- **India:** The list includes a support sub-processor in Gurgaon [6]. Storage in India: Not verified. New Hotjar accounts can no longer be created [8], and Contentsquare says the service is "anticipated to be discontinued" on 30 November 2027 [7]. Accounts bought online before 15 November 2025 become read-only after a transition date, and all visitor data is deleted 90 days later [7]. Export what you must keep first.
 
-Sources: [1 Data safety](https://help.hotjar.com/hc/en-us/articles/36819972898193-Data-Safety-Privacy-Security), [2 DPA](https://contentsquare.com/privacy-center/data-processing-agreement/), [3 User Lookup](https://help.hotjar.com/hc/en-us/articles/36820022769425-Understanding-the-User-Lookup-Tool), [4 API](https://help.hotjar.com/hc/en-us/articles/36820005914001-Hotjar-API-Reference), [5 Retention](https://help.hotjar.com/hc/en-us/articles/36819991007505-How-Long-Does-Hotjar-Keep-My-Data), [6 Sub-processors](https://contentsquare.com/privacy-center/subprocessors/), [7 Service schedule](https://contentsquare.com/legal/service-schedule-hotjar/)
+Sources: [1 Data safety](https://help.hotjar.com/hc/en-us/articles/36819972898193-Data-Safety-Privacy-Security), [2 DPA](https://contentsquare.com/privacy-center/data-processing-agreement/), [3 User Lookup](https://help.hotjar.com/hc/en-us/articles/36820022769425-Understanding-the-User-Lookup-Tool), [4 API](https://help.hotjar.com/hc/en-us/articles/36820005914001-Hotjar-API-Reference), [5 Retention](https://help.hotjar.com/hc/en-us/articles/36819991007505-How-Long-Does-Hotjar-Keep-My-Data), [6 Sub-processors](https://contentsquare.com/privacy-center/subprocessors/), [7 Service schedule](https://contentsquare.com/legal/service-schedule-hotjar/), [8 Hotjar status](https://contentsquare.com/hotjar/)
 
 Checked: 2026-12-27
 
@@ -150,7 +150,7 @@ Checked: 2026-12-27
 - **Delete one person:** Not possible. Microsoft says you must delete the entire project to delete a user's data [1]. Decide before you install it whether you can accept that.
 - **Not covered by that delete:** Data on Clarity servers, backups included, goes only when retention ends: 30 days for playback, 9 months for click data (which includes the user ID), heatmaps, and labelled or favourite sessions [5].
 - **Export one person:** Not verified. The export API returns dashboard totals with no user dimension [6].
-- **Contract:** Microsoft says Clarity operates as a **data controller**, not a processor [1]. A DPA for Clarity: Not verified.
+- **Contract:** Microsoft says Clarity "operates as a data controller" [1]. A DPA for Clarity: Not verified.
 - **Sub-processors:** Not verified.
 - **India:** Not verified.
 
