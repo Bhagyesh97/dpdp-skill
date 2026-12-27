@@ -1,5 +1,6 @@
 name: reach
-# Run by hand: shows which official sites a job on GitHub's servers can reach.
+# Run by hand: shows which official sites a job on GitHub's servers can reach,
+# and what the law watcher would report, without opening issues or saving anything.
 on: workflow_dispatch
 permissions:
   contents: read
@@ -12,3 +13,5 @@ jobs:
       - uses: actions/setup-node@v7
         with: { node-version: 20 }
       - run: node tools/reach.mjs
+      - run: node tools/watch-law.mjs --dry-run
+        if: always()

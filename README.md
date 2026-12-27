@@ -1,5 +1,7 @@
 # DPDP skill
 
+![Official sources last checked](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FBhagyesh97%2Fdpdp-skill%2Fmain%2Fdocs%2Flaw-watch.json&query=%24.last_ok&label=official%20sources%20last%20checked&color=blue)
+
 A free, open-source skill that helps AI coding agents build, audit and document software for India's
 **Digital Personal Data Protection Act, 2023** and **DPDP Rules, 2025**. It works in Claude Code and other agents that read
 `SKILL.md` files.
@@ -126,8 +128,12 @@ No lawyer has reviewed this project. If you are one, corrections are very welcom
 
 ## Limits
 
-- Checked on 27 December 2026. New notifications can change the answer, so check the
-  [MeitY](https://www.meity.gov.in) site and [e-Gazette](https://egazette.gov.in).
+- The law text was checked by hand on 27 December 2026. Since then a weekly job re-checks the official PDFs against their
+  hashes and reads the ministry's press releases, and opens an
+  [issue](https://github.com/Bhagyesh97/dpdp-skill/issues?q=label%3Alaw-watch) when something changes. It reports that
+  something changed, not what it means, and it cannot read the Data Protection Board's site or search the e-Gazette. A new
+  notification can still change the answer before the skill is updated, so check [MeitY](https://www.meity.gov.in) and the
+  [e-Gazette](https://egazette.gov.in) for anything that matters.
 - Sector rules (RBI, SEBI, IRDAI, telecom, health) and other countries' laws are not covered.
 - Get a lawyer for exemptions, Significant Data Fiduciary status, retention conflicts and live breaches.
 

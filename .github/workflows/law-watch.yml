@@ -1,0 +1,29 @@
+name: law-watch
+# Checks official sources once a week and opens an issue when something changes.
+# It never edits the law text: a person reads the issue and updates the skill.
+on:
+  schedule:
+    - cron: '30 3 * * 1'   # Mondays 09:00 India time
+  workflow_dispatch:
+permissions:
+  contents: write   # to save the "last checked" date
+  issues: write     # to open an issue when something changes
+concurrency: law-watch
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 20 }
+      - run: node tools/watch-law.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Save the last checked date
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/law-watch.json
+          git diff --cached --quiet || { git commit -q -m "Law watch: checked official sources"; git push -q; }
