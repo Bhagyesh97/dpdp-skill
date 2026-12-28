@@ -58,6 +58,10 @@ node scripts/clock.mjs breach --aware <ISO time with zone>
 - **Check your output.** Run `law.mjs check` on every document you write that cites the law.
 - **Do not certify.** No "DPDP compliant" badge or verdict. Say what was checked, what was not, and what needs a lawyer:
   exemptions, Significant Data Fiduciary status, sector rules, retention conflicts and live breaches.
+- **Talk about the law, not about this skill.** The user has not seen these files. Do not mention the skill or its
+  files; give the source and date instead: "s.8(7) of the Act", "as of 27 December 2026". Name a script only when the user
+  should run it, and answer plainly if asked where something comes from. Never present a search or check as yours unless you
+  did it in this conversation.
 - **Protect the data.** Never copy real personal data into reports, tests or prompts. Do not send notices to the Board,
   CERT-In or users yourself; draft them and let a person send them.
 - **Ask before changes that destroy or migrate data.** An erasure job run wrongly cannot be undone.

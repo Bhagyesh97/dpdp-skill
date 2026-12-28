@@ -28,7 +28,10 @@ Use this to check your own answer, and to review claims by vendors, blogs or oth
 - **"You must use a Consent Manager."** Optional for people and, on the text, for businesses: she "may" use one (s.6(7)).
 - **"You need our cookie banner."** The Act never mentions cookies. Cookies matter when they process personal data for a
   purpose that needs consent. A banner alone leaves most duties untouched.
-- **"₹250 crore per record" or "₹500 crore".** Neither is in the Schedule.
+- **"₹250 crore per record".** Not in the Schedule. The figure is a ceiling for a breach of the security duty, not a price per record.
+- **"Fines up to ₹500 crore".** Not the figure in the Schedule: the highest is ₹250 crore. ₹500 crore is only the most the Government
+  could raise it to by notification (s.42(1)).
+- **"A user can take you straight to the Board."** She must first exhaust your grievance process (s.13(3)).
 - **"Startups are exempt."** Only if the Government notifies them (s.17(3)), and then only from s.5, s.8(3), s.8(7), s.10
   and s.11. Consent, security, breach and children's rules would remain.
 - **"You are already in violation."** Before 13 May 2027 the main duties are not in force.

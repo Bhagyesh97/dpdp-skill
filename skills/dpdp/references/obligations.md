@@ -1,6 +1,6 @@
 # Obligations: law to code to evidence
 
-Contents: Scope · Core duties · Significant Data Fiduciary · Consent Manager · Processor · Penalties
+Contents: Scope · Core duties · Significant Data Fiduciary · Consent Manager · Processor · Penalties · Complaints and appeals
 
 All of this starts on 13 May 2027 unless marked otherwise (see status.md). Read the text with `law.mjs show` before citing.
 
@@ -16,7 +16,10 @@ Work through these in order and write down the answer for each processing activi
    requires to be public (s.3(c)(ii)). Scraped data is excluded only if *she* published it.
 4. **Exempt?** s.17(1) lifts most duties for legal claims, courts and regulators, crime prevention, foreign individuals'
    data processed in India under a contract with a foreign client (outsourcing), court-approved mergers, and loan
-   defaulters' financial information. **s.8(1) and s.8(5) still apply**, so security is never exempt here. s.17(2)(b)
+   defaulters' financial information. **s.8(1) and s.8(5) still apply**, so security is never exempt here. Everything
+   else in Chapters II and III and s.16 is lifted for that processing, **including breach reports to the Board and to people
+   under s.8(6)**. An outsourcing firm still owes reports under its contract, CERT-In's directions and the client's own law,
+   and owes s.8(6) in full for its own staff and customers in India. s.17(2)(b)
    exempts research and statistics if no decision is made about a specific person and the Second Schedule is met.
 5. **Role.** Data Fiduciary decides purpose and means (s.2(i)). Data Processor acts on its behalf (s.2(k)). A SaaS company
    is usually a processor for customer content and a fiduciary for its own accounts, billing and analytics.
@@ -46,8 +49,8 @@ Work through these in order and write down the answer for each processing activi
 | B1 | Tell every affected person and the Board about **any** personal data breach | s.8(6), r.7 | Runbook, contact lookup, template | Drill record |
 | E1 | Erase on withdrawal or when the purpose is over, unless a law requires keeping it; make processors erase | s.8(7), s.12(3) | Deletion covers replicas, search, warehouse, files, vendors | Erasure log |
 | E2 | Keep personal data, traffic data and processing logs for at least one year from the processing, only for the Seventh Schedule purposes, then erase | r.8(3) | Restricted hold, then purge | Hold and purge jobs |
-| E3 | Large platforms only: erase after three years of inactivity, warn 48 hours before | s.8(8), r.8(1), r.8(2), Third Schedule | E-commerce or social media with 2 crore users, gaming with 50 lakh | Job, notices |
-| R1 | Access: summary of data and processing, and the identity of every fiduciary and processor it was shared with | s.11(1) | Export lists named vendors, not "partners" | Response sample |
+| E3 | Large platforms only: erase after three years of inactivity, counted from the last contact or the commencement of the Rules, whichever is later; warn 48 hours before | s.8(8), r.8(1), r.8(2), Third Schedule | E-commerce or social media with 2 crore users, gaming with 50 lakh | Job, notices |
+| R1 | Access: summary of data and processing, and the identity of every fiduciary and processor it was shared with, except sharing on a written request to investigate offences | s.11(1), s.11(2), r.23(2) | Export lists named vendors, not "partners"; flagged disclosures stay out | Response sample |
 | R2 | Correct, complete, update, erase | s.12 | Self-service or request flow | Request log |
 | R3 | Publish how to make requests and which identifiers are needed | r.14(1) | Rights page | Page |
 | R4 | Grievance channel; publish a response period of at most 90 days and meet it | s.8(10), s.13, r.14(3) | Ticket with due date | Ticket log |
@@ -93,7 +96,22 @@ one-year logs, sub-processor lists and help with rights requests.
 | Significant Data Fiduciary duties, s.10 | ₹150 crore |
 | Anything else in the Act or Rules | ₹50 crore |
 | A person's own duties, s.15 | ₹10,000 |
+| A term of a voluntary undertaking, s.32 | The ceiling for the breach that started the case |
 
 These are ceilings, and apply when the Board finds the breach "significant" (s.33(1)). The Board weighs gravity,
 repetition, gain, mitigation and proportionality (s.33(2)). Do not add ceilings together and present the total as the
 expected fine. Penalties go to the Consolidated Fund of India (s.34), not to affected people.
+
+**The ceilings can rise.** The Government may amend the Schedule by notification, up to twice the original figure (s.42(1)): at
+most ₹500 crore for security. The figures above are the original ones; check for a notification before quoting them.
+
+**Voluntary undertaking (s.32).** At any stage of a case the Board may accept a promise to act, or to stop, by a set time. That bars
+further proceedings on what the promise covers (s.32(4)). Breaking a term counts as breaching the Act (s.32(5)).
+
+## Complaints and appeals
+
+- **Company first.** A person must exhaust your grievance process before going to the Board (s.13(3)). So a working channel (R4) is
+  your chance to fix things early. It does not delay breach reports, and the Board can also act on those or on a Government
+  reference (s.27(1)).
+- **Appeal.** Anyone aggrieved by a Board order or direction has **sixty days from receiving it** to appeal to the Appellate Tribunal
+  (s.29(1), s.29(2)), which may accept a late appeal for sufficient cause (s.29(3)). Filing is digital, with a fee (r.22).

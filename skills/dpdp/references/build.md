@@ -92,7 +92,7 @@ the new account's data. Do not revive old consents.
 
 | Request | Response contains |
 |---|---|
-| Access | Summary of data held, what you do with it, and the *names* of every fiduciary and processor it went to, with what was shared |
+| Access | Summary of data held, what you do with it, and the *names* of every fiduciary and processor it went to, with what was shared. One exception, below |
 | Correction | Fix, complete or update, then pass the change to those who received it |
 | Erasure | Section 3 |
 | Nominee | Store the name and contact; on death or incapacity, check evidence before acting |
@@ -103,6 +103,11 @@ the new account's data. Do not revive old consents.
 - Verify identity with what you already hold: logged-in session or OTP to the registered contact. Do not demand an Aadhaar
   copy to process a deletion.
 - Exports hold everything about a person, so use a short-lived, single-use link behind login.
+- **Disclosures to investigators.** You need not list sharing with a fiduciary authorised by law to obtain the data, such as the police,
+  that asked in writing in order to prevent, detect, investigate or prosecute offences or cyber incidents: s.11(2) lifts s.11(1)(b) and
+  (c), but not the summary under (a). `LAW` The Government may forbid you to tell her about information it called for, where telling
+  would harm the sovereignty, integrity or security of India (r.23(2)). `LAW` So flag each such disclosure, keep flagged ones out of the
+  automatic export, do not call the exported list complete, and have a lawyer check the reply. `PRACTICE`
 - Every reply names the contact person (r.9).
 - Authorisation bugs matter most here. `GET /users/:id` without an ownership check is a breach waiting to happen.
 
@@ -152,8 +157,19 @@ on who may store numbers: usually the right design is not to store it at all.
 
 ## 8. Inactivity erasure (r.8(1), r.8(2), Third Schedule)
 
-Only e-commerce and social media platforms with 2 crore registered users in India, and gaming intermediaries with 50 lakh. After
-three years without contact, erase; warn at least 48 hours before. Access to the account and stored-value tokens is excepted.
+Only e-commerce and social media platforms with 2 crore registered users in India, and gaming intermediaries with 50 lakh. Erase after
+three years without contact; warn at least 48 hours before. Access to the account and stored-value tokens is excepted.
+
+**Count the three years from the later of two dates:** the person's last contact (approaching you for the purpose, or using her rights) and
+the commencement of the Rules. Someone last seen in 2021 is not due on day one. `LAW`
+
+```
+erase_on = max(last_contact_at, rules_commencement) + 3 years
+```
+
+Which day is "the commencement" is open, because the Rules start in stages: 13 Nov 2025 (r.1(2)) gives 13 Nov 2028 at the earliest, and
+13 May 2027, when r.8 itself starts (r.1(4)), gives 13 May 2030. Make the date a setting and ask a lawyer. `INTERPRETATION`
+
 For smaller services s.8(7) still applies: set and document your own period. `INTERPRETATION`
 
 ## 9. Tests to write

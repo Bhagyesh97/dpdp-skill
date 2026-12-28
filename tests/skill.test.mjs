@@ -43,6 +43,20 @@ test('citation checker', () => {
   assert.equal(check('s.2(f): "an individual who has not completed the age of thirteen years"').bad.length, 1);
   assert.equal(check('"an individual who has not completed the age of eighteen years" (s.8(5))').bad.length, 1, 'right words, wrong provision');
 });
+test('citation checker leaves years and other statutes alone', () => {
+  const bad = t => check(t).bad.map(b => b.problem.replace('no such provision: ', ''));
+  for (const t of ['The IT Rules 2021 apply to platforms.', 'The DPDP Rules 2025 and the SPDI Rules 2011', 'Under the IT Rules, 2021, rule 3(1)(b) differs.'])
+    assert.deepEqual(bad(t), [], t);
+  const far = ' and this sentence is long enough to put the name out of reach of the citation, ';
+  assert.deepEqual(bad(`The RTI Act has changed${far}\nso section 8(1)(j) now covers all personal information, and section 19(8) stays.`), []);
+  assert.deepEqual(bad('# RTI Act\n\nSection 8(1)(j) now covers all personal information.'), []);
+  // and still catches invented provisions
+  assert.deepEqual(bad('Section 8(1)(j) of this Act'), ['Section 8(1)(j)'], 'RTI Act not named');
+  assert.deepEqual(bad(`The RTI Act has changed${far}and s.47 applies.`), ['s.47'], 'the RTI Act has 31 sections');
+  assert.deepEqual(bad('The RTI Act has changed.\n\nUnder s.8(12) you must'), ['s.8(12)'], 'another paragraph');
+  assert.deepEqual(bad('It rules out s.99'), ['s.99']);
+  assert.deepEqual(bad('Under rule 202 and rule 24 you must'), ['rule 202', 'rule 24']);
+});
 test('every document in the skill cites real provisions', () => {
   const files = ['SKILL.md', 'assets/schema.sql', ...readdirSync(join(skill, 'references')).filter(f => f.endsWith('.md') && !f.startsWith('law-')).map(f => 'references/' + f), ...readdirSync(join(skill, 'assets/templates')).map(f => 'assets/templates/' + f)];
   for (const f of files) assert.deepEqual(check(read(f)).bad, [], f);

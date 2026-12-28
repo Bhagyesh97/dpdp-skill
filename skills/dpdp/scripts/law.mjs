@@ -25,15 +25,26 @@ const squash = s => s.replace(/[“”]/g, '"').replace(/[‘’]/g, "'").replac
 
 // Other statutes use the same "section N" form; skip a citation when one is named right after or before it.
 const OTHER = /\b(IT Act|Information Technology|SPDI|GDPR|CERT-In|Companies Act|Contract Act|RTI|Right to Information|Consumer Protection|PMLA|Income|Aadhaar Act|Telecom|TRAI|GST|Labour|Evidence|BSA|CGST|Art\.|Article)\b/i;
-const CITE = /(?<![\w.])(?:(?:sections?|sec\.|ss?\.|§)\s*|(?:rules?|r\.)\s*)\d{1,3}(?:\s?\((?:\d{1,2}|[a-z]{1,4}|[A-Z])\))*/gi;
+const IT_RULES = /\bIT (?:\([^)]*\) ?)?Rules\b/;   // case matters: "it rules out" is not a statute
+const other = s => OTHER.test(s) || IT_RULES.test(s);
+// The Act rewrites clause (j) of RTI Act s.8(1), so its documents cite that section, often a sentence away from the name.
+const RTI_SECTIONS = 31, RTI = /\b(RTI|Right to Information)\b/i;
+// A year is not a provision number: "IT Rules 2021", "DPDP Rules 2025".
+const CITE = /(?<![\w.])(?:(?:sections?|sec\.|ss?\.|§)\s*|(?:rules?|r\.)\s*)(?!(?:19|20)\d\d(?!\d))\d{1,3}(?:\s?\((?:\d{1,2}|[a-z]{1,4}|[A-Z])\))*/gi;
 
 export function check(text) {
   const bad = []; let cites = 0, quotes = 0;
-  text.split(/\r?\n/).forEach((line, i) => {
+  const lines = text.split(/\r?\n/);
+  const paragraph = i => { let a = i, b = i; while (lines[a - 1]?.trim()) a--; while (lines[b + 1]?.trim()) b++; return lines.slice(a, b + 1).join(' '); };
+  // Only for a citation this Act does not have: s.8(1) here has no clauses, so s.8(1)(j) is the RTI one if that Act is named at all.
+  const isRti = (c, i) => c.startsWith('s.') && parseInt(c.slice(2)) <= RTI_SECTIONS && RTI.test(c.startsWith('s.8(1)(') ? text : paragraph(i));
+  lines.forEach((line, i) => {
     for (const m of line.matchAll(CITE)) {
-      if (OTHER.test(line.slice(Math.max(0, m.index - 45), m.index + m[0].length + 45))) continue;
-      cites++; const c = normalise(m[0]);
-      if (!exists(c)) bad.push({ line: i + 1, problem: `no such provision: ${m[0].trim()}` });
+      if (other(line.slice(Math.max(0, m.index - 45), m.index + m[0].length + 45))) continue;
+      const c = normalise(m[0]), found = exists(c);
+      if (!found && isRti(c, i)) continue;
+      cites++;
+      if (!found) bad.push({ line: i + 1, problem: `no such provision: ${m[0].trim()}` });
     }
     // A quotation is statutory when a citation introduces it (s.8(5): "...") or directly follows it ("..." (s.8(5))).
     for (const q of line.matchAll(/["“]([^"“”]*)["”]/g)) {
@@ -42,7 +53,7 @@ export function check(text) {
       const gap = before && line.slice(before.index + before[0].length, q.index);
       const after = rest.match(new RegExp('^[\\s.,;]*[(\\[]?\\s*(' + CITE.source + ')', 'i'));
       const c = after ? after[1] : before && /^\s*(says|requires|provides|states|reads|defines|:|,|-|—|\()?[\s:,]*$/i.test(gap) ? before[0] : null;
-      if (!c || OTHER.test(line.slice(Math.max(0, q.index - 60), q.index)) || !exists(normalise(c))) continue;
+      if (!c || other(line.slice(Math.max(0, q.index - 60), q.index)) || !exists(normalise(c))) continue;
       quotes++;
       const text = squash(show(normalise(c)).map(([, t]) => t).join(' '));
       const parts = squash(q[1]).split(/\s*(?:\.\.\.|…|\[[^\]]*\])\s*/).map(p => p.replace(/[.,;:]+$/, '')).filter(Boolean);

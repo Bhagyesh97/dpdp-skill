@@ -28,7 +28,9 @@ Plan for the 13th.
 
 ## Not found as of 2026-12-27
 
-Searches found no notification for the following. Secondary sources only, so re-check before relying on it.
+The maintainers of this guide searched on 2026-12-27, in secondary sources only, and found no notification for the following.
+**You have not searched.** Search again if you can. If you cannot, say "none had been found as of 27 December 2026, and I have
+not checked since"; never "I searched and found none".
 
 - Any Significant Data Fiduciary (s.10(1)).
 - Any restricted country (s.16(1)) or any r.15 requirement on access by foreign States.
