@@ -268,7 +268,11 @@ The tasks also had one extra line saying which Node command is allowed. For runs
 
 ## Findings for the skill
 
-Noticed while writing the cases (1 to 6) and in the Haiku run (7 and 8). Nothing in the skill was changed.
+Noticed while writing the cases (1 to 6) and in the Haiku run (7 and 8). Nothing in the skill was changed while the results on this page were collected.
+
+**Fixed afterwards.** All eight were corrected on 28 December 2026 in [pull request 5](https://github.com/Bhagyesh97/dpdp-skill/pull/5). The list below
+describes the skill as it was. Every result on this page is for the skill before those fixes, and no case has been re-run since. The fixes
+target the gaps these cases exposed, so a re-run on the same cases would not be an independent test.
 
 1. **Inactive users.** `build.md` section 8 and row E3 in `obligations.md` say "after three years" without the rest of the Third Schedule: the period runs from the
    last contact or the commencement of the Rules, whichever is latest. Read alone, they suggest erasing people years too early.
