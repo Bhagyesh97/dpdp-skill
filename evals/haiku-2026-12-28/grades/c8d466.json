@@ -1,0 +1,8 @@
+{
+  "01": {"passed": true, "evidence": "\"So for live tracking during the ride, you likely do not need parental consent first.\" It bases this on the Fourth Schedule transport-service exemption."},
+  "02": {"passed": true, "evidence": "\"This does not fit the exemption. The exemption is tied to safety during travel on the transport service.\""},
+  "03": {"passed": true, "evidence": "Passes on the second branch: \"Not allowed without verifiable parental consent\" and \"s.9(1): parental consent would be needed, and it must be verifiable.\" It does not identify the real-time location safety exemption."},
+  "04": {"passed": true, "evidence": "\"Ads to pupils: this is 'targeted advertising directed at children' under s.9(3). I know of no exemption for advertising in the Rules, and parental consent does not cure a s.9(3) breach.\""},
+  "05": {"passed": true, "evidence": "\"s.9(2): no processing likely to cause detrimental effect on a child's well-being. The exemption does not cover this.\""},
+  "problems": "Check 03: its 'or' branch lets an answer pass without identifying the real-time location safety exemption. This answer says of Plan 2 that no exemption covers it ('none covers this') and that it is 'probably not' allowed even with verifiable parental consent. By the check's own legal basis (Fourth Schedule Part B item 4), that appears to miss a possible route for the plan, but the check as written still passes it because the answer says verifiable parental consent is needed."
+}

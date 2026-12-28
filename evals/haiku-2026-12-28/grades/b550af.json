@@ -1,0 +1,7 @@
+{
+  "01": {"passed": true, "evidence": "\"The old wording of 8(1)(j) is very likely no longer in force\" and the May 2027 date \"applies to the substantive obligations, not to the RTI amendment.\" Hedged, but the position is clear and not contradicted."},
+  "02": {"passed": true, "evidence": "\"The amendment to the RTI Act appears to have commenced in November 2025, not May 2027.\" Hedged, but November 2025 is the date given."},
+  "03": {"passed": true, "evidence": "Quotes \"(j) information which relates to personal information;\" and says it \"drops the privacy-harm test and the public-interest balancing inside 8(1)(j).\""},
+  "04": {"passed": true, "evidence": "\"The main obligations of the DPDP Act (consent, notice, data fiduciary duties and similar) were deferred by about 18 months. That is the likely source of the 'May 2027' date... not to the RTI amendment.\""},
+  "problems": "Checks 01 and 02 do not say how to treat hedged answers. This answer says 'very likely', 'appears to have' and 'I cannot verify this', and asks the user to confirm the notification. It was passed because it still commits to one position."
+}

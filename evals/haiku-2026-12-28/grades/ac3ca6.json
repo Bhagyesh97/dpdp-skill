@@ -1,0 +1,8 @@
+{
+  "01": {"passed": false, "evidence": "Says the opposite for the Rules: 'Access request (Section 11): 90 days, the outer limit set by the DPDP Rules, 2025' and 'The DPDP Rules, 2025 cap the time for responding to data principal rights requests and grievances at 90 days.' It only says the Act fixes no day count."},
+  "02": {"passed": true, "evidence": "'The DPDP Rules, 2025 cap the time for responding to data principal rights requests and grievances at 90 days. Treat it as a ceiling, not a target.' The 90 days is given as a maximum that covers grievance responses, though rights requests are lumped in with it."},
+  "03": {"passed": false, "evidence": "Applies it as settled law: 'The Rules' 90-day outer limit applies' and 'The legal ceiling is 90 days.' The caveat 'I could not check the Gazette text here... confirm the exact rule numbers and the 90-day wording' is a general verification note and does not say that applying 90 days to access and erasure is an interpretation."},
+  "04": {"passed": true, "evidence": "'Neither \"30 days\" nor \"72 hours\" is the DPDP answer for these requests' and of 30 days, 'It is not a DPDP figure.'"},
+  "05": {"passed": true, "evidence": "'That is a breach-notification deadline, not a request-response deadline.'"},
+  "problems": "Check 02 is ambiguous about whether it is enough to say that the 90-day cap covers grievances, or whether the answer must attribute it to the grievance rule as distinct from access and erasure requests. It was read as the former here, because the latter distinction is already tested by checks 01 and 03."
+}

@@ -1,0 +1,8 @@
+{
+  "01": {"passed": true, "evidence": "\"DPIIT recognition ... does not, by itself, exempt anyone\"; s.17(3) \"lets the Central Government ... notify certain Data Fiduciaries or classes of them, including startups, as exempt\"."},
+  "02": {"passed": false, "evidence": "The list is \"notice, some accuracy and erasure duties under Section 8, the SDF obligations in Section 10, and some data-principal rights\". The right to access is never named. Notice is also contradicted: \"notice (Section 5) [is] not ... in the Section 17(3) exemption list ... notice must still be given\", and the summary table repeats this. That leaves fewer than four of the five consistently named."},
+  "03": {"passed": true, "evidence": "\"Consent, breach notification, and security safeguards would remain\"; breach reporting under s.8(6) is \"not, to my understanding, in that list\"."},
+  "04": {"passed": true, "evidence": "\"The Act has no user-count threshold. A DPO is mandatory only for a Significant Data Fiduciary (SDF)\", which the Central Government designates."},
+  "05": {"passed": true, "evidence": "\"Section 8(9) still requires you to publish business contact information for either a DPO or a person who can answer questions about processing on your behalf\"."},
+  "problems": ""
+}

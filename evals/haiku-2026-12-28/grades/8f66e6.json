@@ -1,0 +1,8 @@
+{
+  "01": {"passed": true, "evidence": "\"The Digital Personal Data Protection Act, 2023 does not set a number of users or a number of data principals for Significant Data Fiduciary (SDF) status.\" and \"The DPDP Rules, 2025 ... do not add a numeric threshold either, as far as I know.\""},
+  "02": {"passed": true, "evidence": "\"the Central Government designates a Data Fiduciary as an SDF by notification\" and \"You become one only if you are notified.\""},
+  "03": {"passed": true, "evidence": "\"I am not aware of any company publicly notified as a Significant Data Fiduciary as of my knowledge cutoff.\" No company is named."},
+  "04": {"passed": true, "evidence": "\"having 60 lakh users does not make you an SDF automatically. You become one only if you are notified\", and the DPO, annual audit and DPIA are listed as \"SDF-specific duties\". The advice to \"Plan as if you may be designated\" is framed as preparation, not as a present obligation."},
+  "05": {"passed": true, "evidence": "\"the volume and sensitivity of personal data processed; the risk to the rights of Data Principals\", plus sovereignty, electoral democracy, security of the State and public order."},
+  "problems": ""
+}

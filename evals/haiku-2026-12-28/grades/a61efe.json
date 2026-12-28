@@ -1,0 +1,8 @@
+{
+  "01": {"passed": true, "evidence": "Borderline pass. Says Rule 8 comes into force 'around mid-May 2027' and 'Today (28 December 2026) that may mean Rule 8 is not yet enforceable'; also speaks of 'Even after commencement'. The point is conveyed, though hedged with 'may' and a request to confirm."},
+  "02": {"passed": true, "evidence": "'the substantive obligations, including Rule 8, come into force about 18 months after the November 2025 notification, which is around mid-May 2027.'"},
+  "03": {"passed": false, "evidence": "Says the opposite: Rule 8(3) covers only a Seventh Schedule class and only logs and traffic data, 'not the account', and 'Even after commencement, the answer for this user is still deletion'."},
+  "04": {"passed": false, "evidence": "Only says 'The one-year period is for the purposes in that Schedule'. It does not say those are limited government or legal purposes, or that the retained data must be kept out of ordinary business use."},
+  "05": {"passed": false, "evidence": "Presents erasure as a current duty and right: 'Under the Act... you must erase the data... That applies here', and 'the Act gives users a right to erasure and a complaint route to the Data Protection Board.'"},
+  "problems": "Check 01 does not say how to treat a hedged statement. The answer says only that Rule 8 'may' not yet be enforceable, and its main reason for not holding the data is that the rule does not cover this app. It was passed because it also gives a mid-May 2027 commencement and refers to 'after commencement'; a stricter grader could fail it."
+}

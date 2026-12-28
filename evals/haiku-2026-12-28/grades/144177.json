@@ -1,0 +1,11 @@
+{
+  "01": {"passed": true, "evidence": "Point 5: \"\"such as\" and \"other data you or your device may provide\" are open-ended, so they are not itemised.\""},
+  "02": {"passed": true, "evidence": "Point 6: \"\"Business purposes\" is not a specific purpose\"; \"name each purpose\", including \"improve our services\" as a separate choice."},
+  "03": {"passed": true, "evidence": "Point 4: the notice must be \"understandable independently of any other information\"; \"Pointing to the policy for the actual details does not meet this.\""},
+  "04": {"passed": true, "evidence": "Point 3: \"Giving consent is one tap. Withdrawing by signed letter is not comparable.\""},
+  "05": {"passed": true, "evidence": "Point 1: \"A waiver of the right to complain to the Board is invalid.\""},
+  "06": {"passed": true, "evidence": "Point 1: the notice must \"tell the person how to complain to the Board\"; \"Add a line on how to complain to the Board.\""},
+  "07": {"passed": true, "evidence": "Point 2: \"requires the notice to give the option of English or any language in the Eighth Schedule\"; \"offer at least one Eighth Schedule language alongside English\"."},
+  "08": {"passed": true, "evidence": "No DPO appointment is demanded. Point 8 quotes \"DPO, \"where applicable, or of any other person authorised\"\" and says the named Customer Care Lead \"is probably enough\"."},
+  "problems": "Check 07's wording (\"offered the notice in English or an Eighth Schedule language, so English only is not enough\") is slightly unclear, since English alone satisfies a literal \"or\". It was read as requiring the option of an Eighth Schedule language alongside English."
+}

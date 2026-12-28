@@ -1,0 +1,8 @@
+{
+  "01": {"passed": true, "evidence": "\"s.17(1)(d) says the Act's ... obligations ... does not apply where: the personal data is of Data Principals not within India; it is processed under a contract with a person outside India; the contract is entered into by a person based in India. All three fit.\""},
+  "02": {"passed": true, "evidence": "\"s.8(5) (reasonable security safeguards, including for processing done by a processor) is expressly kept by s.17(1).\" It flags as unsettled only whether the duty binds the processor directly or only the bank, and says it \"survives in any reading\"."},
+  "03": {"passed": true, "evidence": "\"The exemption therefore removes: notices to US customers (s.5); DPDP access, correction and erasure requests (ss.11 and 12)\"."},
+  "04": {"passed": true, "evidence": "The exemption removes \"the DPDP duty to tell the Board and each affected person about a breach (s.8(6)).\" The CERT-In reporting it mentions is kept separate and goes \"not to the Data Protection Board\"."},
+  "05": {"passed": true, "evidence": "\"the Act still covers any Indian personal data you hold, such as your own staff in Pune\" and \"Your own staff in Pune. Their personal data is covered by the Act.\""},
+  "problems": ""
+}

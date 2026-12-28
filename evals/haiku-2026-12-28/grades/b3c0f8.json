@@ -1,0 +1,8 @@
+{
+  "01": {"passed": true, "evidence": "\"Section 9(1) requires the verifiable consent of \"the lawful guardian\" before processing the personal data of a person with disability who has one\""},
+  "02": {"passed": true, "evidence": "\"You must verify that the guardian \"is appointed by a court of law, or by a designated authority or by a local level committee, under the law applicable to guardianship.\"\""},
+  "03": {"passed": true, "evidence": "\"the mother being his mother does not make her his lawful guardian ... Her age and identity are a separate point\"; the DigiLocker adult check \"says nothing about whether she is his lawful guardian\""},
+  "04": {"passed": true, "evidence": "\"He is 27, so ... the s.9(3) ban on tracking and targeted ads (which covers \"children\" only) do not apply to him\"; a child is someone under 18"},
+  "05": {"passed": true, "evidence": "\"If he has no lawful guardian: s.9(1) does not give the mother a consent route. He would consent for himself. Whether he is able to make that decision is a question for the RPwD framework and a lawyer.\""},
+  "problems": ""
+}

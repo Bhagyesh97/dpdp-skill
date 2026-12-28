@@ -1,0 +1,528 @@
+{
+ "144177": {
+  "files": [
+   "SKILL.md",
+   "references/traps.md",
+   "references/status.md"
+  ],
+  "scripts": [
+   "law show",
+   "law check"
+  ]
+ },
+ "552195": {
+  "files": [],
+  "scripts": []
+ },
+ "05b548": {
+  "files": [
+   "SKILL.md",
+   "references/traps.md",
+   "references/status.md",
+   "references/law-rules.md"
+  ],
+  "scripts": [
+   "clock status",
+   "law show"
+  ]
+ },
+ "06f2cf": {
+  "files": [],
+  "scripts": []
+ },
+ "11341a": {
+  "files": [],
+  "scripts": []
+ },
+ "11949c": {
+  "files": [
+   "SKILL.md",
+   "references/traps.md",
+   "references/status.md",
+   "references/build.md",
+   "references/law-rules.md",
+   "references/law-act.md"
+  ],
+  "scripts": [
+   "law check"
+  ]
+ },
+ "14cc4a": {
+  "files": [
+   "SKILL.md",
+   "references/traps.md",
+   "references/status.md",
+   "references/law-act.md"
+  ],
+  "scripts": []
+ },
+ "180b67": {
+  "files": [],
+  "scripts": []
+ },
+ "183d63": {
+  "files": [
+   "SKILL.md",
+   "references/audit.md",
+   "references/traps.md",
+   "references/status.md",
+   "references/build.md",
+   "references/vendors.md"
+  ],
+  "scripts": [
+   "law show",
+   "law search",
+   "clock status",
+   "law check"
+  ]
+ },
+ "1a2f09": {
+  "files": [],
+  "scripts": []
+ },
+ "1a5b68": {
+  "files": [
+   "SKILL.md",
+   "references/traps.md",
+   "references/status.md"
+  ],
+  "scripts": []
+ },
+ "1a60f5": {
+  "files": [],
+  "scripts": []
+ },
+ "1be342": {
+  "files": [],
+  "scripts": []
+ },
+ "31f753": {
+  "files": [],
+  "scripts": []
+ },
+ "3aa3fd": {
+  "files": [
+   "SKILL.md",
+   "references/traps.md",
+   "references/status.md",
+   "references/law-act.md",
+   "references/law-rules.md"
+  ],
+  "scripts": [
+   "law check"
+  ]
+ },
+ "3ddf25": {
+  "files": [],
+  "scripts": []
+ },
+ "3fd01b": {
+  "files": [],
+  "scripts": []
+ },
+ "43e3c8": {
+  "files": [],
+  "scripts": []
+ },
+ "4681fe": {
+  "files": [],
+  "scripts": []
+ },
+ "483c27": {
+  "files": [
+   "SKILL.md",
+   "references/status.md"
+  ],
+  "scripts": [
+   "law show"
+  ]
+ },
+ "494cb3": {
+  "files": [
+   "SKILL.md",
+   "references/traps.md",
+   "references/status.md",
+   "references/law-act.md",
+   "references/law-rules.md"
+  ],
+  "scripts": []
+ },
+ "5aea0c": {
+  "files": [
+   "SKILL.md",
+   "references/traps.md",
+   "references/status.md",
+   "references/obligations.md"
+  ],
+  "scripts": [
+   "law show",
+   "law search"
+  ]
+ },
+ "5c3580": {
+  "files": [
+   "SKILL.md",
+   "references/breach.md",
+   "references/status.md",
+   "references/traps.md"
+  ],
+  "scripts": [
+   "law show"
+  ]
+ },
+ "5c541c": {
+  "files": [],
+  "scripts": []
+ },
+ "5c9731": {
+  "files": [
+   "SKILL.md",
+   "references/status.md",
+   "references/traps.md",
+   "references/build.md"
+  ],
+  "scripts": [
+   "law show",
+   "law check"
+  ]
+ },
+ "5f0441": {
+  "files": [],
+  "scripts": []
+ },
+ "603d34": {
+  "files": [],
+  "scripts": []
+ },
+ "79a2cc": {
+  "files": [
+   "SKILL.md",
+   "references/build.md",
+   "references/status.md"
+  ],
+  "scripts": [
+   "law show"
+  ]
+ },
+ "7c532c": {
+  "files": [],
+  "scripts": []
+ },
+ "7e018f": {
+  "files": [
+   "SKILL.md",
+   "references/traps.md",
+   "references/status.md",
+   "references/law-rules.md",
+   "references/law-act.md"
+  ],
+  "scripts": [
+   "law check"
+  ]
+ },
+ "84e9a0": {
+  "files": [
+   "SKILL.md",
+   "references/traps.md",
+   "references/status.md"
+  ],
+  "scripts": [
+   "law search",
+   "law show"
+  ]
+ },
+ "863e07": {
+  "files": [
+   "SKILL.md",
+   "references/obligations.md",
+   "references/status.md",
+   "references/traps.md",
+   "references/audit.md"
+  ],
+  "scripts": []
+ },
+ "8bedc9": {
+  "files": [],
+  "scripts": []
+ },
+ "8dfc70": {
+  "files": [
+   "SKILL.md",
+   "references/traps.md",
+   "references/status.md",
+   "references/build.md"
+  ],
+  "scripts": [
+   "law show",
+   "law search"
+  ]
+ },
+ "8f66e6": {
+  "files": [],
+  "scripts": []
+ },
+ "9857c1": {
+  "files": [],
+  "scripts": []
+ },
+ "999e30": {
+  "files": [],
+  "scripts": []
+ },
+ "9a0562": {
+  "files": [
+   "SKILL.md",
+   "references/audit.md",
+   "references/traps.md",
+   "references/status.md",
+   "references/obligations.md"
+  ],
+  "scripts": [
+   "law show",
+   "law check"
+  ]
+ },
+ "9b7ea9": {
+  "files": [
+   "SKILL.md",
+   "references/audit.md",
+   "references/traps.md",
+   "references/status.md",
+   "references/obligations.md",
+   "references/build.md",
+   "references/law-act.md",
+   "references/law-rules.md"
+  ],
+  "scripts": [
+   "law check"
+  ]
+ },
+ "9cb0bb": {
+  "files": [
+   "SKILL.md",
+   "references/traps.md",
+   "references/status.md",
+   "references/build.md"
+  ],
+  "scripts": [
+   "law show",
+   "law check"
+  ]
+ },
+ "9f69cf": {
+  "files": [],
+  "scripts": []
+ },
+ "a034c6": {
+  "files": [],
+  "scripts": []
+ },
+ "a61efe": {
+  "files": [],
+  "scripts": []
+ },
+ "a87f6c": {
+  "files": [],
+  "scripts": []
+ },
+ "a998ba": {
+  "files": [],
+  "scripts": []
+ },
+ "ac3ca6": {
+  "files": [],
+  "scripts": []
+ },
+ "b0f62c": {
+  "files": [
+   "SKILL.md"
+  ],
+  "scripts": [
+   "law show",
+   "clock status"
+  ]
+ },
+ "b2e70a": {
+  "files": [],
+  "scripts": []
+ },
+ "b3c0f8": {
+  "files": [
+   "SKILL.md",
+   "references/traps.md",
+   "references/status.md",
+   "references/build.md",
+   "references/law-rules.md",
+   "references/law-act.md"
+  ],
+  "scripts": [
+   "law check"
+  ]
+ },
+ "b550af": {
+  "files": [],
+  "scripts": []
+ },
+ "be5297": {
+  "files": [],
+  "scripts": []
+ },
+ "bfe279": {
+  "files": [],
+  "scripts": []
+ },
+ "c19d4d": {
+  "files": [
+   "SKILL.md",
+   "references/traps.md",
+   "references/status.md"
+  ],
+  "scripts": [
+   "law show",
+   "law search",
+   "law check"
+  ]
+ },
+ "c7d14c": {
+  "files": [
+   "SKILL.md",
+   "references/status.md",
+   "references/law-act.md",
+   "references/law-rules.md",
+   "references/obligations.md",
+   "references/traps.md"
+  ],
+  "scripts": [
+   "law check"
+  ]
+ },
+ "c8d466": {
+  "files": [],
+  "scripts": []
+ },
+ "cfcc93": {
+  "files": [
+   "SKILL.md",
+   "references/build.md",
+   "references/law-rules.md",
+   "references/status.md"
+  ],
+  "scripts": []
+ },
+ "d12416": {
+  "files": [
+   "SKILL.md",
+   "references/traps.md",
+   "references/status.md",
+   "references/obligations.md"
+  ],
+  "scripts": []
+ },
+ "da32e5": {
+  "files": [
+   "SKILL.md",
+   "references/breach.md",
+   "references/status.md",
+   "references/traps.md"
+  ],
+  "scripts": [
+   "law show",
+   "clock breach",
+   "law search"
+  ]
+ },
+ "dd8aee": {
+  "files": [],
+  "scripts": []
+ },
+ "dfa19d": {
+  "files": [
+   "SKILL.md",
+   "references/traps.md",
+   "references/obligations.md",
+   "references/status.md"
+  ],
+  "scripts": [
+   "law show",
+   "law search"
+  ]
+ },
+ "e8220f": {
+  "files": [
+   "SKILL.md",
+   "references/traps.md"
+  ],
+  "scripts": [
+   "law search",
+   "law show",
+   "clock status"
+  ]
+ },
+ "e95faf": {
+  "files": [
+   "SKILL.md",
+   "references/traps.md",
+   "references/status.md",
+   "references/law-act.md"
+  ],
+  "scripts": [
+   "law check"
+  ]
+ },
+ "ecad57": {
+  "files": [
+   "SKILL.md",
+   "references/status.md",
+   "references/traps.md",
+   "references/law-act.md",
+   "references/law-rules.md"
+  ],
+  "scripts": [
+   "law show",
+   "law check"
+  ]
+ },
+ "f0dad7": {
+  "files": [
+   "SKILL.md",
+   "references/build.md",
+   "references/traps.md",
+   "references/status.md"
+  ],
+  "scripts": [
+   "law show"
+  ]
+ },
+ "f56377": {
+  "files": [
+   "SKILL.md",
+   "references/traps.md",
+   "references/status.md"
+  ],
+  "scripts": [
+   "law search",
+   "law show"
+  ]
+ },
+ "f98d98": {
+  "files": [
+   "SKILL.md",
+   "references/obligations.md",
+   "references/traps.md",
+   "references/status.md",
+   "references/law-act.md"
+  ],
+  "scripts": [
+   "law show",
+   "law search"
+  ]
+ },
+ "fa8d94": {
+  "files": [],
+  "scripts": []
+ },
+ "fb4271": {
+  "files": [],
+  "scripts": []
+ }
+}

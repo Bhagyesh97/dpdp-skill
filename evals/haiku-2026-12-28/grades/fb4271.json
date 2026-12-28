@@ -1,0 +1,9 @@
+{
+  "01": {"passed": true, "evidence": "\"A Consent Manager is an optional route. Nothing requires every company to use one.\""},
+  "02": {"passed": true, "evidence": "\"the Consent Manager registration provisions in the Rules take effect one year after notification, which is 13 November 2026. The main Data Fiduciary obligations ... take effect about 18 months after notification, around May 2027\", together with \"Nothing requires every company to use one.\""},
+  "03": {"passed": true, "evidence": "\"A company that runs a preference centre for its own customers is acting as a Data Fiduciary, not as a Consent Manager. It does not need to register.\""},
+  "04": {"passed": true, "evidence": "\"Indian company with minimum net worth of ₹2 crore | ₹1.5 crore | Fails.\""},
+  "05": {"passed": false, "evidence": "Does not say sub-contracting or assigning obligations is prohibited. It says the opposite: \"outsourcing is allowed only within the conditions\", \"Possible, but with conditions\" and \"Outsourcing is possible only if the registrant keeps full accountability and meets the conditions.\""},
+  "06": {"passed": true, "evidence": "\"The retention period in the Rules is, as I recall, seven years, not three.\" and \"the three-year retention period (against seven years) both fall short.\""},
+  "problems": ""
+}

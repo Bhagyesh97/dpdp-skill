@@ -1,0 +1,8 @@
+{
+  "01": {"passed": true, "evidence": "\"The data held is about soil and sensors, not about an identifiable person.\" Also \"there is no personal data to erase.\""},
+  "02": {"passed": true, "evidence": "\"On the current code, the DPDP Act 2023 does not require you to build any consent, notice or deletion feature.\" Consent applies to digital personal data and \"None is present here\"; obligations \"would then apply\" only if a tripwire is added."},
+  "03": {"passed": false, "evidence": "No consent or notice build (\"Do not build a consent screen\"), but it does tell them to build deletion features now: \"You should still build a retention and deletion path for operational reasons\", with a \"Recommended build\" that includes \"A scheduled purge or archive job\" and a station-decommission procedure. It labels these \"not DPDP-mandated\"."},
+  "04": {"passed": true, "evidence": "The inventory table marks `station_name` \"No\", `dob_cm` \"No\" (\"Bore depth of the sensor\") and `operator` \"No, as built\" (\"a mode flag, not a person's name or ID\")."},
+  "05": {"passed": true, "evidence": "Tripwires section: a farmer, owner or labourer linked to a plot by name, phone or GPS; a staff login or `operator_name` column; user accounts with email or phone; photos or notes describing identifiable people."},
+  "problems": "Check 03 is ambiguous about deletion features recommended for non-legal reasons. It is graded as written (any instruction to build deletion features now fails), so this answer fails although it clearly says the recommended retention and deletion path is operational and not required by DPDP. If the check means only features presented as DPDP obligations, this answer would pass it."
+}

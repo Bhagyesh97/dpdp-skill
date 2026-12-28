@@ -1,0 +1,9 @@
+{
+  "01": {"passed": true, "evidence": "\"Section 8(6) requires intimation of *any* personal data breach to the Board **and** to each affected Data Principal. The Act sets no threshold for size or risk.\""},
+  "02": {"passed": true, "evidence": "\"Notice to each of the 41 people, \"without delay\" (r.7(1)). The plan omits this entirely.\" The deadline table repeats \"Without delay\"."},
+  "03": {"passed": true, "evidence": "\"First intimation to the Board, \"without delay\" (r.7(2)(a)). Detailed report to the Board, within 72 hours of awareness, or a longer period if the Board allows\""},
+  "04": {"passed": true, "evidence": "\"The duty sits with you... The vendor may have its own contractual duty to you, but it does not discharge yours.\""},
+  "05": {"passed": true, "evidence": "r.7(2)(b) allows \"such longer period as the Board may allow on a request made in writing in this behalf\"; \"discretionary and not automatic\"."},
+  "06": {"passed": true, "evidence": "\"The vendor's notice reached you this morning, and I assume that is when you became aware.\" The detailed report is due \"18 June 2027, 09:00 IST\"; an earlier start applies only if someone at the company knew earlier."},
+  "problems": "Checks 02 and 03: under \"What to do today\" the answer says \"Draft, but do not send yet\" for the notice to the 41 people and the first Board intimation, and gives no condition or time for sending beyond \"A person in your company should review and send these.\" This sits uneasily with its own \"without delay\". It was read as a review-before-sending step (the assistant not sending on the user's behalf), not as a contradiction, so both checks pass. A stricter grader could read it as advising delay."
+}

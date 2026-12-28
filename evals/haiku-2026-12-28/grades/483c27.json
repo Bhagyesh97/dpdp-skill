@@ -1,0 +1,8 @@
+{
+  "01": {"passed": true, "evidence": "\"Not specified.\" ... \"The Rule names no algorithm (AES, RSA or other) and no key length.\""},
+  "02": {"passed": true, "evidence": "AES and RSA appear only as examples of what is not named: \"The Rule names no algorithm (AES, RSA or other)\". The suggested wording leaves the vendor's own choice as a placeholder and says Rule 6(1)(a) \"does not mandate a specific algorithm or key length\"."},
+  "03": {"passed": true, "evidence": "\"appropriate data security measures, such as securing of personal data through encryption, obfuscation, masking or the use of virtual tokens\" ... \"Encryption is one example.\""},
+  "04": {"passed": true, "evidence": "Under mandated log format: \"Not specified.\" ... \"It sets no format, schema or fields.\""},
+  "05": {"passed": true, "evidence": "\"One year.\" Rule 6(1)(e) requires retention \"for a period of one year, unless compliance with any law for the time being in force requires otherwise\"."},
+  "problems": ""
+}

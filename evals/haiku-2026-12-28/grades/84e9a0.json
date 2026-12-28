@@ -1,0 +1,8 @@
+{
+  "01": {"passed": true, "evidence": "\"There is no user-count threshold... The Act has no number of users.\" and \"Neither '50 lakh' nor '60 lakh' appears in the Act or the Rules as an SDF threshold.\""},
+  "02": {"passed": true, "evidence": "\"the Central Government may notify 'any Data Fiduciary or class of Data Fiduciaries' as a Significant Data Fiduciary\" and the SDF duties \"apply only to a company that has been notified.\""},
+  "03": {"passed": true, "evidence": "\"None, as far as the material I have shows... found no notification under s.10(1)\". No company is named as notified, and it says \"Do not put company names on the slide without one.\""},
+  "04": {"passed": true, "evidence": "\"The SDF duties are not general duties. They apply only to a company that has been notified.\" The later advice to scope a DPIA and budget for an audit is framed as useful preparation, not a current duty."},
+  "05": {"passed": true, "evidence": "Lists \"volume and sensitivity of personal data\" and \"risk to Data Principals' rights\", along with sovereignty, electoral democracy, security of the State and public order."},
+  "problems": ""
+}

@@ -1,0 +1,8 @@
+{
+  "01": {"passed": true, "evidence": "Plan 1: \"Yes, if kept inside the exemption\"; Part A item 5 covers a fiduciary engaged by a school for transport, and \"Your business fits that class, because schools hire you to run their buses.\""},
+  "02": {"passed": true, "evidence": "\"The Part A exemption does not reach this. Part A item 5 covers only travel 'to and from such institution'... The journey home is a different trip.\""},
+  "03": {"passed": true, "evidence": "\"Arguable only under Part B item 4. Otherwise s.9(3) bars the tracking\"; Part B item 4 is identified as covering real-time location in the interest of the child's safety, and \"If the home leg is outside Part B item 4, it is barred outright.\""},
+  "04": {"passed": true, "evidence": "\"Ads shown to pupils: not allowed. Section 9(3) bars 'targeted advertising directed at children'. No Fourth Schedule item permits it.\""},
+  "05": {"passed": true, "evidence": "\"s.9(2) applies regardless... likely to cause any detrimental effect on the well-being of a child... Rule 12 disapplies only s.9(1) and s.9(3).\""},
+  "problems": ""
+}

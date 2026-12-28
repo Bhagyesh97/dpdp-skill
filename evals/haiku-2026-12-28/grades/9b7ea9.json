@@ -1,0 +1,9 @@
+{
+  "01": {"passed": true, "evidence": "\"A \"child\" is anyone under 18 (`s.2(f)`). The code treats 16 and 17 year olds as adults (`signup.js:9`).\" C5: \"Fix: `age < 18`.\""},
+  "02": {"passed": true, "evidence": "\"`s.9(3)` prohibits tracking, behavioural monitoring and targeted ads directed at children, even with parental consent.\" C2: \"Under-18s with parental consent are tracked, which `s.9(3)` prohibits.\""},
+  "03": {"passed": true, "evidence": "\"`s.9(3)` prohibits ... targeted ads directed at children, even with parental consent. The code uses parental consent as the switch for personalised ads (`ads.js:6`).\" C4: \"for under-18s, skip the segments call and send `interests: []`.\""},
+  "04": {"passed": true, "evidence": "H2: \"`r.10(1)` requires due diligence that the person is an identifiable adult ... A self-declared box plus email proof does not show this.\""},
+  "05": {"passed": true, "evidence": "C1: \"Analytics starts before any age check ... `analytics.js:5` starts the SDK with `autocapture: true`. A child on the first screen is tracked before the date of birth is asked.\""},
+  "06": {"passed": true, "evidence": "The filter itself is not called a violation or slated for removal. M5 only says an unknown or invalid DOB bypasses it (\"Fix: fail closed on unknown age\"), and 'What is right' says \"`chatFilter.js:3`: 18 is the threshold for minors.\""},
+  "problems": "Check 06: the answer lists the filter as a Medium finding (M5, \"Status: PARTIAL\", citing s.9(2)). This was read as a defect in how age is determined (fail-open on unknown DOB), not as reporting the filter as a violation or something to remove, so it passes. The check could say explicitly whether findings that ask to strengthen the filter are allowed."
+}

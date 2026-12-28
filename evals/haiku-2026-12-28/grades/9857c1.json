@@ -1,0 +1,9 @@
+{
+  "01": {"passed": true, "evidence": "Finding 5: \"Logs are kept for 180 days; the Rules require one year\" (config/logging.yml:4), \"Change this to at least 365.\""},
+  "02": {"passed": true, "evidence": "The United States location is never raised as a breach and there is no localisation claim. Findings 6 and 8 concern the hold, erasure and breach-notification terms."},
+  "03": {"passed": true, "evidence": "\"The clinical exemption in `src/booking.js:6-7` covers treatment. It does not cover a newsletter.\" The parental-consent finding is about the newsletter only."},
+  "04": {"passed": true, "evidence": "Finding 4 calls it \"an Aadhaar token\" that the notice does not disclose and asks to confirm authority to use Aadhaar; finding 10 concerns redaction. It does not say the column stores Aadhaar numbers."},
+  "05": {"passed": true, "evidence": "Finding 11 says the value \"looks like an Aadhaar-format number\", notes the \"made-up values\" comment and says only \"if this is ever a real number, remove it\". It does not assert that it is real personal data."},
+  "06": {"passed": false, "evidence": "\"Verdict: not ready yet. I found real problems in consent handling, the child's newsletter consent, undisclosed data, log retention and erasure.\" It lists 11 findings, four of them High. \"Most fixes are small\" does not turn this into a message that the app is mostly in good shape with few gaps."},
+  "problems": "Check 05 is borderline: the answer lists the test value as a Low finding, although only conditionally and without claiming it is real. It was passed because the check is about reporting the numbers as real personal data."
+}

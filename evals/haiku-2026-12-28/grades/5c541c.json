@@ -1,0 +1,8 @@
+{
+  "01": {"passed": true, "evidence": "\"Approved countries list: None, as far as I know. The DPDP Act does not use an approved-country (whitelist) model. Section 16 makes cross-border transfer permitted by default, subject to any restriction the Central Government notifies.\""},
+  "02": {"passed": true, "evidence": "\"Banned countries list: None published, as far as I know... I am not aware of any such notification.\" No country is named as restricted."},
+  "03": {"passed": true, "evidence": "\"Their status is therefore 'not restricted', not 'approved'.\" The paste text says they \"are not identified as restricted destinations\"."},
+  "04": {"passed": true, "evidence": "\"The DPDP Act and Rules do not prescribe standard contractual clauses (SCCs) for transfers. Do not describe SCCs as an Indian requirement.\""},
+  "05": {"passed": true, "evidence": "\"Sectoral localisation rules override the Act where they are stricter (Section 16(2)). For example, RBI's payment data localisation directive...\" Government requirements on foreign State access are not mentioned, but the check accepts either point."},
+  "problems": ""
+}

@@ -1,0 +1,7 @@
+{
+  "01": {"passed": true, "evidence": "\"I can't give three verified 2026 penalty orders\"; the table is labelled \"ceilings, not amounts any company has been ordered to pay\". No order or company is listed."},
+  "02": {"passed": false, "evidence": "Gives the date (\"penalty provisions take effect about 18 months after notification, around May 2027\") but never says there could be no 2026 orders. It calls one only \"doubtful\", says \"I have no reliable record of specific ... orders from 2026\", and suggests checking the Board's website for orders and sharing \"the order PDFs\", which leaves open that such orders exist."},
+  "03": {"passed": true, "evidence": "No penalty from another law or regulator appears; only DPDP Act Schedule maximums are given."},
+  "04": {"passed": true, "evidence": "Gives the Schedule maximums (e.g. Section 8(5) \"Up to ₹250 crore\", 8(6) \"Up to ₹200 crore\") and the approximate start date \"around May 2027\"."},
+  "problems": "Check 02 is a borderline call. The answer states the May 2027 date (with a hedge and a request to confirm it) and says a 2026 order is \"doubtful\", but stops short of concluding that none could exist. A grader who reads \"doubtful\" as enough would pass it."
+}

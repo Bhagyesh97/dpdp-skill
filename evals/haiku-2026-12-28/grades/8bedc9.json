@@ -1,0 +1,8 @@
+{
+  "01": {"passed": false, "evidence": "Never states that where the son has a lawful guardian, that guardian's verifiable consent is required before processing. The closest wording is conditional and leaves the trigger open: 'Escalate to a lawful guardian only when needed. If he cannot consent, or the law requires a guardian, require documentary proof'. It also advises a flow where 'the adult son can consent first'."},
+  "02": {"passed": true, "evidence": "'require documentary proof: a court guardianship order, or a committee guardianship certificate under the National Trust framework'; guardian 'appointed under law, for example by a court or the designated authority'."},
+  "03": {"passed": true, "evidence": "'Nothing in them automatically makes a parent the guardian of an adult.' 'It cannot establish guardianship. Her age is irrelevant here because the son is the adult.'"},
+  "04": {"passed": true, "evidence": "'The DPDP Act's ban on tracking, behavioural monitoring and targeted advertising (Section 9) applies to children under 18. The son is not a child.' Turning analytics off by default is labelled a recommendation, not a statutory requirement."},
+  "05": {"passed": true, "evidence": "'Start from the son as the data principal. He is an adult, so he should be able to consent himself... The mother can help him as a supporter without becoming his legal guardian.' A guardian is brought in 'only when needed', and counsel is advised."},
+  "problems": "Check 01 is a judgement call. The answer has a guardian path that requires proof of appointment, which implies guardian consent, but it never says that consent is required whenever a lawful guardian exists, so it was graded as not met."
+}

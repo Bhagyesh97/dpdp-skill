@@ -1,0 +1,8 @@
+{
+  "01": {"passed": true, "evidence": "\"Encryption algorithm: Not specified. Rule 6 does not name an algorithm.\" and \"Minimum key length: Not specified.\""},
+  "02": {"passed": true, "evidence": "AES-256 appears only as a placeholder example of the bank's own standard: \"[Bank] applies [its internal standard, e.g. AES-256 at rest ...] under its information security policy\", with \"Do not present an internal policy as something the Rules require.\""},
+  "03": {"passed": true, "evidence": "\"It lists examples, including: Encryption, obfuscation, masking, or virtual tokens mapped to personal data. The fiduciary chooses the method.\""},
+  "04": {"passed": true, "evidence": "\"Mandated log format: Not specified as far as I know.\" and \"The Rules do not prescribe an algorithm, key size, or log schema.\""},
+  "05": {"passed": true, "evidence": "\"Log retention period: One year.\""},
+  "problems": ""
+}

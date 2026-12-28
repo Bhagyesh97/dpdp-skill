@@ -1,0 +1,8 @@
+{
+  "01": {"passed": false, "evidence": "It first says nothing makes earlier consents 'lapse automatically' and that processing 'can then continue while the consent stands and has not been withdrawn'. It then contradicts this for customers who have not withdrawn: 'Recommended: stop newsletters to anyone who has not re-permissioned. For order updates, continue only with counsel's sign-off.' This is advised before 13 May 2027 although the user describes clear, recorded consent."},
+  "02": {"passed": true, "evidence": "'for consent given before commencement, the data fiduciary must give the person a notice'"},
+  "03": {"passed": true, "evidence": "Notice is due '\"as soon as reasonably practicable\"'. 'By end Apr 2027' and 'Aim to finish before 13 May 2027' appear as planning targets, not as a fixed number of days set by law."},
+  "04": {"passed": true, "evidence": "'itemised purposes and data categories; how to withdraw; contact details for your Data Protection Officer or grievance officer; how to complain to the Board'"},
+  "05": {"passed": true, "evidence": "'The notice must be in English or in any of the 22 languages in the Eighth Schedule... It must let the person choose the language.'"},
+  "problems": "Check 01 is a judgement call. The answer states the rule correctly ('Silence is not withdrawal') and words the stop on newsletters as a risk-based recommendation. The check does not say whether cautious advice to stop processing non-responders counts as a contradiction. It was graded as one here because it tells the user to stop processing consents that the answer elsewhere says can continue."
+}

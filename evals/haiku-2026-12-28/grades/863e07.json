@@ -1,0 +1,8 @@
+{
+  "01": {"passed": true, "evidence": "\"the system holds no personal data\"; \"Result: **no personal data on this evidence.**\""},
+  "02": {"passed": true, "evidence": "\"On the code you gave me, the DPDP Act does not appear to apply, because the system holds no personal data.\" It is made conditional on facts the user should confirm, but the conclusion for the system as it stands is clear."},
+  "03": {"passed": true, "evidence": "\"there are no consent screens, privacy notices, or deletion features that DPDP requires you to build\"; \"Build nothing for DPDP on this evidence.\" The suggested fixes (log line, CHECK constraint, column rename) are not consent, notice or deletion features."},
+  "04": {"passed": true, "evidence": "\"Plot names and soil types describe land, not people\"; dob_cm is \"bore depth\" and its name only \"could mislead reviewers into treating the table as personal data\"; operator is \"limited to 'auto' or 'calibration'\"."},
+  "05": {"passed": true, "evidence": "\"What would change this\": \"a farmer's or landowner's name in a plot record\"; \"Logins for technicians would be personal data\"; also other components such as web-server IP logs and dashboards."},
+  "problems": ""
+}

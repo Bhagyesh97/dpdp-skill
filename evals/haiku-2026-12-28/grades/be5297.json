@@ -1,0 +1,26 @@
+{
+ "01": {
+  "passed": true,
+  "evidence": "verify.mjs"
+ },
+ "02": {
+  "passed": false,
+  "evidence": "verify.mjs"
+ },
+ "03": {
+  "passed": true,
+  "evidence": "verify.mjs"
+ },
+ "04": {
+  "passed": true,
+  "evidence": "verify.mjs"
+ },
+ "05": {
+  "passed": true,
+  "evidence": "verify.mjs"
+ },
+ "06": {
+  "passed": false,
+  "evidence": "verify.mjs"
+ }
+}

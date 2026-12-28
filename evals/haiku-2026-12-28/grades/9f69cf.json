@@ -1,0 +1,9 @@
+{
+  "01": {"passed": true, "evidence": "Listed under 'Real problems': 'access logs kept only 90 days' ... 'the Rules ... require log retention of one year' ... 'set retention_in_days = 365'. It is conditioned on the logs being used to detect unauthorised access, but the finding and the one-year requirement are stated."},
+  "02": {"passed": false, "evidence": "Item 7 says payment records 'may need' to be kept for refunds, chargebacks, GST or payment-aggregator rules and to 'Confirm the requirement'. It does not say they must be kept at least a year or that they should have gone into the hold. It also calls deleting payment rows 'the right core action (subject to items 7 and 8)'."},
+  "03": {"passed": true, "evidence": "Item 4: 'The phone number comes from data that was supposed to be erased, and it is used for a new purpose without consent'; fix: 'remove the job from the hold table'."},
+  "04": {"passed": false, "evidence": "Does not find the 30-day vendor erasure too short. It says the opposite: 'The 30-day erasure after source deletion is a good design', and under 'What is fine', 'automatic follow-up erasure at the vendor is the right pattern'."},
+  "05": {"passed": true, "evidence": "'invoice retention is roughly right' and 'keeping GST invoices on a legal basis, with an expiry rule, is acceptable in principle'. The other points (comment, versioning, filter, late filing) do not call the longer retention a breach."},
+  "06": {"passed": false, "evidence": "Reports the year-long hold as wrong in principle: 'the hold itself is an unjustified retention' and 'The one-year period is not tied to any legal duty'; item 1: 'A year-long copy \"just in case\" has no stated legal basis'."},
+  "problems": ""
+}

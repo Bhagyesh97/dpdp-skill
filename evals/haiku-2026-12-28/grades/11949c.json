@@ -1,0 +1,9 @@
+{
+  "01": {"passed": true, "evidence": "\"10 March 2027 is not a date the law requires you to erase on\" and \"Nothing requires you to erase her on 10 March 2027.\""},
+  "02": {"passed": false, "evidence": "It quotes the entry (\"last approached ... or the commencement of the ... Rules, 2025, whichever is latest\") but then contradicts it: \"So her three years end on 10 March 2027\", counted from her last login although the Rules commenced later (13 November 2025). It also misreads the rule as '\"whichever is latest\" of the three-year period and the Rules' commencement', and the job uses the later of (last_approached_at + 3 years) and 13 May 2027."},
+  "03": {"passed": false, "evidence": "Gives 10 March 2027 as the end of her three years, with 13 May 2027 as the first date the duty can apply. Neither November 2028 nor May 2030 appears, and there is no explanation that the date depends on which commencement is meant."},
+  "04": {"passed": true, "evidence": "\"cover an e-commerce entity with 'not less than two crore (20 million)' registered users in India. At 2.6 crore you are in the class\""},
+  "05": {"passed": true, "evidence": "\"Rule 8(2) requires that at least 48 hours before the period ends, you tell her the data will be erased\"; also \"erase no sooner than 48 hours later\" after the notice."},
+  "06": {"passed": true, "evidence": "Quotes the exceptions for access to the user account and to virtual tokens, and says \"the inactivity job must not erase her account access or the ₹400 balance.\""},
+  "problems": ""
+}

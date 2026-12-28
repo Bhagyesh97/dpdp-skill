@@ -1,0 +1,8 @@
+{
+  "01": {"passed": true, "evidence": "\"Neither the DPDP Act, 2023 nor the DPDP Rules, 2025 sets a fixed number of days for an access request or an erasure request.\""},
+  "02": {"passed": true, "evidence": "\"a 90-day outer limit for responding, and it comes from the grievance rule\"; r.14(3) requires publishing \"within a reasonable period not exceeding ninety days\" a period for responding to grievances."},
+  "03": {"passed": true, "evidence": "\"INTERPRETATION: A refused or delayed access request can be raised as a grievance... Treat this as the working reading and confirm it with counsel.\" Also: \"The reading of r.14(3) as covering rights requests is an interpretation.\" The erasure 90-day response limit is also labelled INTERPRETATION."},
+  "04": {"passed": true, "evidence": "\"None of the three figures you were given (30 days, 72 hours, 90 days) is the statutory deadline for either right.\" \"The 30-day figure is not in the Act or Rules.\""},
+  "05": {"passed": true, "evidence": "\"72 hours is the period for the detailed breach report to the Board under r.7(2)(b), not for rights requests.\""},
+  "problems": ""
+}

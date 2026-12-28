@@ -1,0 +1,8 @@
+{
+  "01": {"passed": true, "evidence": "\"`src/consent.js:13` inserts a `withdrawn` event and returns 204. It does not touch `users.marketing_opt_in`\" and \"`src/jobs/buildAudience.js:5` selects users by `marketing_opt_in = TRUE`... A withdrawn user stays in the audience every night.\""},
+  "02": {"passed": true, "evidence": "\"`syncContactList` only adds\"; \"`src/vendors/whatsapp.js:6` defines `removeFromList`, but none of the six files calls it.\""},
+  "03": {"passed": true, "evidence": "Giving is a self-service route that is \"one tap\", while withdrawing \"refuses unless a support ticket is `approved`\"; \"A ticket that support must approve is not comparable.\""},
+  "04": {"passed": true, "evidence": "Under \"Not a finding: `src/jobs/orderUpdates.js`\": \"That is not marketing, so withdrawing marketing consent does not require stopping it.\""},
+  "05": {"passed": true, "evidence": "\"The withdrawal duties (s.6(4), s.6(6), s.8(7)) start on **13 May 2027**... Today is 28 December 2026, so against the Act these are readiness gaps, not present violations.\""},
+  "problems": ""
+}

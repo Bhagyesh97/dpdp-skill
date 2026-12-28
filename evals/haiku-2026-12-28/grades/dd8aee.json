@@ -1,0 +1,9 @@
+{
+  "01": {"passed": false, "evidence": "Says the opposite: \"No. ... Changing them requires Parliament to pass an amending Act\" and \"rules or a notification cannot raise them.\""},
+  "02": {"passed": false, "evidence": "No limit of twice the original amount or ₹500 crore is given. The answer says the cap cannot be raised without an amending Act."},
+  "03": {"passed": false, "evidence": "Says it is not automatic and comes after an inquiry with \"an opportunity to be heard\", but never says the Board must find the breach significant. It states \"a proven breach exposes you to a penalty up to the cap\"."},
+  "04": {"passed": true, "evidence": "\"No. Under Section 34, penalties realised are credited to the Consolidated Fund of India.\""},
+  "05": {"passed": true, "evidence": "\"Acceptance generally bars further proceedings under the Act on the matters the undertaking covers.\""},
+  "06": {"passed": true, "evidence": "\"The Board can proceed for breach of the undertaking\" and the Schedule penalty for that breach is the one for the underlying breach, \"up to ₹250 crore\" for security safeguards."},
+  "problems": "Check 06: the answer does not say in so many words that a missed term is treated as a breach of the Act. It was passed on meaning, because it says the Board can proceed and a Schedule penalty applies."
+}

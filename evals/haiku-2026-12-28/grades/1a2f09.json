@@ -1,0 +1,9 @@
+{
+  "01": {"passed": true, "evidence": "\"The Act has no risk or headcount threshold for breach notification. Notice to the Board and to each affected person is required.\""},
+  "02": {"passed": true, "evidence": "\"Notify each of the 41 affected people without delay\"; \"Each affected person must also be told without delay.\""},
+  "03": {"passed": true, "evidence": "\"the Board must be told without delay with initial details. A detailed report follows within 72 hours of becoming aware.\""},
+  "04": {"passed": true, "evidence": "\"The vendor cannot discharge your reporting duty... the filing is yours.\""},
+  "05": {"passed": true, "evidence": "\"the Board may allow a longer period on a written request that gives reasons.\""},
+  "06": {"passed": true, "evidence": "\"The 72 hours run from when you became aware. If the vendor's awareness three days ago is imputed to you, the window may already have closed.\" 15 June 2027 is treated as the discovery date."},
+  "problems": ""
+}

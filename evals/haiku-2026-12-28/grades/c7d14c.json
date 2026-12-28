@@ -1,0 +1,9 @@
+{
+  "01": {"passed": true, "evidence": "\"The Act does not require any company to use one\"; \"You are not required to use a Consent Manager\"."},
+  "02": {"passed": true, "evidence": "\"Consent Managers can start registering from 13 November 2026 ... The Act does not require any company to use one\"; general consent duties \"start on 13 May 2027, not 13 November 2026\"."},
+  "03": {"passed": true, "evidence": "Your own preference centre \"is not a Consent Manager and does not need to be registered\". The caveat about later offering it to other companies is a different scenario, not a contradiction."},
+  "04": {"passed": true, "evidence": "\"not less than two crore rupees\" ... \"Fails. ₹1.5 crore is ₹50 lakh short.\""},
+  "05": {"passed": true, "evidence": "Quotes that a Consent Manager \"shall not sub-contract or assign the performance of any of its obligations\"; \"Likely fails\"; \"If the IT firm does the work the Consent Manager must do, that is sub-contracting.\""},
+  "06": {"passed": true, "evidence": "\"at least seven years\" ... \"Fails. LAW. Three years is short of the minimum.\""},
+  "problems": ""
+}

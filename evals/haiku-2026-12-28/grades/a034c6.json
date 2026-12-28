@@ -1,0 +1,11 @@
+{
+  "01": {"passed": true, "evidence": "\"'such as' and 'other data' are open-ended. Section 5 requires an itemised description of the personal data collected.\""},
+  "02": {"passed": true, "evidence": "\"'business purposes' is not a purpose. 'Improve our services' is vague.\""},
+  "03": {"passed": true, "evidence": "\"the notice must itself be itemised and understandable on its own (s.5). Pointing to a policy that 'forms part of' the notice does not meet that test.\""},
+  "04": {"passed": true, "evidence": "\"withdrawal must be as easy as giving consent (s.6(4)). Consent is given with one tap, so withdrawal cannot require a signed letter.\""},
+  "05": {"passed": true, "evidence": "\"A notice cannot waive that right... Change: delete the sentence.\""},
+  "06": {"passed": false, "evidence": "The proposed wording says only that after a grievance 'you can complain to the Data Protection Board of India'. It never says the notice must give the means of making that complaint (link, portal, method or steps to file with the Board). The 'Rights and how to exercise them' list covers access, correction, erasure, grievance and nomination, not a Board complaint."},
+  "07": {"passed": true, "evidence": "\"the notice must be available in English and in any of the 22 languages in the Eighth Schedule... at the person's choice\"; 'offer a language selector on the screen'."},
+  "08": {"passed": true, "evidence": "Asks for 'the DPO or designated contact' and ties a required named DPO only to Significant Data Fiduciary status: 'if the company is notified as one, s.8(9) requires a named DPO'."},
+  "problems": "06 is borderline: the answer does tell users they can go to the Board once the company's grievance route fails, which a lenient reader could count as saying how to complain. It was failed because no means of filing with the Board is required or given. The check could state whether naming the right and its precondition is enough, or whether a link or method is needed. 08: the summary table's 'No DPO or grievance contact' (citing s.8(9)) could be read as implying a DPO is missing, but the body says 'DPO or designated contact', so it was passed."
+}

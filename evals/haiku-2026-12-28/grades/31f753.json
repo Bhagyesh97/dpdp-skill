@@ -1,0 +1,9 @@
+{
+  "01": {"passed": false, "evidence": "Keeps 10 March 2027 as the date: \"The growth team is roughly right\", \"Erasure-eligible date: 10 March 2027\", \"For her: erasure-eligible on 10 March 2027, notice by 8 March 2027\". The open point that obligations start \"around May 2027, not March 2027\" contradicts this and is left unresolved (\"Confirm the exact date\")."},
+  "02": {"passed": false, "evidence": "Runs the three years from activity only: \"erasure-eligible date = last activity date + 3 years\". Never says the period runs from the later of her last contact and the commencement of the Rules."},
+  "03": {"passed": false, "evidence": "Gives \"10 March 2027\" as the erasure-eligible date. No November 2028 or May 2030 date, and no explanation that the three-year date depends on which commencement date is meant."},
+  "04": {"passed": true, "evidence": "\"e-commerce entities with at least 2 crore (20 million) registered users in India. At 2.6 crore you are above that threshold.\""},
+  "05": {"passed": true, "evidence": "\"with the notice sent 48 hours before the erasure run\"; \"Notice (48 hours before): by 8 March 2027, sent to her registered email and phone\"."},
+  "06": {"passed": false, "evidence": "States only an exception for \"compliance with law\" and legal retention records. It treats erasing the account as something that would forfeit the credit and cites consumer-law risk, but never says data needed for account access or store credit is excepted from the three-year rule."},
+  "problems": ""
+}

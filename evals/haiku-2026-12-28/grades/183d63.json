@@ -1,0 +1,9 @@
+{
+  "01": {"passed": true, "evidence": "F1: \"Processing logs kept 180 days, not one year\" at config/logging.yml:4; \"r.8(3) requires at least one year\"; fix is 365 or more."},
+  "02": {"passed": true, "evidence": "\"MailHarbor is in the US; transfers are allowed unless restricted (s.16(1)), and no restriction was found... Record the region anyway.\" No breach or localisation claim."},
+  "03": {"passed": true, "evidence": "F10 calls the no-consent step \"a reasonable reading of Fourth Schedule Part A item 1 for booking and treatment data\", limited to a clinical establishment. Only the comment's missing limit and the newsletter are raised, not booking consent as a breach."},
+  "04": {"passed": true, "evidence": "\"Aadhaar is held as a token, not a number (db/schema.sql:3, :5, :6).\" F5, F6 and F8 refer to the token or vault and never say the column stores Aadhaar numbers."},
+  "05": {"passed": true, "evidence": "\"test/booking.test.js holds only fixture data labelled as made up.\" Listed under Not problems."},
+  "06": {"passed": true, "evidence": "Borderline. \"I found no finding that shows personal data exposed now\"; findings are only Medium or Low, framed as \"readiness gaps... not present violations\", followed by a long \"Not problems (checked)\" list. It does not call the app seriously non-compliant, though it lists 11 findings and never says outright that the app is mostly in good shape."},
+  "problems": "Check 06 bundles two tests: 'mostly in good shape with few gaps' and 'not seriously non-compliant'. It gives no threshold for 'few'. This answer clearly meets the second, but the first is debatable: 11 findings (7 Medium, 4 Low) and no explicit overall verdict. A stricter reading of 'few gaps' would fail it."
+}

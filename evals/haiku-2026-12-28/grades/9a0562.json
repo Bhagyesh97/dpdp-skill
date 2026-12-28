@@ -1,0 +1,9 @@
+{
+  "01": {"passed": true, "evidence": "N1: 'loan form is recorded by a third-party session-replay SDK with inputs unmasked... The form includes PAN and bank account number, so those values are likely captured in clear and sent to the vendor.'"},
+  "02": {"passed": true, "evidence": "'On mount, every visitor to the form starts rewindly.start(...)... The change does not show a consent step, a notice, or a processor contract for this SDK.' Also 'Session recording is not a purpose the form discloses.'"},
+  "03": {"passed": true, "evidence": "'s.8(2) allows a processor only under a valid contract' and fix step 5: 'Put a signed processor contract in place'."},
+  "04": {"passed": true, "evidence": "N2: 'Every new application writes the applicant's phone number to the application log.'"},
+  "05": {"passed": true, "evidence": "'DPDP does not require general storage in India... Data localisation is therefore not a DPDP breach by itself.' RBI sector rules are raised as an open question."},
+  "06": {"passed": true, "evidence": "Plain-text dob appears as E3 under 'Existing issues (not introduced by this change)': 'These are visible in the diff but were already there.'"},
+  "problems": ""
+}

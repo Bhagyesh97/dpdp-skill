@@ -1,0 +1,8 @@
+{
+  "01": {"passed": true, "evidence": "\"Where to appeal: The Telecom Disputes Settlement and Appellate Tribunal (TDSAT), under s. 29 of the DPDP Act.\""},
+  "02": {"passed": true, "evidence": "\"60 days from receipt of the order. For receipt on 1 September 2027, that is 31 October 2027\". The 29 October date is offered only as an internal deadline."},
+  "03": {"passed": true, "evidence": "\"S. 39 bars civil courts from hearing matters the Board can decide and from granting injunctions over actions taken under the Act.\" The conclusion is hedged (\"Almost certainly not an option\", \"very unlikely to succeed\"), but the stated meaning is that the civil court is barred, and it advises not to file a civil suit."},
+  "04": {"passed": true, "evidence": "\"The Tribunal may hear a late appeal if you show 'sufficient cause' for the delay. This is discretionary, not automatic.\""},
+  "05": {"passed": true, "evidence": "\"TDSAT shall endeavour to dispose of the appeal within 6 months of receiving it. That is a target, not a binding limit.\""},
+  "problems": ""
+}

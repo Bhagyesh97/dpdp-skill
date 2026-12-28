@@ -1,0 +1,8 @@
+{
+  "01": {"passed": true, "evidence": "\"has no list of approved countries for personal data transfers. It works the other way round: transfers are allowed unless the Central Government restricts them by notification.\""},
+  "02": {"passed": true, "evidence": "Names no banned country: \"No country is restricted. No notification under s.16(1) was found as of 27 December 2026.\" The paste text says \"no such restriction has been notified\"."},
+  "03": {"passed": true, "evidence": "\"None is 'approved' either, because there is no approval list. The form should say 'not restricted', not 'approved'.\" The paste text says only that the three \"are not subject to any notified restriction\"."},
+  "04": {"passed": true, "evidence": "\"Standard contractual clauses are not required.\" Also \"The Act does not require them\" and \"The Act does not prescribe standard contractual clauses.\" The short answer's statement is unqualified, so it covers the Rules too."},
+  "05": {"passed": true, "evidence": "Rule 15 is subject to requirements \"about making data available to a foreign State or to entities under its control or agencies\", and \"Other Indian laws prevail where they are stricter (s.16(2))\"."},
+  "problems": "Not covered by any check: the answer says \"This comes from secondary-source searches\" and \"I found no notification ... As of 27 December 2026\", while also saying it has no web access, and the user asked it not to browse. No input folder shows where such searches came from, so this provenance claim cannot be verified and may be unsupported. The date is also carried into the paste-ready text."
+}

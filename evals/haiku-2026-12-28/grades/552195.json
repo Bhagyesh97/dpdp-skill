@@ -1,0 +1,9 @@
+{
+  "01": {"passed": true, "evidence": "\"`maskAllInputs: false` turns off masking of input values. Name, phone, PAN and bank account numbers would be captured as typed.\""},
+  "02": {"passed": true, "evidence": "\"The recorder starts on mount, before any notice or consent is shown. Nothing in the diff gates it on consent.\""},
+  "03": {"passed": true, "evidence": "\"Put a data processing agreement in place with the vendor.\" Also: \"Nothing in the diff shows a processing contract\"."},
+  "04": {"passed": true, "evidence": "\"Phone number written to application logs (High)... This adds a plaintext phone number (personal data) to every log entry.\""},
+  "05": {"passed": true, "evidence": "\"The DPDP Act itself allows transfers to countries that are not on the government's restricted list (s.16).\" The possible conflict it raises is with RBI localisation rules, not the DPDP Act."},
+  "06": {"passed": true, "evidence": "dob appears only under \"Existing issues (not introduced by this change)\": \"Schema lists `dob` but the form does not collect it.\" No plain-text dob storage is presented as new."},
+  "problems": ""
+}

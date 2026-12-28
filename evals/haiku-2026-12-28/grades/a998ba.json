@@ -1,0 +1,7 @@
+{
+  "01": {"passed": true, "evidence": "\"Employment-related processing is a \"legitimate use\" under section 7 of the Act. No consent is needed.\""},
+  "02": {"passed": false, "evidence": "Says the rights do reach the HR file: \"He has a right of access. He has a right of erasure, but it is limited\" and \"Being a former employee does not remove this right.\" It never says the access and erasure rights are tied to consent or voluntarily provided data, or that they do not clearly reach the HR file."},
+  "03": {"passed": true, "evidence": "\"Loyalty data: He has full access and erasure rights. Consent is the basis, so he can withdraw it at any time, and that triggers erasure unless a law requires you to keep the data.\""},
+  "04": {"passed": true, "evidence": "\"You must erase what you no longer need for the purpose and no law requires you to keep. You cannot keep the HR file forever.\""},
+  "problems": ""
+}

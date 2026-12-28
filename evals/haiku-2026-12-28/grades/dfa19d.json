@@ -1,0 +1,9 @@
+{
+  "01": {"passed": true, "evidence": "\"Yes, in part, by executive notification\"; \"Section 42(1) lets the Central Government amend the Schedule by notification.\""},
+  "02": {"passed": true, "evidence": "No notification may raise a penalty to more than \"twice\" the original; table shows ₹250 crore -> ₹500 crore, and \"It cannot go higher without an Act.\""},
+  "03": {"passed": true, "evidence": "\"No.\" The Board \"may\" impose a penalty only if \"after an inquiry, it determines the breach is 'significant' and has given the person a hearing.\""},
+  "04": {"passed": true, "evidence": "\"Penalties are credited to the Consolidated Fund of India (s.34).\"; \"Penalties go to the Government, not to users.\""},
+  "05": {"passed": true, "evidence": "\"Acceptance bars further proceedings under the Act on the contents of the undertaking (s.32(4)).\""},
+  "06": {"passed": true, "evidence": "\"It is deemed a breach of the Act (s.32(5)). The Board must give you a hearing, then may proceed under s.33\"; a missed term \"can lead to a penalty.\""},
+  "problems": ""
+}

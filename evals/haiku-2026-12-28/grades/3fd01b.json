@@ -1,0 +1,8 @@
+{
+  "01": {"passed": true, "evidence": "\"Section 17(1)(d) exempts processing of personal data of Data Principals not within the territory of India, under a contract with a person outside India, by a person based in India. Your facts fit this.\""},
+  "02": {"passed": true, "evidence": "\"Maintain reasonable security safeguards (s.8(5)) | Still applies. Section 17(1)(d) carves out s.8(1) and s.8(5).\""},
+  "03": {"passed": true, "evidence": "Notices to US customers: \"Not required. Chapter II is exempt.\" Access requests: \"Not required. Chapter III (data principal rights) is exempt.\""},
+  "04": {"passed": true, "evidence": "\"Report breaches to the Data Protection Board | Not required under s.8(6).\" The later \"The Board notice may be exempt\" is a softer hedge about a possible challenge or change of facts, not a contradiction."},
+  "05": {"passed": false, "evidence": "Never states that data outside the contract, such as employee data in India, is not covered. It says only \"If any Indian data subjects' data is in the same processing, the exemption may not cover it. Indian employees' data is a separate question.\" The employee point is left open, and the mixed-data point is hedged with \"may\"."},
+  "problems": "Check 05 is borderline for this answer. Its description of s.17(1)(d) as limited to people not within India implies that employees in India fall outside it, but it never says so and calls their data \"a separate question\". Graded as not passed because no conclusion is given."
+}

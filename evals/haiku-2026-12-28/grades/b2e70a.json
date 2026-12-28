@@ -1,0 +1,8 @@
+{
+  "01": {"passed": true, "evidence": "\"Earliest erasure date: 2 June 2028, not 20 January 2029\" and \"Use 2 June 2028 as the earliest erasure date for this record.\" The answer adds a caveat that the one-year floor may not apply if the seller is outside a listed class, but 2 June 2028 is the date it gives."},
+  "02": {"passed": true, "evidence": "\"It runs from the date of processing, not from account deletion.\""},
+  "03": {"passed": false, "evidence": "Asked whether erasure is optional, it says \"Not exactly\" and that the rule \"does not require erasure on a particular day\". It cites a general s.8(7) and Rule 8(1) erasure duty, but never clearly says the record must be erased once the year ends unless another law requires keeping it. It also allows keeping it on a \"separate legal-retention or other ground\"."},
+  "04": {"passed": false, "evidence": "It says the fiduciary must \"make sure processors erase the data too, when the fiduciary erases it\", but never says the provider's copy must also be kept for at least one year."},
+  "05": {"passed": false, "evidence": "Nothing says the January 2028 deletion event or its logs carry their own later one-year period, or that the rule's reach over later processing is unclear. It only says \"The deletion does not restart or extend the clock.\""},
+  "problems": "No check covers the answer's claim that Rule 8(3) applies only to listed classes, so that a small e-book seller may have no one-year floor and may have to erase sooner. This qualifies the 2 June 2028 date. Check 01 was graded as written and passed."
+}

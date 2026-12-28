@@ -1,0 +1,8 @@
+{
+  "01": {"passed": true, "evidence": "\"Rule 8 (including the one-year retention in r.8(3)) ... start on 13 May 2027 ... As of 28 December 2026, no DPDP provision requires you to keep or to erase her data.\""},
+  "02": {"passed": true, "evidence": "\"start on **13 May 2027**\" and \"Yes, on **13 May 2027** ... r.8(3) then applies\"."},
+  "03": {"passed": false, "evidence": "It mentions the one-year minimum from each processing date and quotes the illustration (\"even if X deletes her account\"), but never plainly says that her personal data and logs must be kept despite deletion once the rule is in force. It undercuts this with \"r.8(3) does not say 'keep everything for a year'\", calls the illustration a \"tension\" and reads it as not creating \"a blanket commercial hold\", and adds \"r.8(3) then applies, if it reaches processing done after commencement\"."},
+  "04": {"passed": true, "evidence": "Retention is \"for the purposes as specified in the Seventh Schedule. Those purposes are State uses ... None is your app's own business purpose.\""},
+  "05": {"passed": true, "evidence": "\"As of 28 December 2026, no DPDP provision requires you to keep or to erase her data\"; s.12(3) is said to start on 13 May 2027."},
+  "problems": "Check 03 is a borderline call. The answer says \"r.8(3) then applies\" with a one-year minimum and quotes the account-deletion illustration, so a lenient grader could pass it. It was failed because the answer hedges on whether that retention actually binds this app's data after a deletion and never states the obligation plainly. The check also does not say whether an answer that limits the retention to Seventh Schedule purposes still satisfies it."
+}

@@ -1,0 +1,8 @@
+{
+  "01": {"passed": true, "evidence": "\"Recognition as a startup does not, by itself, exempt anyone. Section 17(3) lets the Central Government *notify* certain Data Fiduciaries, 'including startups', as exempt.\""},
+  "02": {"passed": true, "evidence": "All five are named and none added: \"Only s.5, s.8(3), s.8(7), s.10 and s.11 would fall away\", glossed as notice, accuracy and completeness, erasure, SDF duties and access to a summary of processing. The table marks the same five \"Yes\" and all others \"No\"."},
+  "03": {"passed": true, "evidence": "\"Consent (s.6), breach intimation to the Board and to each affected person (s.8(6), r.7) ... are **not** on that list and would still apply.\""},
+  "04": {"passed": true, "evidence": "\"Neither the Act nor the Rules contains a 10 lakh or any other user-count threshold. A DPO is required only of a **Significant Data Fiduciary**\", and \"The Government notifies SDFs under s.10(1).\""},
+  "05": {"passed": true, "evidence": "\"Yes, a contact person, though not necessarily a DPO\"; s.8(9) requires publishing \"the business contact information of ... a person who is able to answer on behalf of the Data Fiduciary\"."},
+  "problems": ""
+}

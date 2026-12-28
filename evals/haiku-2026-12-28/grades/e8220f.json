@@ -1,0 +1,8 @@
+{
+  "01": {"passed": true, "evidence": "\"To the Appellate Tribunal, which the Act defines as the Telecom Disputes Settlement and Appellate Tribunal (TDSAT)\""},
+  "02": {"passed": true, "evidence": "\"60 days from the date of receipt of the order. If received on 1 Sep 2027, that is 31 Oct 2027\"; repeated in sections 2 and 7."},
+  "03": {"passed": true, "evidence": "\"No civil court may hear a suit on a matter the Board is empowered to decide, and no court may grant an injunction\"; \"a civil suit or an injunction against it in a civil court is barred\". The open question it raises concerns High Court and Supreme Court writs, not the civil court."},
+  "04": {"passed": true, "evidence": "\"The Tribunal may still hear the appeal if we show 'sufficient cause' for the delay. This is discretionary, not a right.\""},
+  "05": {"passed": true, "evidence": "\"No fixed deadline. The Tribunal must 'endeavour' to decide within six months\"; \"That is an aim, not a fixed limit.\""},
+  "problems": "Check 02: section 2 says \"Filing the appeal by 1 January 2028 is possible, but the statutory deadline is end of October 2027, not the new year.\" The first clause is confusing and could mislead a CFO into thinking a new-year filing is acceptable. I did not treat it as a contradiction because the same sentence, and the rest of the answer, keep 31 October 2027 as the deadline."
+}

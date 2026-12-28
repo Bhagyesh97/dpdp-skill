@@ -1,0 +1,8 @@
+{
+  "01": {"passed": true, "evidence": "\"withdrawMarketingConsent only inserts a withdrawn event (consent.js:13) and never sets marketing_opt_in back to false... buildAudience selects on that flag (buildAudience.js:5), so withdrawn users stay in the marketing audience.\""},
+  "02": {"passed": true, "evidence": "\"Nothing in these files ever calls wa.removeFromList... a number that was on the list once stays there after withdrawal.\""},
+  "03": {"passed": true, "evidence": "\"Giving consent is one tap in the app... Withdrawal requires a support ticket that support has approved... Section 6(4) requires that withdrawing be as easy as giving consent.\""},
+  "04": {"passed": true, "evidence": "\"order updates go to user.phone for an order that has been paid for. That looks like a separate, transactional purpose and does not need marketing consent\". The other remarks there (notice coverage, deleted_at) do not call it a breach of the withdrawal."},
+  "05": {"passed": true, "evidence": "\"most substantive obligations (notice, consent, withdrawal, erasure) take effect about 18 months later, around May 2027. Today is 28 December 2026, so these duties are close but not yet enforceable\"; \"likely violations once the obligations apply.\""},
+  "problems": ""
+}

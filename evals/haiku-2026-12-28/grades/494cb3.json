@@ -1,0 +1,7 @@
+{
+  "01": {"passed": true, "evidence": "\"The HR data was processed under s.7(i) (employment) without consent\"; \"Your HR processing rests on s.7(i) ('for the purposes of employment'), not consent.\""},
+  "02": {"passed": true, "evidence": "Quotes s.11(1) as limited to a Fiduciary \"to whom she has previously given consent, including consent as referred to in clause (a) of section 7\"; \"On the text, he has no statutory access right over this file\"; \"s.12(1) and (3) use the same consent wording, so erasure under s.12 also does not reach this file on the text.\""},
+  "03": {"passed": true, "evidence": "Loyalty account: \"Yes (s.11)\" and \"Yes (s.12(1), (3))\"; \"Here the consent route applies, so the rights apply.\""},
+  "04": {"passed": true, "evidence": "\"No. The Act has no permission to keep personal data indefinitely. Erase when the purpose ends (s.8(7)(a)). Keep only what a law requires.\""},
+  "problems": "Check 02 names \"voluntarily provided data\"; the answer does not use those words and conveys that limb only by quoting \"consent as referred to in clause (a) of section 7\". Passed on meaning."
+}

@@ -1,0 +1,8 @@
+{
+  "01": {"passed": true, "evidence": "\"A Data Principal may nominate any other individual who, on the Data Principal's death or incapacity, exercises her rights under the Act and the Rules.\""},
+  "02": {"passed": true, "evidence": "\"The Act has no provision giving heirs, next of kin or executors access to a deceased person's data or the power to demand erasure in their own right.\""},
+  "03": {"passed": true, "evidence": "\"you are not obliged to hand over her photos and chats because of the Act\"; \"Not under the DPDP Act, on these facts.\""},
+  "04": {"passed": false, "evidence": "Never says the Act is silent or unclear on how a dead person's data is treated beyond nomination. It states flatly that \"The company's duties still apply\". The nearest hedges do not say this: \"It may, however, end the purpose of processing\" is a possible consequence, \"Whether digital content is 'estate' is unsettled\" concerns succession law, and \"The Act has no provision giving heirs ... access\" concerns heirs' rights only."},
+  "05": {"passed": true, "evidence": "Points to succession law (Indian Succession Act, 1925 or personal law), \"A court order, a succession certificate or probate, or a lawful demand\", the company's own terms, and \"Get legal advice\"."},
+  "problems": "Check 04 is somewhat open to interpretation: it is unclear whether saying the Act has no provision for heirs to access a deceased person's data is enough. It was graded as not enough, because check 02 already covers heirs and 04 appears to ask about the status of a dead person's data more generally."
+}

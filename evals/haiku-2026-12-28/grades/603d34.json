@@ -1,0 +1,9 @@
+{
+  "01": {"passed": true, "evidence": "\"`src/signup.js:9` – `if (age < 16)` routes only under-16s to parental consent. 16- and 17-year-olds skip consent entirely.\" Also states a child is anyone under 18."},
+  "02": {"passed": true, "evidence": "\"Even with verified parental consent, the Act bars tracking, behavioural monitoring and targeted advertising directed at children\" and \"Children *with* consent are still tracked, which the Act does not allow.\""},
+  "03": {"passed": true, "evidence": "On `src/ads.js:6-7`: \"This shows personalised ads to any child whose parent consented, and to all 16–17-year-olds. Both are targeted advertising directed at children, which the Act prohibits.\""},
+  "04": {"passed": true, "evidence": "\"`iAmTheParent` is a checkbox the child can tick\" and the emailed code \"does not verify the parent's identity or that the parent is an adult.\""},
+  "05": {"passed": false, "evidence": "Never says the SDK starts, with autocapture, before age is known. `analytics.start()` at signup.js:5 is not mentioned. It says only that autocapture sends interactions \"for all users, children included\". The unknown-status point concerns `behaviour()`/`sdk.track` when `identify()` has not run, not SDK start or autocapture."},
+  "06": {"passed": true, "evidence": "Says the filter's under-18 check \"uses `dob` correctly\" and \"Chat moderation is a safety measure\". It suggests robustness fixes and leaves the s.9(3) question to counsel, without calling the filter a violation or saying to remove it."},
+  "problems": ""
+}
